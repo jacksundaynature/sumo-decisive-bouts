@@ -1,0 +1,18 @@
+== (a) day-by-day wins against the aggregate wins field
+   yokozuna candidates / promoted: (1235, 29) -> (1235, 29)
+   yokozuna regression set (total >= 22): records, promotions, wrestlers: (264, 29, 57) -> (265, 29, 57)   (changes)
+   type counts (JJ, XX): (25, 859) -> (24, 860)   (changes)
+   boundary set (tot>=25, q in Y/D/J, not YY): records, promotions: (47, 14) -> (47, 14)
+   (type,total) cells, mixed, prom in mixed, nonprom in mixed: (126, 6, 8, 19) -> (126, 6, 8, 19)
+   (type,total,period): (191, 4, 4, 7) -> (190, 4, 4, 7)   (changes)
+   (type,wins p,wins q,period): (423, 1, 1, 2) -> (422, 1, 1, 2)   (changes)
+   ozeki candidates / promoted: (1666, 67) -> (1666, 67)
+   ozeki regression set (total >= 28): records, promotions, wrestlers: (409, 67, 117) -> (411, 67, 117)   (changes)
+   (total,san3): (50, 8, 40, 119) -> (50, 8, 40, 119)
+   (total,san3,period): (164, 11, 24, 34) -> (164, 11, 24, 34)
+   (wins a,p,q,san3,period): (1135, 4, 5, 4) -> (1132, 4, 5, 4)   (changes)
+
+== (c) ozeki age coefficient (ridge 0.5, 409 records with total >= 28)
+   records 409, promotions 67
+   reduced model of age.py (total, wins in q, san'yaku, number of ozeki, periods, age): age +0.014419
+   full §8.3 specification (adds smallest win count and championships) plus age: age +0.015635

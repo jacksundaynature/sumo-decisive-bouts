@@ -1,0 +1,59 @@
+== 1. Birth dates
+   wrestlers on a Makuuchi roster 1958/03-2026/11: 574; with a birth date: 574; missing: 0
+   birth years outside 1900-2010: 0
+   Makuuchi entries with an age: 16312; ages below 17: 0; above 42: 0
+   candidate records whose birth-date time stamp could shift the date by one day: 0
+   candidates without an age: yokozuna 0, ozeki 0
+   input rikishi_info.json: 9136 entries; SHA-256 c61d2d5598449f47ad63919e4668592d9f6224943ee143b7d4030d0fbfa39fe4
+
+== 2. Age formula: month approximation (F) against elapsed fraction (I)
+   candidates 2901: largest absolute difference 0.007 years; mean difference +0.0004
+   yokozuna promoted, bands <25 / 25-27 / 28+: records 29; records whose band differs 0; promoted/records by band F: 11/11 9/9 9/9; I: 11/11 9/9 9/9
+   yokozuna boundary set, bands <25 / 25-27 / 28-29 / 30+: records 47; records whose band differs 0; promoted/records by band F: 4/17 5/17 2/7 3/6; I: 4/17 5/17 2/7 3/6
+   ozeki promoted, bands <23 / 23-24 / 25-26 / 27+: records 67; records whose band differs 0; promoted/records by band F: 19/19 14/14 14/14 20/20; I: 19/19 14/14 14/14 20/20
+   ozeki boundary (30-33, san'yaku), bands <23 / 23-24 / 25-26 / 27-28 / 29+: records 86; records whose band differs 0; promoted/records by band F: 7/19 7/18 7/19 9/20 3/10; I: 7/19 7/18 7/19 9/20 3/10
+
+== 3. Age at the boundary records, wrestler-level permutation
+   yokozuna boundary, all: records 47, wrestlers 31 (promoted at a boundary record 14); mean of wrestler mean ages 26.4 (promoted) / 25.8 (others); permutation p 0.5319 (b=10637, B=20000); with age at the first boundary record p 0.5840 (b=11680); one-vs-rest normal benchmark (wrestler level) 2.93 years
+PVAL	age at boundary, wrestler level (mean age): yokozuna boundary, all	0.531873	b=10637/B=20000	between-group sum of squares (two-group: two-sided mean difference)	wrestler	31 wrestlers
+PVALX	age at boundary, wrestler level (age at first boundary record): yokozuna boundary, all	0.584021	b=11680/B=20000	between-group sum of squares	wrestler	31 wrestlers
+   yokozuna boundary, early: records 20, wrestlers 16 (promoted at a boundary record 10); mean of wrestler mean ages 25.8 (promoted) / 25.7 (others); permutation p 0.9217 (b=18434, B=20000); with age at the first boundary record p 0.9399 (b=18798); one-vs-rest normal benchmark (wrestler level) 3.69 years
+PVAL	age at boundary, wrestler level (mean age): yokozuna boundary, early	0.921704	b=18434/B=20000	between-group sum of squares (two-group: two-sided mean difference)	wrestler	16 wrestlers
+PVALX	age at boundary, wrestler level (age at first boundary record): yokozuna boundary, early	0.939903	b=18798/B=20000	between-group sum of squares	wrestler	16 wrestlers
+   yokozuna boundary, late: records 27, wrestlers 15 (promoted at a boundary record 4); means not shown (a group has fewer than 5 wrestlers); permutation p 0.2487 (b=4973, B=20000); with age at the first boundary record p 0.3515 (b=7029); one-vs-rest normal benchmark (wrestler level) 3.79 years
+PVAL	age at boundary, wrestler level (mean age): yokozuna boundary, late	0.248688	b=4973/B=20000	between-group sum of squares (two-group: two-sided mean difference)	wrestler	15 wrestlers
+PVALX	age at boundary, wrestler level (age at first boundary record): yokozuna boundary, late	0.351482	b=7029/B=20000	between-group sum of squares	wrestler	15 wrestlers
+   ozeki boundary (30-33, san'yaku): records 86, wrestlers 57 (promoted at a boundary record 33); mean of wrestler mean ages 25.5 (promoted) / 25.7 (others); permutation p 0.7572 (b=15143, B=20000); with age at the first boundary record p 0.6986 (b=13972); one-vs-rest normal benchmark (wrestler level) 2.18 years
+PVAL	age at boundary, wrestler level (mean age): ozeki boundary (30-33, san'yaku)	0.757162	b=15143/B=20000	between-group sum of squares (two-group: two-sided mean difference)	wrestler	57 wrestlers
+PVALX	age at boundary, wrestler level (age at first boundary record): ozeki boundary (30-33, san'yaku)	0.698615	b=13972/B=20000	between-group sum of squares	wrestler	57 wrestlers
+
+== 4. Rank correlations with outcomes (promoted wrestlers; censored outcomes are counts so far)
+   yokozuna, tenure, retired 27                     age: rho -0.689 (p 0.000100, b=1, B=20000) | promotion total: rho +0.141 (p 0.483176, b=9663)
+PVAL	rank correlation, age: yokozuna, tenure, retired 27	0.000100	b=1/B=20000	absolute rank correlation, two-sided	wrestler	27
+PVAL	rank correlation, total: yokozuna, tenure, retired 27	0.483176	b=9663/B=20000	absolute rank correlation, two-sided	wrestler	27
+   yokozuna, championships as yokozuna, retired 27  age: rho -0.525 (p 0.005100, b=101, B=20000) | promotion total: rho +0.164 (p 0.410029, b=8200)
+PVAL	rank correlation, age: yokozuna, championships as yokozuna, retired 27	0.005100	b=101/B=20000	absolute rank correlation, two-sided	wrestler	27
+PVAL	rank correlation, total: yokozuna, championships as yokozuna, retired 27	0.410029	b=8200/B=20000	absolute rank correlation, two-sided	wrestler	27
+   yokozuna, tenure, all 29 (2 censored)            age: rho -0.609 (p 0.000650, b=12, B=20000) | promotion total: rho +0.178 (p 0.354082, b=7081)
+PVAL	rank correlation, age: yokozuna, tenure, all 29 (2 censored)	0.000650	b=12/B=20000	absolute rank correlation, two-sided	wrestler	29
+PVAL	rank correlation, total: yokozuna, tenure, all 29 (2 censored)	0.354082	b=7081/B=20000	absolute rank correlation, two-sided	wrestler	29
+   yokozuna, championships, all 29                  age: rho -0.471 (p 0.009750, b=194, B=20000) | promotion total: rho +0.218 (p 0.255137, b=5102)
+PVAL	rank correlation, age: yokozuna, championships, all 29	0.009750	b=194/B=20000	absolute rank correlation, two-sided	wrestler	29
+PVAL	rank correlation, total: yokozuna, championships, all 29	0.255137	b=5102/B=20000	absolute rank correlation, two-sided	wrestler	29
+   ozeki, later yokozuna                            age: rho -0.423 (p 0.000150, b=2, B=20000) | promotion total: rho -0.104 (p 0.399230, b=7984)
+      exact two-sided rank test (mid-ranks): p 0.000446318 (3519932562816653 of 7886597962249166160 subsets)
+PVALEXACT	rank correlation, age: ozeki, later yokozuna	0.000446318	exact 3519932562816653/7886597962249166160	absolute rank correlation (rank-sum), two-sided	wrestler	67 promoted
+PVAL	rank correlation, age: ozeki, later yokozuna	0.000150	b=2/B=20000	absolute rank correlation, two-sided	wrestler	67
+PVAL	rank correlation, total: ozeki, later yokozuna	0.399230	b=7984/B=20000	absolute rank correlation, two-sided	wrestler	67
+   ozeki, mean wins as ozeki                        age: rho -0.449 (p 0.000100, b=1, B=20000) | promotion total: rho -0.025 (p 0.838958, b=16779)
+PVAL	rank correlation, age: ozeki, mean wins as ozeki	0.000100	b=1/B=20000	absolute rank correlation, two-sided	wrestler	67
+PVAL	rank correlation, total: ozeki, mean wins as ozeki	0.838958	b=16779/B=20000	absolute rank correlation, two-sided	wrestler	67
+   ozeki, demoted within n..n+11                    age: rho +0.124 (p 0.324484, b=6489, B=20000) | promotion total: rho +0.075 (p 0.549173, b=10983)
+PVAL	rank correlation, age: ozeki, demoted within n..n+11	0.324484	b=6489/B=20000	absolute rank correlation, two-sided	wrestler	67
+PVAL	rank correlation, total: ozeki, demoted within n..n+11	0.549173	b=10983/B=20000	absolute rank correlation, two-sided	wrestler	67
+   ozeki, first tenure as ozeki                     age: rho +0.111 (p 0.365582, b=7311, B=20000) | promotion total: rho -0.094 (p 0.447028, b=8940)
+PVAL	rank correlation, age: ozeki, first tenure as ozeki	0.365582	b=7311/B=20000	absolute rank correlation, two-sided	wrestler	67
+PVAL	rank correlation, total: ozeki, first tenure as ozeki	0.447028	b=8940/B=20000	absolute rank correlation, two-sided	wrestler	67
+
+== 5. Age at promotion (A), age in the last tournament as yokozuna (E) and elapsed duration L = E - A, retired yokozuna (27)
+   standard deviation of A 3.29, of E 2.69 years; slope of E on A 0.2967; slope of L on A -0.7033; Cov(A, L) -7.612 <= sA (sE - sA) = -1.961

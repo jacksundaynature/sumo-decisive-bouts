@@ -6,3 +6,4 @@ raw/
 scripts/verify/*.txt
 data_basho
 data_basho/
+rikishi_info.json

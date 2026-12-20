@@ -1,0 +1,10 @@
+mean wins by ozeki age band: not printed in the outputs, not used
+unknown ages: 67 wrestlers (29 yokozuna promotions, 67 ozeki promotions); printed summaries used: 35
+variables: 67 ages and 908 band indicators; linear constraints: 1657; true state satisfies them: True
+   phase 1 (pairs): problems 2211; solutions that moved a record 100
+   phase 2 (random sets of 24 wrestlers containing one with a record not yet moved): problems 2252; solutions that moved a record 116
+mixed-integer problems solved: 2252
+   yokozuna promotion records (bands <25 / 25-27 / 28+): records 29; another band compatible with every printed summary 29; not moved 0
+   ozeki promotion records (bands <23 / 23-24 / 25-26 / 27+): records 67; another band compatible with every printed summary 67; not moved 0
+   yokozuna boundary records of promoted wrestlers (bands <25 / 25-27 / 28-29 / 30+): records 47; another band compatible with every printed summary 47; not moved 0
+   ozeki boundary records of promoted wrestlers (bands <23 / 23-24 / 25-26 / 27-28 / 29+): records 73; another band compatible with every printed summary 73; not moved 0

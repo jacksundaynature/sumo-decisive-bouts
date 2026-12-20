@@ -1,0 +1,68 @@
+selected family: 51 tests (part B 24, part C 27)
+nominal p < 0.05: 7; Holm-adjusted < 0.05: 4
+   within part B (24): nominal < 0.05 1, Holm < 0.05 0
+   within part C (27): nominal < 0.05 6, Holm < 0.05 4
+
+TEST LEDGER (sorted by p)
+part	p	Holm	resolution / exceedances	statistic	unit	sample	source	quantity
+C	0.0001	0.0051	b=1/B=20000	absolute rank correlation, two-sided	wrestler	27	extra3_age.txt	rank correlation, age: yokozuna, tenure, retired 27
+C	0.0001	0.0051	b=1/B=20000	absolute rank correlation, two-sided	wrestler	67	extra3_age.txt	rank correlation, age: ozeki, mean wins as ozeki
+C	0.000446318	0.02187	exact 3519932562816653/7886597962249166160	absolute rank correlation, two-sided	wrestler	67	extra3_age.txt	rank correlation, age: ozeki, later yokozuna
+C	0.00065	0.0312	b=12/B=20000	absolute rank correlation, two-sided	wrestler	29	extra3_age.txt	rank correlation, age: yokozuna, tenure, all 29 (2 censored)
+C	0.0051	0.2397	b=101/B=20000	absolute rank correlation, two-sided	wrestler	27	extra3_age.txt	rank correlation, age: yokozuna, championships as yokozuna, retired 27
+C	0.00975	0.4485	b=194/B=20000	absolute rank correlation, two-sided	wrestler	29	extra3_age.txt	rank correlation, age: yokozuna, championships, all 29
+B	0.038095	1	asymptotic	log-rank chi-square, df 4	wrestler	67 promoted	extra3_groups.txt	Ozeki by three-tournament total: tenure (log-rank)
+B	0.070546	1	b=1410/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by three-tournament total: demoted within n..n+11
+C	0.1109	1	exact	rank sum, two-sided	record	27 records (17,550 subsets)	out_ijk.txt	age at yokozuna late boundary, exact rank-sum [independent implementation]
+C	0.1181	1	B=10,000, (b+1)/(B+1)	absolute difference in mean age, two-sided	record	27 records	out_ijk.txt	age at yokozuna boundary, records, late [independent implementation]
+B	0.133593	1	b=2671/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by total and period: championships in the first tenure as ozeki
+B	0.135493	1	b=2709/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by total and period: later yokozuna (observed by 2026/11)
+B	0.174946	1	asymptotic	log-rank chi-square, df 2	wrestler	29 promoted	extra3_groups.txt	Yokozuna by type of the promotion record: tenure (log-rank)
+B	0.19899	1	b=3979/B=20000	between-group sum of squares, right tail	wrestler	29 promoted	extra3_groups.txt	Yokozuna by type of the promotion record: championships as yokozuna (observed)
+B	0.210039	1	b=4200/B=20000	between-group sum of squares, right tail	wrestler	29 promoted	extra3_groups.txt	Yokozuna by two-tournament total: six-tournament mean wins
+B	0.214839	1	b=4296/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by three-tournament total: first tenure as ozeki, observed
+C	0.2256	1	exact	rank sum, two-sided	wrestler	15 wrestlers (1,365 subsets)	out_ijk.txt	age at yokozuna late boundary, exact rank-sum, wrestler mean age [independent implementation]
+C	0.248688	1	b=4973/B=20000	between-group sum of squares (two-group: two-sided mean difference)	wrestler	15 wrestlers	extra3_age.txt	age at boundary, wrestler level (mean age): yokozuna boundary, late
+C	0.255137	1	b=5102/B=20000	absolute rank correlation, two-sided	wrestler	29	extra3_age.txt	rank correlation, total: yokozuna, championships, all 29
+B	0.266987	1	b=5339/B=20000	between-group sum of squares, right tail	wrestler	29 promoted	extra3_groups.txt	Yokozuna by type of the promotion record: championships per tournament as yokozuna
+B	0.269637	1	b=5392/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by three-tournament total: mean wins as ozeki (first tenure)
+B	0.293635	1	b=5872/B=20000	between-group sum of squares, right tail	wrestler	29 promoted	extra3_groups.txt	Yokozuna by two-tournament total: tenure, observed (tournaments)
+C	0.324484	1	b=6489/B=20000	absolute rank correlation, two-sided	wrestler	67	extra3_age.txt	rank correlation, age: ozeki, demoted within n..n+11
+C	0.354082	1	b=7081/B=20000	absolute rank correlation, two-sided	wrestler	29	extra3_age.txt	rank correlation, total: yokozuna, tenure, all 29 (2 censored)
+B	0.363632	1	b=7272/B=20000	between-group sum of squares, right tail	wrestler	29 promoted	extra3_groups.txt	Yokozuna by two-tournament total: championships as yokozuna (observed)
+C	0.365582	1	b=7311/B=20000	absolute rank correlation, two-sided	wrestler	67	extra3_age.txt	rank correlation, age: ozeki, first tenure as ozeki
+B	0.371181	1	b=7423/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by three-tournament total: six-tournament mean wins
+C	0.39923	1	b=7984/B=20000	absolute rank correlation, two-sided	wrestler	67	extra3_age.txt	rank correlation, total: ozeki, later yokozuna
+C	0.410029	1	b=8200/B=20000	absolute rank correlation, two-sided	wrestler	27	extra3_age.txt	rank correlation, total: yokozuna, championships as yokozuna, retired 27
+C	0.4192	1	B=10,000, (b+1)/(B+1)	absolute difference in mean age, two-sided	record	47 records	out_ijk.txt	age at yokozuna boundary, records, all [independent implementation]
+C	0.447028	1	b=8940/B=20000	absolute rank correlation, two-sided	wrestler	67	extra3_age.txt	rank correlation, total: ozeki, first tenure as ozeki
+B	0.460627	1	b=9212/B=20000	between-group sum of squares, right tail	wrestler	29 promoted	extra3_groups.txt	Yokozuna by type of the promotion record: tenure, observed (tournaments)
+B	0.464227	1	b=9284/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by three-tournament total: later yokozuna (observed by 2026/11)
+C	0.483176	1	b=9663/B=20000	absolute rank correlation, two-sided	wrestler	27	extra3_age.txt	rank correlation, total: yokozuna, tenure, retired 27
+C	0.4894	1	exact	rank sum, two-sided	wrestler	15 wrestlers (1,365 subsets)	out_ijk.txt	age at yokozuna late boundary, exact rank-sum, wrestler first boundary age [independent implementation]
+B	0.513415	1	asymptotic	log-rank chi-square, df 2	wrestler	29 promoted	extra3_groups.txt	Yokozuna by two-tournament total: tenure (log-rank)
+C	0.531873	1	b=10637/B=20000	between-group sum of squares (two-group: two-sided mean difference)	wrestler	31 wrestlers	extra3_age.txt	age at boundary, wrestler level (mean age): yokozuna boundary, all
+C	0.549173	1	b=10983/B=20000	absolute rank correlation, two-sided	wrestler	67	extra3_age.txt	rank correlation, total: ozeki, demoted within n..n+11
+B	0.619319	1	b=12386/B=20000	between-group sum of squares, right tail	wrestler	29 promoted	extra3_groups.txt	Yokozuna by two-tournament total: championships per tournament as yokozuna
+B	0.651367	1	b=13027/B=20000	between-group sum of squares, right tail	wrestler	29 promoted	extra3_groups.txt	Yokozuna by type of the promotion record: six-tournament mean wins
+B	0.661317	1	b=13226/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by total and period: six-tournament mean wins
+B	0.679916	1	b=13598/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by total and period: first tenure as ozeki, observed
+B	0.681016	1	b=13620/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by three-tournament total: championships in the first tenure as ozeki
+B	0.684362	1	asymptotic	log-rank chi-square, df 3	wrestler	67 promoted	extra3_groups.txt	Ozeki by total and period: tenure (log-rank)
+C	0.757162	1	b=15143/B=20000	between-group sum of squares (two-group: two-sided mean difference)	wrestler	57 wrestlers	extra3_age.txt	age at boundary, wrestler level (mean age): ozeki boundary (30-33, san'yaku)
+C	0.838958	1	b=16779/B=20000	absolute rank correlation, two-sided	wrestler	67	extra3_age.txt	rank correlation, total: ozeki, mean wins as ozeki
+C	0.8392	1	B=10,000, (b+1)/(B+1)	absolute difference in mean age, two-sided	record	20 records	out_ijk.txt	age at yokozuna boundary, records, early [independent implementation]
+C	0.845	1	B=10,000, (b+1)/(B+1)	absolute difference in mean age, two-sided	record	86 records	out_ijk.txt	age at ozeki boundary (30-33, san'yaku), records [independent implementation]
+B	0.865657	1	b=17313/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by total and period: mean wins as ozeki (first tenure)
+C	0.921704	1	b=18434/B=20000	between-group sum of squares (two-group: two-sided mean difference)	wrestler	16 wrestlers	extra3_age.txt	age at boundary, wrestler level (mean age): yokozuna boundary, early
+B	1	1	b=20000/B=20000	between-group sum of squares, right tail	wrestler	67 promoted	extra3_groups.txt	Ozeki by total and period: demoted within n..n+11
+
+NOT IN THE FAMILY (reported in the paper or the outputs)
+   p 0.5840	sensitivity summary of a contrast already in the family	age at boundary, wrestler level (age at first boundary record): yokozuna boundary, all
+   p 0.9399	sensitivity summary of a contrast already in the family	age at boundary, wrestler level (age at first boundary record): yokozuna boundary, early
+   p 0.3515	sensitivity summary of a contrast already in the family	age at boundary, wrestler level (age at first boundary record): yokozuna boundary, late
+   p 0.6986	sensitivity summary of a contrast already in the family	age at boundary, wrestler level (age at first boundary record): ozeki boundary (30-33, san'yaku)
+   p 0.0520	bootstrap sign proportion, not a calibrated p-value; Monte Carlo SE about 0.01	age x late interaction, Firth, 2 min(P(>0), P(<0)) over 1,000 bootstrap fits
+   also not in the family: the early-boundary Mann-Whitney test and the mean age by later promotion (out_ijk.txt K), the shuffle benchmarks (extra3_mixed.txt), all regression coefficients and intervals, and the version-1 families
+
+version-2 draft family for comparison: 50 tests (simulated p for later yokozuna, approximate interaction value); nominal < 0.05 7, Holm < 0.05 4

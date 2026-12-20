@@ -1,0 +1,262 @@
+yokozuna candidates 1235 promoted 29 rikishi 29
+ozeki candidates 1666 promoted 67 rikishi 67
+
+============================== I ==============================
+ Yokozuna (era2 = early/late by n<=198801; era4 = ozeki eras)
+  (type, tot)                                groups= 126 mixed=  6  promoted in mixed=  8 (of 29)  passed in mixed=  19 (of 1206)
+  (type, tot, era2)                          groups= 191 mixed=  4  promoted in mixed=  4 (of 29)  passed in mixed=   7 (of 1206)
+  (type, wp, wq, era2)                       groups= 423 mixed=  1  promoted in mixed=  1 (of 29)  passed in mixed=   2 (of 1206)
+  (type, tot, era4)                          groups= 272 mixed=  4  promoted in mixed=  5 (of 29)  passed in mixed=   5 (of 1206)
+  (type, wp, wq, era4)                       groups= 562 mixed=  2  promoted in mixed=  2 (of 29)  passed in mixed=   2 (of 1206)
+  early    cands= 517 promoted=16 tot min=23 median=26.0  passed tot>=26: 4 (q=Y: 0)
+  late     cands= 718 promoted=13 tot min=25 median=27.0  passed tot>=26: 14 (q=Y: 3)
+  ~1979    cands= 374 promoted=11 tot min=23 median=26.0  passed tot>=26: 2 (q=Y: 0)
+  1980-99  cands= 341 promoted=10 tot min=25 median=26.5  passed tot>=26: 13 (q=Y: 3)
+  2000-11  cands= 274 promoted= 2 tot min/median not shown (fewer than 3 promotions)  passed tot>=26: 2 (q=Y: 0)
+  2012~    cands= 246 promoted= 6 tot min=25 median=26.0  passed tot>=26: 1 (q=Y: 0)
+
+ Ozeki
+  (tot)                                      groups=  27 mixed=  8  promoted in mixed= 63 (of 67)  passed in mixed= 247 (of 1599)
+  (tot, ap_san)                              groups=  50 mixed=  8  promoted in mixed= 40 (of 67)  passed in mixed= 119 (of 1599)
+  (tot, ap_san, era)                         groups= 164 mixed= 11  promoted in mixed= 24 (of 67)  passed in mixed=  34 (of 1599)
+  (wa, wp, wq, ap_san, era)                  groups=1135 mixed=  4  promoted in mixed=  5 (of 67)  passed in mixed=   4 (of 1599)
+  ap_san candidates: promoted/count by tot (34 and more pooled)
+   28: 2/56  29: 0/42  30: 4/36  31: 4/18  32: 9/14  33: 16/18  34+: 25/25
+  non-ap_san candidates: promoted/count by tot (reference; pooled 28-32 and 33+)
+   28-32: 0/180  33+: 7/20
+  ~1979    promoted=21 tot min=28 median=32.0
+  1980-99  promoted=20 tot min=31 median=34.0
+  2000-11  promoted=11 tot min=33 median=35.0
+  2012~    promoted=15 tot min=32 median=33.0
+
+============================== J ==============================
+ promotees 29; active 2; six-basho window shorter than 6: 0
+ by type
+  YY       n=12  six mean W=10.861 six yusho total=25 (per person 2.083)  tenure mean=33.67 med=29.0  yusho mean=11.75 med=7.0 tenure<12 among retired=3/11 absence rate (pooled)=0.217 (mean of persons 0.239)
+  Y-other  n=11  six mean W=10.045 six yusho total=18 (per person 1.636)  tenure mean=30.45 med=21.0  yusho mean=7.91 med=5.0 tenure<12 among retired=<=2/10 absence rate (pooled)=0.260 (mean of persons 0.316)
+  noY      n= 6  six mean W=10.556 six yusho total=7 (per person 1.167)  tenure mean=20.83 med=16.5  yusho mean=2.33 med=2.5 tenure<12 among retired=3/6 absence rate (pooled)=0.226 (mean of persons 0.223)
+ by tot
+  <=25     n= 6  six mean W=11.167 six yusho total=8 (per person 1.333)  tenure mean=29.83 med=26.5  yusho mean=7.33 med=4.0 tenure<12 among retired=<=2/5 absence rate (pooled)=0.224 (mean of persons 0.217)
+  26-27    n=15  six mean W=9.844 six yusho total=26 (per person 1.733)  tenure mean=24.87 med=19.0  yusho mean=6.27 med=3.0 tenure<12 among retired=3/14 absence rate (pooled)=0.251 (mean of persons 0.301)
+  >=28     n= 8  six mean W=11.188 six yusho total=16 (per person 2.000)  tenure mean=39.00 med=41.5  yusho mean=13.00 med=8.5 tenure<12 among retired=<=2/8 absence rate (pooled)=0.221 (mean of persons 0.233)
+  all      n=29  six mean W=10.489 six yusho total=50 (per person 1.724)  tenure mean=29.79 med=27.0  yusho mean=8.34 med=4.0 absence rate (pooled)=0.235 (mean of persons 0.265)
+ yokozuna tenure buckets by type
+   type=YY
+     1-6    people=12 basho=  72 meanW=10.861 winrate(win/loss)=0.785 yusho/basho=0.347 <8W share=0.111
+     7-12   people=12 basho=  62 meanW=9.758 winrate(win/loss)=0.824 yusho/basho=0.403 <8W share=0.258
+     13-18  people= 8 basho=  48 meanW=10.812 winrate(win/loss)=0.827 yusho/basho=0.417 <8W share=0.167
+     19+    people= 8 basho= 222 meanW=8.842 winrate(win/loss)=0.821 yusho/basho=0.320 <8W share=0.311
+   type=Y-other
+     1-6    people=11 basho=  66 meanW=10.045 winrate(win/loss)=0.764 yusho/basho=0.273 <8W share=0.182
+     7-12   people=11 basho=  65 meanW=6.754 winrate(win/loss)=0.720 yusho/basho=0.154 <8W share=0.477
+     13-18  people= 9 basho=  50 meanW=8.380 winrate(win/loss)=0.757 yusho/basho=0.200 <8W share=0.320
+     19+    people= 7 basho= 154 meanW=8.864 winrate(win/loss)=0.809 yusho/basho=0.318 <8W share=0.305
+   type=noY
+     1-6    people= 6 basho=  36 meanW=10.556 winrate(win/loss)=0.758 yusho/basho=0.194 <8W share=0.139
+     7-12   people= 6 basho=  27 meanW=8.556 winrate(win/loss)=0.780 yusho/basho=0.111 <8W share=0.333
+     13-18  people= 3 basho=  18 meanW=6.056 winrate(win/loss)=0.755 yusho/basho=0.056 <8W share=0.500
+     19+    people= 3 basho=  44 meanW=8.182 winrate(win/loss)=0.707 yusho/basho=0.068 <8W share=0.273
+   type=all
+     1-6    people=29 basho= 174 meanW=10.489 winrate(win/loss)=0.772 yusho/basho=0.287 <8W share=0.144
+     7-12   people=29 basho= 154 meanW=8.279 winrate(win/loss)=0.777 yusho/basho=0.247 <8W share=0.364
+     13-18  people=20 basho= 116 meanW=9.026 winrate(win/loss)=0.790 yusho/basho=0.267 <8W share=0.284
+     19+    people=18 basho= 420 meanW=8.781 winrate(win/loss)=0.804 yusho/basho=0.293 <8W share=0.305
+
+ noY promotions: 6; all n early (<=198801): True; types {'XD': 2, 'DD': 1, 'JD': 2, 'JJ': 1}; tot range 23-27 (individual values not shown)
+ passed with noY, tot>=25, q in D/J: 13 cases, 10 rikishi, later yokozuna: >=8/10; early/late cases 4/9
+   (promoted under same condition: 4)
+
+ ozeki first tenure
+  promotees 67; first tenure still running at last basho: 1
+  <=31               n=10 six meanW=9.300 tenure med=18.5 mean=17.00 meanW(person-mean)=9.401 meanW(pooled)=9.359 >=10 share(pooled)=0.506 (person-mean 0.527) <8 share(pooled)=0.129 (person-mean 0.150) yusho (first tenure) mean=1.100 laterY=5/10 dem12=<=2/10
+  32                 n= 9 six meanW=8.630 tenure med=13.0 mean=21.89 meanW(person-mean)=8.464 meanW(pooled)=8.574 >=10 share(pooled)=0.442 (person-mean 0.455) <8 share(pooled)=0.234 (person-mean 0.260) yusho (first tenure) mean=1.111 laterY=5/9 dem12=<=2/9
+  33                 n=17 six meanW=9.608 tenure med=17.0 mean=21.76 meanW(person-mean)=9.209 meanW(pooled)=8.841 >=10 share(pooled)=0.441 (person-mean 0.506) <8 share(pooled)=0.165 (person-mean 0.164) yusho (first tenure) mean=1.471 laterY=8/17 dem12=<=2/17
+  34                 n=14 six meanW=8.690 tenure med=7.0 mean=10.07 meanW(person-mean)=7.699 meanW(pooled)=7.943 >=10 share(pooled)=0.355 (person-mean 0.353) <8 share(pooled)=0.326 (person-mean 0.382) yusho (first tenure) mean=0.929 laterY=3/14 dem12=6/14
+  >=35               n=17 six meanW=9.598 tenure med=15.0 mean=18.94 meanW(person-mean)=9.227 meanW(pooled)=8.984 >=10 share(pooled)=0.453 (person-mean 0.545) <8 share(pooled)=0.158 (person-mean 0.189) yusho (first tenure) mean=1.529 laterY=8/17 dem12=<=2/17
+  all                n=67 six meanW=9.236 tenure med=14.0 mean=17.91 meanW(person-mean)=8.827 meanW(pooled)=8.803 >=10 share(pooled)=0.443 (person-mean 0.480) <8 share(pooled)=0.188 (person-mean 0.227) yusho (first tenure) mean=1.269 laterY=29/67 dem12=12/67
+  <=32 & n<=1979     n=11 six meanW=9.303 tenure med=17.0 mean=16.00 meanW(person-mean)=9.308 meanW(pooled)=9.267 >=10 share(pooled)=0.494 (person-mean 0.536) <8 share(pooled)=0.136 (person-mean 0.164) yusho (first tenure) mean=1.364 laterY=8/11 dem12=<=2/11
+  >=33 & n<=1979     n=10 six meanW=9.433 tenure med=15.5 mean=18.40 meanW(person-mean)=8.956 meanW(pooled)=8.484 >=10 share(pooled)=0.375 (person-mean 0.461) <8 share(pooled)=0.201 (person-mean 0.199) yusho (first tenure) mean=0.600 laterY=3/10 dem12=<=2/10
+  <=32 & n>=1980     n= 8 six meanW=8.542 tenure med=17.5 mean=23.88 meanW(person-mean)=8.475 meanW(pooled)=8.634 >=10 share(pooled)=0.450 (person-mean 0.435) <8 share(pooled)=0.230 (person-mean 0.255) yusho (first tenure) mean=0.750 laterY=<=2/8 dem12=<=2/8
+  >=33 & n>=1980     n=38 six meanW=9.311 tenure med=13.0 mean=17.08 meanW(person-mean)=8.728 meanW(pooled)=8.818 >=10 share(pooled)=0.447 (person-mean 0.479) <8 share(pooled)=0.186 (person-mean 0.246) yusho (first tenure) mean=1.526 laterY=16/38 dem12=7/38
+ ozeki first-tenure buckets
+   tot <=32
+     1-6    people=19 basho= 107 meanW=8.925 winrate(win/loss)=0.630 yusho/basho=0.047 <8W share=0.178
+     7-12   people=16 basho=  79 meanW=9.519 winrate(win/loss)=0.665 yusho/basho=0.063 <8W share=0.139
+     13-18  people=12 basho=  61 meanW=9.393 winrate(win/loss)=0.662 yusho/basho=0.066 <8W share=0.115
+     19+    people= 9 basho= 120 meanW=8.333 winrate(win/loss)=0.615 yusho/basho=0.058 <8W share=0.258
+   tot 33
+     1-6    people=17 basho=  98 meanW=9.602 winrate(win/loss)=0.671 yusho/basho=0.082 <8W share=0.102
+     7-12   people=15 basho=  80 meanW=9.075 winrate(win/loss)=0.645 yusho/basho=0.037 <8W share=0.150
+     13-18  people=10 basho=  54 meanW=8.259 winrate(win/loss)=0.619 yusho/basho=0.130 <8W share=0.241
+     19+    people= 7 basho= 138 meanW=8.391 winrate(win/loss)=0.613 yusho/basho=0.051 <8W share=0.188
+   tot >=34
+     1-6    people=31 basho= 159 meanW=9.069 winrate(win/loss)=0.678 yusho/basho=0.119 <8W share=0.201
+     7-12   people=18 basho=  96 meanW=9.406 winrate(win/loss)=0.661 yusho/basho=0.104 <8W share=0.135
+     13-18  people=14 basho=  73 meanW=7.959 winrate(win/loss)=0.621 yusho/basho=0.055 <8W share=0.247
+     19+    people= 9 basho= 135 meanW=8.052 winrate(win/loss)=0.588 yusho/basho=0.044 <8W share=0.252
+   tot all
+     1-6    people=67 basho= 364 meanW=9.170 winrate(win/loss)=0.662 yusho/basho=0.088 <8W share=0.168
+     7-12   people=49 basho= 255 meanW=9.337 winrate(win/loss)=0.657 yusho/basho=0.071 <8W share=0.141
+     13-18  people=36 basho= 188 meanW=8.511 winrate(win/loss)=0.634 yusho/basho=0.080 <8W share=0.202
+     19+    people=25 basho= 393 meanW=8.257 winrate(win/loss)=0.605 yusho/basho=0.051 <8W share=0.232
+
+ tot30-32 & ap_san & q>=10: passed 40 cases, 33 rikishi, later ozeki 24/33; promoted 17
+ tot>=33 passed: 15 cases, 13 rikishi, later ozeki >=11/13
+
+============================== K ==============================
+ yokozuna promotees age: mean=26.1  early mean=25.9 (n=16)  late mean=26.4 (n=13)
+   by type: YY: 25.9 (n=12)  Y-other: 26.8 (n=11)  noY: 25.5 (n=6)
+ boundary set n=47 promoted=14
+  all   n=47 promoted age=26.6 (n=14) passed age=25.8 (n=33) perm p=0.4192   <25: 4/17  25-27: 5/17  28-29: 2/7  30+: 3/6
+  early n=20 promoted age=25.9 (n=10) passed age=26.1 (n=10) perm p=0.8392   (age bands by period not shown)
+  late  n=27 promoted n=4 passed n=23 (means not shown: a group has fewer than 5) perm p=0.1181   (age bands by period not shown)
+
+ yokozuna logistic set tot>=22: n=264, promoted=29, missing age=0
+ base model (Firth = Jeffreys-prior penalised likelihood; ridge = L2 on standardised non-intercept cols; CI = rikishi cluster bootstrap percentile)
+   [Firth] n=264 events=29 rikishi=57 bootB=1000 drop=0 logL=-35.86
+     tot-26         +0.8660  95%[+0.5774,+1.6499]  P(>0)=1.000
+     nY             +3.2421  95%[+1.0879,+7.7327]  P(>0)=0.998
+     qY             +0.0750  95%[-1.2252,+1.4531]  P(>0)=0.560
+     nDJ            +1.7990  95%[+0.5981,+4.5372]  P(>0)=1.000
+     late           -1.8030  95%[-3.5032,-0.7991]  P(>0)=0.000
+     age-27         +0.0791  95%[-0.1185,+0.3382]  P(>0)=0.803
+   [ridge lam=1] n=264 events=29 rikishi=57 bootB=1000 drop=0 logL=-36.37
+     tot-26         +0.9328  95%[+0.7309,+1.3158]  P(>0)=1.000
+     nY             +2.4303  95%[+1.0163,+3.7928]  P(>0)=1.000
+     qY             +0.3407  95%[-0.5335,+1.5460]  P(>0)=0.801
+     nDJ            +1.2898  95%[+0.5199,+2.0813]  P(>0)=0.999
+     late           -1.6157  95%[-2.4785,-0.8040]  P(>0)=0.001
+     age-27         +0.0480  95%[-0.1279,+0.2048]  P(>0)=0.668
+ + interaction
+   [Firth] n=264 events=29 rikishi=57 bootB=1000 drop=0 logL=-34.61
+     late           -1.5306  95%[-2.9469,-0.5793]  P(>0)=0.003
+     age-27         -0.0960  95%[-0.4892,+0.1289]  P(>0)=0.174
+     age27*late     +0.3215  95%[-0.0031,+0.9178]  P(>0)=0.974
+   [MLE] n=264 events=29 rikishi=57 bootB=939 drop=61 logL=-34.24
+     late           -1.7585  95%[-3.4098,-0.5886]  P(>0)=0.003
+     age-27         -0.1140  95%[-0.4781,+0.1301]  P(>0)=0.163
+     age27*late     +0.3756  95%[+0.0002,+0.9613]  P(>0)=0.974
+   [ridge lam=0.25] n=264 events=29 rikishi=57 bootB=1000 drop=0 logL=-34.32
+     late           -1.6392  95%[-2.9457,-0.6614]  P(>0)=0.000
+     age-27         -0.1078  95%[-0.3748,+0.1002]  P(>0)=0.144
+     age27*late     +0.3460  95%[+0.0452,+0.8072]  P(>0)=0.987
+   [ridge lam=1] n=264 events=29 rikishi=57 bootB=1000 drop=0 logL=-34.99
+     late           -1.4244  95%[-2.2845,-0.6022]  P(>0)=0.000
+     age-27         -0.0896  95%[-0.2519,+0.0785]  P(>0)=0.124
+     age27*late     +0.2818  95%[+0.0048,+0.5397]  P(>0)=0.975
+   [ridge lam=4] n=264 events=29 rikishi=57 bootB=1000 drop=0 logL=-38.09
+     late           -1.0524  95%[-1.6070,-0.4894]  P(>0)=0.000
+     age-27         -0.0537  95%[-0.1484,+0.0522]  P(>0)=0.165
+     age27*late     +0.1700  95%[-0.0030,+0.2975]  P(>0)=0.974
+   [ridge lam=16] n=264 events=29 rikishi=57 bootB=1000 drop=0 logL=-46.61
+     late           -0.5923  95%[-0.9026,-0.2521]  P(>0)=0.000
+     age-27         -0.0222  95%[-0.0795,+0.0374]  P(>0)=0.229
+     age27*late     +0.0672  95%[-0.0254,+0.1417]  P(>0)=0.925
+  implied age slope in late period (Firth): age + age*late
+    early slope -0.0960  late slope +0.2255 95%[-0.0485,+0.5892]
+  separate fits by period (Firth, without late dummy)
+   [Firth early] n=112 events=16 rikishi=28 bootB=1000 drop=0 logL=-23.03
+     age-27         -0.1528  95%[-0.4699,+0.0256]  P(>0)=0.039
+   [Firth late] n=152 events=13 rikishi=30 bootB=1000 drop=0 logL=-6.69
+     age-27         +0.3242  95%[+0.0333,+0.7568]  P(>0)=0.982
+
+ boundary late: age vs promotion
+  n=27 promoted=4 (means not shown: fewer than 5 promoted)
+  exact rank-sum (full enumeration C(27,4)=17550): obs rank sum=80.0 (null mean 56.0); one-sided P(<=obs)=0.9523; two-sided P(|.-mu|>=)=0.1109
+  rikishi-level (mean age over candidacies; promoted-ever): n=15 promoted=4; exact rank-sum one-sided P(<=obs)=0.9114 two-sided=0.2256
+  rikishi-level (age at first boundary candidacy): exact one-sided P(<=obs)=0.7941 two-sided=0.4894
+  (early boundary for comparison: Mann-Whitney U=44.0 p=0.6776, promoted mean 25.9 vs 26.1)
+
+ yokozuna tenure and age at promotion (age-band breakdown of careers not shown)
+  Spearman(age, ten) retired n=27: rho=-0.689 perm p=0.0001
+  Spearman(age, yu) retired n=27: rho=-0.525 perm p=0.0058
+  Spearman(age, ten) all n=29: rho=-0.609 perm p=0.0004
+  Spearman(age, yu) all n=29: rho=-0.471 perm p=0.0121
+  Spearman(tot, ten) retired n=27: rho=+0.141 perm p=0.4823
+  Spearman(tot, yu) retired n=27: rho=+0.164 perm p=0.4219
+  Spearman(tot, ten) all n=29: rho=+0.178 perm p=0.3553
+  Spearman(tot, yu) all n=29: rho=+0.218 perm p=0.2493
+
+ ozeki promotees age
+  mean=25.2
+  by era: ~1979: 24.9 (n=21)  1980-99: 24.7 (n=20)  2000-11: 25.3 (n=11)  2012~: 26.1 (n=15)
+  by tot: <=32: 25.4 (n=19)  33: 25.9 (n=17)  >=34: 24.7 (n=31)
+ ozeki boundary (tot30-33, ap_san): n=86 promoted=33 age prom=25.7 passed=25.6 perm p=0.8450  missing age=0
+   all: <23: 7/19  23-24: 7/18  25-26: 7/19  27-28: 9/20  29+: 3/10
+   (age bands by total not shown)
+
+ ozeki logistic set tot>=28: n=409 promoted=67 missing age=0
+   [Firth] n=409 events=67 rikishi=117 bootB=1000 drop=0 logL=-42.73
+     tot-33         +1.3666  95%[+1.1177,+2.3686]  P(>0)=1.000
+     wq-11          +0.7426  95%[+0.3989,+1.4508]  P(>0)=1.000
+     ap_san         +4.7307  95%[+3.5559,+8.4596]  P(>0)=1.000
+     nozeki         -0.5663  95%[-1.3572,+0.0456]  P(>0)=0.028
+     era80          -2.0518  95%[-4.0568,-0.9042]  P(>0)=0.000
+     era00          -3.1424  95%[-6.3185,-1.7279]  P(>0)=0.000
+     era12          -1.6555  95%[-4.2685,-0.1023]  P(>0)=0.020
+     age-25         -0.0010  95%[-0.2043,+0.2413]  P(>0)=0.496
+   [ridge lam=0.5] n=409 events=67 rikishi=117 bootB=1000 drop=0 logL=-43.18
+     age-25         +0.0044  95%[-0.1643,+0.1916]  P(>0)=0.537
+   [ridge lam=2] n=409 events=67 rikishi=117 bootB=1000 drop=0 logL=-46.91
+     age-25         +0.0077  95%[-0.1028,+0.1324]  P(>0)=0.576
+   [ridge lam=8] n=409 events=67 rikishi=117 bootB=1000 drop=0 logL=-57.62
+     age-25         +0.0053  95%[-0.0619,+0.0691]  P(>0)=0.568
+  nth distribution: {0: 117, 1: 87, 2: 69, 3: 43, 4: 29, 5: 64}
+  Spearman among set: age~nth=+0.248 age~mk_ten=+0.734 age~san_ten=+0.460
+   [Firth +nth] n=409 events=67 rikishi=117 bootB=1000 drop=0 logL=-39.67
+     age-25         -0.0643  95%[-0.3602,+0.1955]  P(>0)=0.254
+     nth            +0.4702  95%[+0.2159,+1.1683]  P(>0)=0.998
+   [ridge lam=2 +nth] n=409 events=67 rikishi=117 bootB=1000 drop=0 logL=-44.22
+     age-25         -0.0364  95%[-0.1742,+0.0939]  P(>0)=0.284
+     nth            +0.3324  95%[+0.1631,+0.5665]  P(>0)=1.000
+   [Firth +mk_ten] n=409 events=67 rikishi=117 bootB=999 drop=1 logL=-42.27
+     age-25         -0.1356  95%[-0.7058,+0.2205]  P(>0)=0.229
+     mk_ten         +0.0381  95%[-0.0385,+0.1647]  P(>0)=0.860
+   [ridge lam=2 +mk_ten] n=409 events=67 rikishi=117 bootB=1000 drop=0 logL=-46.59
+     age-25         -0.0479  95%[-0.1872,+0.1007]  P(>0)=0.238
+     mk_ten         +0.0180  95%[-0.0119,+0.0497]  P(>0)=0.889
+   [Firth +san_ten] n=409 events=67 rikishi=117 bootB=999 drop=1 logL=-40.18
+     age-25         -0.1726  95%[-0.7271,+0.1020]  P(>0)=0.096
+     san_ten        +0.1155  95%[+0.0207,+0.4008]  P(>0)=0.990
+   [ridge lam=2 +san_ten] n=409 events=67 rikishi=117 bootB=1000 drop=0 logL=-45.08
+     age-25         -0.0753  95%[-0.2045,+0.0511]  P(>0)=0.121
+     san_ten        +0.0678  95%[+0.0200,+0.1235]  P(>0)=0.997
+   [Firth +nth+mk_ten+san_ten] n=409 events=67 rikishi=117 bootB=998 drop=2 logL=-39.46
+     age-25         -0.1094  95%[-0.8211,+0.3029]  P(>0)=0.295
+     nth            +0.3157  95%[-0.1125,+1.2391]  P(>0)=0.947
+     mk_ten         -0.0084  95%[-0.1705,+0.1274]  P(>0)=0.366
+     san_ten        +0.0643  95%[-0.0883,+0.3569]  P(>0)=0.833
+   [ridge lam=2 +nth+mk_ten+san_ten] n=409 events=67 rikishi=117 bootB=1000 drop=0 logL=-43.94
+     age-25         -0.0539  95%[-0.1961,+0.0932]  P(>0)=0.243
+     nth            +0.2731  95%[+0.0834,+0.5409]  P(>0)=0.998
+     mk_ten         -0.0058  95%[-0.0482,+0.0297]  P(>0)=0.344
+     san_ten        +0.0346  95%[-0.0247,+0.1081]  P(>0)=0.880
+  (mk_ten counts basho on makuuchi roster in data up to q; data starts 1958/03 so left-truncated for early careers)
+
+ ozeki promotees by age at promotion
+  <23    n=19 laterY=11/19  (mean wins, demotions and tenure by age band not shown)
+  23-24  n=14 laterY=11/14  (mean wins, demotions and tenure by age band not shown)
+  25-26  n=14 laterY=4/14  (mean wins, demotions and tenure by age band not shown)
+  27+    n=20 laterY=3/20  (mean wins, demotions and tenure by age band not shown)
+  Spearman(age, lateY) n=67: rho=-0.423 perm p=0.0003
+  Spearman(age, mw) n=67: rho=-0.449 perm p=0.0001
+  Spearman(age, dem12) n=67: rho=+0.124 perm p=0.3193
+  Spearman(age, ten) n=67: rho=+0.111 perm p=0.3725
+  Spearman(tot, lateY) n=67: rho=-0.104 perm p=0.3997
+  Spearman(tot, mw) n=67: rho=-0.025 perm p=0.8424
+  Spearman(tot, dem12) n=67: rho=+0.075 perm p=0.5481
+  Spearman(tot, ten) n=67: rho=-0.094 perm p=0.4496
+  age laterY=23.8 (n=29) vs not=26.2 (n=38) perm p=0.0003
+   [Firth laterY ~ age + tot] n=67 events=29 rikishi=67 bootB=1000 drop=0 logL=-37.99
+     age-25         -0.3855  95%[-0.6623,-0.2043]  P(>0)=0.000
+     tot-33         -0.1857  95%[-0.5142,+0.0254]  P(>0)=0.052
+
+=== LOG ===
+basho 195803..202611, n=411; skipped empty: ['195801', '201103', '202005']
+candidates with missing birthDate: yokozuna 0, ozeki 0
+candidate ages: 2901; <18 or >40: 0
+all makuuchi entries: 16312, missing age 0, <17 0 >42 0
+ozeki first-time promotees missing age: 0; yokozuna promotees missing age: 0
+yokozuna absence rate = (absent + fusen loss + missing record days up to 15) / (15*tenure)
+ozeki first tenure = contiguous basho from n with rank Ozeki; ends at first non-Ozeki rank or absence from makuuchi roster
+demoted within 12 = some basho in n..n+11 where rikishi is on makuuchi roster with rank other than Ozeki/Yokozuna

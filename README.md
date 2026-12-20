@@ -19,17 +19,20 @@ possible sources of an excess win rate, no wrestler is named, and nothing is rec
 ## 2. Promotion to yokozuna and ozeki (AMR-2026-016)
 
 The records that preceded promotion to the two highest ranks, how the observed promotion fractions changed over
-time, and results after promotion. Same status as above: written by an AI system, recomputed by a separate Claude
-instance, reviewed once by OpenAI Codex (which recomputed the main tables from the definitions), revised, and not
-reviewed again. **Not peer reviewed. No human has checked any computation.** The report does not evaluate any
+time, results after promotion, and (from version 2) candidates with the same record and different decisions,
+results by group of the promotion record, and age at promotion. Same status as above: written by an AI system,
+recomputed by a separate Claude instance, reviewed by OpenAI Codex (once for version 1 and once for the additions
+of version 2; each time it recomputed the main tables from the definitions), revised each time, and not reviewed
+again after the revision. **Not peer reviewed. No human has checked any computation.** The report does not evaluate any
 promotion or non-promotion decision or any body that makes them, recommends nothing, and names no wrestler; it is
 not anonymous, because rare cells of its tables can be matched to public records.
 
 | Path | Contents |
 |---|---|
 | `papers/promotion-criteria/paper.md`, `check_numbers.md` | the paper and the source of each number |
-| `reviews/REQ-303.md`, `reviews/ANS-303.md`, `reviews/response_to_ANS-303.md` | request, report (on the draft), responses |
-| `scripts/promotion/`, `outputs/promotion/` | first implementation (`yokozuna.py`, `yokozuna2.py`, `ozeki.py`), additional checks (`extra2_*.py`) and outputs |
+| `reviews/REQ-303.md`, `reviews/ANS-303.md`, `reviews/response_to_ANS-303.md` | version 1: request, report (on the draft), responses |
+| `reviews/REQ-304.md`, `reviews/ANS-304.md`, `reviews/response_to_ANS-304.md` | version 2: request, report (on the draft of the additions), responses. In the published copy of the report, five tables of the reviewer's recomputation are withheld because they repeat values that the revised paper no longer prints |
+| `scripts/promotion/`, `outputs/promotion/` | first implementation (`yokozuna.py`, `yokozuna2.py`, `ozeki.py`; version 2: `yokozuna3.py`, `yokozuna4.py`, `ozeki2.py`, `age.py`), additional checks (`extra2_*.py`, `extra3_*.py`) and outputs |
 | `scripts/promotion_verify/`, `outputs/promotion_verify/` | independent implementation and its outputs |
 
 ```
@@ -53,6 +56,35 @@ python3 indep_fgh.py field  > ../../outputs/promotion_verify/out_fgh_field.txt
 are unchanged. Re-run in this layout with identical output: `yokozuna.py`, `yokozuna2.py`, `ozeki.py`, `indep.py`,
 `indep_fgh.py record` and ten of the `extra2_*` programs (listed in `reviews/response_to_ANS-303.md`, item 14).
 The others were not re-run after the paths were changed.
+
+### Version 2 (age, results by group, same-record decisions)
+
+Version 2 adds the scripts below. Birth dates come from sumo-api.com through `fetch_rikishi.py`, which writes
+`rikishi_info.json` at the repository root. That file is listed in `.gitignore` and is not published, because birth dates
+are personal data. Its SHA-256 is printed in `outputs/promotion/extra3_age.txt`, so a rebuilt copy can be compared with
+ours. The version-2 outputs print only group summaries; the disclosure rules are in §13 of the paper.
+
+```
+python3 scripts/promotion/fetch_rikishi.py   # rikishi_info.json at the root (not published)
+cd scripts/promotion
+for s in yokozuna3 yokozuna4 ozeki2 age; do
+  python3 -W ignore $s.py > ../../outputs/promotion/result_$s.txt
+done
+python3 -W ignore ../promotion_verify/indep_ijk.py > ../../outputs/promotion_verify/out_ijk.txt
+for s in mixed groups age; do
+  python3 -W ignore extra3_$s.py > ../../outputs/promotion/extra3_$s.txt
+done
+python3 -W ignore extra3_multi.py > ../../outputs/promotion/extra3_multi.txt               # reads the three outputs above
+python3 -W ignore extra3_rev_field.py > ../../outputs/promotion/extra3_rev_field.txt
+python3 -W ignore extra3_rev_disclosure.py > ../../outputs/promotion/extra3_rev_disclosure.txt   # a few minutes
+```
+
+`extra3_multi.py` must run after `extra3_groups.py`, `extra3_age.py` and `indep_ijk.py`. `yokozuna3.py`, `yokozuna4.py`, `ozeki2.py`
+and `age.py` use the repository layout (two folders up). `indep_ijk.py` and the `extra3_*` scripts look for `data/` and
+`data_basho/` in the first folder above themselves that has them; set `SUMO_ROOT` to override this. All eleven outputs above
+were regenerated in this layout and matched the published files byte for byte (Python 3.9.6, NumPy 2.0.2,
+SciPy 1.13.1). The review of version 2 is `reviews/ANS-304.md`, and the responses are in
+`reviews/response_to_ANS-304.md`.
 
 ## Contents (report 1)
 

@@ -1,0 +1,32 @@
+
+== Yokozuna, coarse (type, total): coarse cells 126, mixed 6; promotions in mixed cells 8/29, non-promotions 19/1206
+   finer (type, total, period): cells 191, mixed 4; promotions in mixed 4, non-promotions 7
+      mixed cells                    observed    4; simulated mean    5.50, 5-95% 4-7, fraction <= observed 0.152; exact mean 5.511905, P(<= observed) 0.150794
+      promotions in mixed cells      observed    4; simulated mean    5.97, 5-95% 4-7, fraction <= observed 0.056; exact mean 5.988095, P(<= observed) 0.058201
+      non-promotions in mixed cells  observed    7; simulated mean    9.95, 5-95% 7-13, fraction <= observed 0.102; exact mean 9.976190, P(<= observed) 0.103175
+   finer (type, wins p, wins q, period): cells 423, mixed 1; promotions in mixed 1, non-promotions 2
+      mixed cells                    observed    1; simulated mean    3.03, 5-95% 1-5, fraction <= observed 0.066; exact mean 3.035714, P(<= observed) 0.068783
+      promotions in mixed cells      observed    1; simulated mean    3.03, 5-95% 1-5, fraction <= observed 0.066; exact mean 3.035714, P(<= observed) 0.068783
+      non-promotions in mixed cells  observed    2; simulated mean    3.80, 5-95% 2-6, fraction <= observed 0.153; exact mean 3.785714, P(<= observed) 0.164021
+
+== Ozeki, coarse (total, san'yaku): coarse cells 50, mixed 8; promotions in mixed cells 40/67, non-promotions 119/1599
+   finer (total, san'yaku, period of four): cells 164, mixed 11; promotions in mixed 24, non-promotions 34
+      mixed cells                    observed   11; simulated mean   14.33, 5-95% 12-17, fraction <= observed 0.030; exact mean 14.359580, P(<= observed) 0.027919
+      promotions in mixed cells      observed   24; simulated mean   26.02, 5-95% 20-30, fraction <= observed 0.304; exact mean 26.045595, P(<= observed) 0.307732
+      non-promotions in mixed cells  observed   34; simulated mean   65.42, 5-95% 48-79, fraction <= observed 0.002; exact mean 65.612122, P(<= observed) 0.000555
+   finer (wins a, p, q, san'yaku, period): cells 1135, mixed 4; promotions in mixed 5, non-promotions 4
+      mixed cells                    observed    4; simulated mean    5.35, 5-95% 3-8, fraction <= observed 0.306; exact mean 5.359613, P(<= observed) 0.300407
+      promotions in mixed cells      observed    5; simulated mean    5.78, 5-95% 3-9, fraction <= observed 0.466; exact mean 5.816297, P(<= observed) 0.440311
+      non-promotions in mixed cells  observed    4; simulated mean    6.72, 5-95% 3-11, fraction <= observed 0.155; exact mean 6.758314, P(<= observed) 0.160535
+
+== Ozeki, coarse (total, san'yaku, period): coarse cells 164, mixed 11; promotions in mixed cells 24/67, non-promotions 34/1599
+   finer (wins a, p, q, san'yaku, period): cells 1135, mixed 4; promotions in mixed 5, non-promotions 4
+      mixed cells                    observed    4; simulated mean    4.56, 5-95% 3-7, fraction <= observed 0.469; exact mean 4.533333, P(<= observed) 0.484698
+      promotions in mixed cells      observed    5; simulated mean    4.92, 5-95% 3-7, fraction <= observed 0.638; exact mean 4.876190, P(<= observed) 0.651556
+      non-promotions in mixed cells  observed    4; simulated mean    5.08, 5-95% 3-8, fraction <= observed 0.374; exact mean 5.047619, P(<= observed) 0.382222
+
+== Yokozuna, coarse (type, total, period): coarse cells 191, mixed 4; promotions in mixed cells 4/29, non-promotions 7/1206
+   finer (type, wins p, wins q, period): cells 423, mixed 1; promotions in mixed 1, non-promotions 2
+      mixed cells                    observed    1; simulated mean    1.51, 5-95% 1-2, fraction <= observed 0.486; exact mean 1.500000, P(<= observed) 0.500000
+      promotions in mixed cells      observed    1; simulated mean    1.51, 5-95% 1-2, fraction <= observed 0.486; exact mean 1.500000, P(<= observed) 0.500000
+      non-promotions in mixed cells  observed    2; simulated mean    2.51, 5-95% 2-3, fraction <= observed 0.486; exact mean 2.500000, P(<= observed) 0.500000

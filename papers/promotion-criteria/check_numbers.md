@@ -1,6 +1,6 @@
-# Number check for `paper.md` (AMR-2026-016, version 1, revised after review ANS-303)
+# Number check for `paper.md` (AMR-2026-016, version 2, revised after ANS-304)
 
-Paths are those of the public repository: `outputs/promotion/` (first implementation and `extra2_*`), `outputs/promotion_verify/` (independent implementation). Line numbers refer to the output files as they stand on 2026-12-20, after the revision. Rows 1–127 are the checks of the draft, updated where the revision changed a number or its wording; rows R1–R45 cover numbers added in the revision and give, in the column "Reviewer", the value of the reviewer's independent recomputation in `reviews/ANS-303.md` where one exists. "I" = independent implementation. Status codes:
+Paths are those of the public repository: `outputs/promotion/` (first implementation and `extra2_*`), `outputs/promotion_verify/` (independent implementation). Line numbers refer to the published output files as they stand on 2026-12-20 (for `result_ozeki.txt`, the published file, which lacks the 12 leading warning lines of the working copy). Rows V1–V64 at the end cover the numbers added in version 2, revised after the review ANS-304 (line numbers refer to the final public outputs); the rows of version 1 are unchanged. Rows 1–127 are the checks of the draft, updated where the revision changed a number or its wording; rows R1–R45 cover numbers added in the revision and give, in the column "Reviewer", the value of the reviewer's independent recomputation in `reviews/ANS-303.md` where one exists. "I" = independent implementation. Status codes:
 
 - **=** same value at the displayed precision, same definition (eligible for [verified] / †)
 - **R** differs only by rounding of the printed value
@@ -24,10 +24,10 @@ Paths are those of the public repository: `outputs/promotion/` (first implementa
 | 9 | 1,235 candidates, 29 promotions | `result_yokozuna.txt` l.4 | `out.txt` A l.2 | = |
 | 10 | 69 wrestlers among yokozuna candidates | `extra2_drop.txt` l.16 | — | X-only |
 | 11 | 29 of 29 transitions captured; 1 transition before 1960 | `result_yokozuna.txt` l.4; `extra2_prior.txt` l.15 | `out.txt` A l.3 ("n>=196001: 29 … all: 30") | = |
-| 12 | 1,666 ozeki candidates, 67 promotions | `result_ozeki.txt` l.13 | `out_fgh_record.txt` H l.186 | = |
+| 12 | 1,666 ozeki candidates, 67 promotions | `result_ozeki.txt` l.1 | `out_fgh_record.txt` H l.186 | = |
 | 13 | 236 wrestlers among ozeki candidates | `extra2_drop.txt` l.16 | — | X-only |
-| 14 | all 67 sekiwake in q; 60 with a, p san'yaku | `result_ozeki.txt` l.14 | `out_fgh_record.txt` l.190 | = |
-| 15 | 78 transitions, 11 returns | `result_ozeki.txt` l.13 | `out_fgh_record.txt` l.187 | = |
+| 14 | all 67 sekiwake in q; 60 with a, p san'yaku | `result_ozeki.txt` l.2 | `out_fgh_record.txt` l.190 | = |
+| 15 | 78 transitions, 11 returns | `result_ozeki.txt` l.1 | `out_fgh_record.txt` l.187 | = |
 
 ## §3 Types
 
@@ -129,35 +129,35 @@ Paths are those of the public repository: `outputs/promotion/` (first implementa
 
 | # | Number | Source | Independent | Status |
 |---|---|---|---|---|
-| 87 | Table 8.1 every cell | `result_ozeki.txt` l.16–25 | `out_fgh_record.txt` l.194–207 | = |
-| 88 | ≥ 33: 48/63; ≤ 32: 19/1,603 (era splits) | `result_ozeki.txt` l.26 | `out_fgh_record.txt` l.206–207 | = |
+| 87 | Table 8.1 every cell | `result_ozeki.txt` l.4–13 | `out_fgh_record.txt` l.194–207 | = |
+| 88 | ≥ 33: 48/63; ≤ 32: 19/1,603 (era splits) | `result_ozeki.txt` l.14 | `out_fgh_record.txt` l.206–207 | = |
 | 89 | ≤ 27 row 0/1,257 etc. | — | `out_fgh_record.txt` l.204 | I-only (F's table starts at 28; consistent with 1,666 − 409 = 1,257) |
-| 90 | 15 not promoted with ≥ 33: 13 not san'yaku, 6 with a ≤ 9 tournament, 4 both. All 15 had at least one of the two recorded features; the reasons for the decisions are unknown | `result_ozeki.txt` l.27 | `out_fgh_record.txt` l.230 | = (13, 6); "all 15" I-only |
+| 90 | 15 not promoted with ≥ 33: 13 not san'yaku, 6 with a ≤ 9 tournament, 4 both. All 15 had at least one of the two recorded features; the reasons for the decisions are unknown | `result_ozeki.txt` l.15 | `out_fgh_record.txt` l.230 | = (13, 6); "all 15" I-only |
 | 91 | all 19 low promotions with a, p san'yaku | — | `out_fgh_record.txt` l.210–228 | I-only |
-| 92 | era means 32.1, 33.9, 34.5, 33.3; minima 28, 31, 33, 32 | `result_ozeki.txt` l.28–31 | `out_fgh_record.txt` l.233–236 | R |
+| 92 | era means 32.1, 33.9, 34.5, 33.3; minima 28, 31, 33, 32 | `result_ozeki.txt` l.16–19 | `out_fgh_record.txt` l.233–236 | R |
 | 93 | last ≤ 31 promotion in 1985 (year only in the paper and in the output) | `extra2_prior.txt` l.54 | `out_fgh_record.txt` l.223 (n=198509, tot=31) | = |
-| 94 | Table 8.2 (number of ozeki) | `result_ozeki.txt` l.46 | — | F-only |
-| 95 | regression n 409, events 67, 117 wrestlers | `result_ozeki.txt` l.33 | `out_fgh_record.txt` l.240 | = (wrestlers I-only) |
-| 96 | signs of the ozeki regression (5 fits) | `result_ozeki.txt` l.34–43 | `out_fgh_record.txt` l.241–292 | sign agreement (DEF: estimators) |
-| 97 | rule ≥ 33 correct 375/409 | `result_ozeki.txt` l.45 | `out_fgh_record.txt` l.252 etc. | = |
-| 98 | F regression 391/409; I 390–392; LORO 385–389 | `result_ozeki.txt` l.44 | `out_fgh_record.txt` l.252, 265, 278, 291 | DEF |
+| 94 | Table 8.2 (number of ozeki) | `result_ozeki.txt` l.34 | — | F-only |
+| 95 | regression n 409, events 67, 117 wrestlers | `result_ozeki.txt` l.21 | `out_fgh_record.txt` l.240 | = (wrestlers I-only) |
+| 96 | signs of the ozeki regression (5 fits) | `result_ozeki.txt` l.22–31 | `out_fgh_record.txt` l.241–292 | sign agreement (DEF: estimators) |
+| 97 | rule ≥ 33 correct 375/409 | `result_ozeki.txt` l.33 | `out_fgh_record.txt` l.252 etc. | = |
+| 98 | F regression 391/409; I 390–392; LORO 385–389 | `result_ozeki.txt` l.32 | `out_fgh_record.txt` l.252, 265, 278, 291 | DEF |
 | 99 | first impl. matmul warnings: identical coefficients without BLAS | check run (not in outputs) | — | F-only check |
 
 ## §9 Ozeki after promotion
 
 | # | Number | Source | Independent | Status |
 |---|---|---|---|---|
-| 100 | all 9.24, 1.03; later yokozuna 29/67 | `result_ozeki.txt` l.49 | `out_fgh_record.txt` l.308 (later yokozuna 29) | 29/67 =; 9.24 F-only |
-| 101 | ≥ 34 9.19, 33 9.61, ≤ 32 8.98 | `result_ozeki.txt` l.50–52 | `out_fgh_record.txt` l.297–299 | R |
-| 102 | later yokozuna 11/31, 8/17, 10/19; eras 11/21, 10/20, 3/11, 5/15; boundary 14/30 | `result_ozeki.txt` l.50–58 | — | F-only |
-| 103 | era means 9.37, 9.97, 9.05, 8.22 | `result_ozeki.txt` l.54–57 | `out_fgh_record.txt` l.304–307 | R |
-| 104 | boundary 9.27 vs 8.94 (30 vs 46) | `result_ozeki.txt` l.58–59 | `out_fgh_record.txt` l.310 | R |
-| 105 | < 8-win tournaments 1.03, 1.19, 0.71, 1.05, 0.86, 0.70, 0.91, 1.80, 0.83, 1.46 | `result_ozeki.txt` l.49–59 | — | F-only |
-| 106 | changes −1.86, −2.45, −1.33, −1.54, −1.61 | `extra2_drop.txt` l.10–14 (−1.86 also `result_ozeki.txt` l.61) | — | X-only (−1.86 =, F) |
-| 107 | p 0.67 (I 0.66), 0.45, 0.45 (I 0.45), wrestler-level 0.55 | `result_ozeki.txt` l.53, 60 | `out_fgh_record.txt` l.301, 310–311 | MC |
-| 108 | rank correlation +0.07, p 0.57 | `result_ozeki.txt` l.61 | `out_fgh_record.txt` l.314 (+0.071, 0.5629) | = (rho); p MC |
-| 109 | 12/67 demoted within 12 observed tournaments (index window, not two calendar years) | `result_ozeki.txt` l.49 | `out_fgh_record.txt` l.308 | DEF (windows differ; same count) |
-| 110 | 40 of 46 passed boundary tournaments; 32 of 36 wrestlers | `result_ozeki.txt` l.60; `extra2_drop.txt` l.15 | `out_fgh_record.txt` l.311 (36 wrestlers) | 40: = (F and X); 32: X-only |
+| 100 | all 9.24, 1.03; later yokozuna 29/67 | `result_ozeki.txt` l.37 | `out_fgh_record.txt` l.308 (later yokozuna 29) | 29/67 =; 9.24 F-only |
+| 101 | ≥ 34 9.19, 33 9.61, ≤ 32 8.98 | `result_ozeki.txt` l.38–40 | `out_fgh_record.txt` l.297–299 | R |
+| 102 | later yokozuna 11/31, 8/17, 10/19; eras 11/21, 10/20, 3/11, 5/15; boundary 14/30 | `result_ozeki.txt` l.38–46 | — | F-only |
+| 103 | era means 9.37, 9.97, 9.05, 8.22 | `result_ozeki.txt` l.42–45 | `out_fgh_record.txt` l.304–307 | R |
+| 104 | boundary 9.27 vs 8.94 (30 vs 46) | `result_ozeki.txt` l.46–47 | `out_fgh_record.txt` l.310 | R |
+| 105 | < 8-win tournaments 1.03, 1.19, 0.71, 1.05, 0.86, 0.70, 0.91, 1.80, 0.83, 1.46 | `result_ozeki.txt` l.37–47 | — | F-only |
+| 106 | changes −1.86, −2.45, −1.33, −1.54, −1.61 | `extra2_drop.txt` l.10–14 (−1.86 also `result_ozeki.txt` l.49) | — | X-only (−1.86 =, F) |
+| 107 | p 0.67 (I 0.66), 0.45, 0.45 (I 0.45), wrestler-level 0.55 | `result_ozeki.txt` l.41, 48 | `out_fgh_record.txt` l.301, 310–311 | MC |
+| 108 | rank correlation +0.07, p 0.57 | `result_ozeki.txt` l.49 | `out_fgh_record.txt` l.314 (+0.071, 0.5629) | = (rho); p MC |
+| 109 | 12/67 demoted within 12 observed tournaments (index window, not two calendar years) | `result_ozeki.txt` l.37 | `out_fgh_record.txt` l.308 | DEF (windows differ; same count) |
+| 110 | 40 of 46 passed boundary tournaments; 32 of 36 wrestlers | `result_ozeki.txt` l.48; `extra2_drop.txt` l.15 | `out_fgh_record.txt` l.311 (36 wrestlers) | 40: = (F and X); 32: X-only |
 | 111 | detectable differences 1.2–1.4 | `extra2_power.txt` l.12–14 | — | X-only |
 | 112 | none of 6 post-promotion p < 0.05 | `extra2_multi.txt` l.19 | — | X-only |
 
@@ -165,8 +165,8 @@ Paths are those of the public repository: `outputs/promotion/` (first implementa
 
 | # | Number | Source | Independent | Status |
 |---|---|---|---|---|
-| 113 | total ≥ 35: 17/19 | sum of `result_ozeki.txt` l.23–25 | `out_fgh_record.txt` l.201–203 | = |
-| 114 | 30/76 ozeki boundary | `result_ozeki.txt` l.58–59 | `out_fgh_record.txt` l.310 | = |
+| 113 | total ≥ 35: 17/19 | sum of `result_ozeki.txt` l.11–13 | `out_fgh_record.txt` l.201–203 | = |
+| 114 | 30/76 ozeki boundary | `result_ozeki.txt` l.46–47 | `out_fgh_record.txt` l.310 | = |
 | 115 | tachiai: runs 63/14, 38/8 (8 with second yusho), 25/6 early | `extra2_prior.txt` l.6–8 | — | X-only |
 | 116 | promotions to 1988/11: 16, YY 3, 9 without Y in q (6 D, 2 J, 1 X) | `extra2_prior.txt` l.12 | consistent with `out.txt` l.42–57 | = |
 | 117 | to 2020/11: 26 promotions, 14 via runs, 12 not | `extra2_prior.txt` l.11 | — | X-only |
@@ -232,6 +232,84 @@ Paths are those of the public repository: `outputs/promotion/` (first implementa
 | R45 | software: Python 3.9.6, NumPy 2.0.2, SciPy 1.13.1 | `extra2_rev_manifest.txt` l.1 | — | X-only |
 
 Status "= (reviewer)" means that the reviewer's independent recomputation (written from the definitions without importing our scripts) gives the same value; such numbers are still not labelled [verified] in the paper, where that label is reserved for agreement with the independent implementation. All values above match the reviewer's numbers where the reviewer gave one, except the bootstrap intervals and the permutation-based Holm values, which differ by Monte Carlo variation (different seeds and replicate counts).
+
+## Version 2 (new numbers; revised after ANS-304)
+
+"F" = first implementation (`yokozuna3.py`, `yokozuna4.py`, `ozeki2.py`, `age.py`); "I" = `indep_ijk.py` (`outputs/promotion_verify/out_ijk.txt`); "X3" = `extra3_*.py`, including `extra3_rev_field.py` and `extra3_rev_disclosure.py`. All line numbers refer to the final public outputs (byte-identical to a rerun in the public layout). The column "Reviewer" gives the value of the independent recomputation in `reviews/ANS-304.md` where one exists ("—" = not recomputed or not given).
+
+| # | Number in the paper | Source (F / X3) | Independent value | Reviewer | Status |
+|---|---|---|---|---|---|
+| V1 | 574 Makuuchi wrestlers, all with birth date; no entry < 17 or > 42 (16,312 entries); candidates 18–40 | `extra3_age.txt` part 1 | `out_ijk.txt` log l.256–258 | 574; 16,312 | = |
+| V2 | time-stamp issue affects no candidate record | `extra3_age.txt` part 1 (count 0) | — | — | X-only |
+| V3 | age formulas differ ≤ 0.007 years over 2,901 records; no band change | `extra3_age.txt` part 2 | — | 0.006645; 0 changes | X-only, = (reviewer) |
+| V4 | yokozuna mixed groups 6/8/19, 4/4/7, 1/1/2 | `result_yokozuna3.txt` l.1–3; `extra3_mixed.txt` | `out_ijk.txt` l.6–8 | same | = |
+| V5 | group counts 126, 191, 423 | `extra3_mixed.txt` | `out_ijk.txt` l.6–8 | same | = |
+| V6 | four-period rows 272/4/5/5 and 562/2/2/2 | — | `out_ijk.txt` l.9–10 | same | I-only, = (reviewer) |
+| V7 | 21 of 29 promotions and 1,187 of 1,206 non-promotions in pure groups | from V4 | — | same | = (arithmetic) |
+| V8 | exact reference yokozuna: 4 vs 5.51 (0.151); 7 vs 9.98 (0.103); 1 vs 3.04 (0.069); 1 vs 1.50 (0.500) | `extra3_mixed.txt` (exact; simulation 5.50/0.152, 9.95/0.102, 3.03/0.066, 1.51/0.486) | — | 5.511905/15.0794%; 9.976190/10.3175%; 3.035714/6.8783%; 1.5/50% | X-only, = (reviewer, 6 decimals) |
+| V9 | early 16 promoted, min 23, median 26; late 13, 25, 27; passed ≥ 26: 4 (0 Y in q) / 14 (3) | `result_yokozuna3.txt` l.4–5 | `out_ijk.txt` l.11–12 | same | = |
+| V10 | passed at or above the lowest promoted total: 62 / 34 | `result_yokozuna3.txt` l.4–5 | — | — | F-only |
+| V11 | Table 6.5a means (six-tournament, tenure, championships), n; retired tenure < 12: 3/11, ≤ 2/10, 3/6, ≤ 2/5, 3/14, ≤ 2/8 | `result_yokozuna3.txt` l.6–11 | `out_ijk.txt` l.35–41 | same (exact counts) | = |
+| V12 | Table 6.5a medians 29.0, 21.0, 16.5, 26.5, 19.0, 41.5; championships 7.0, 5.0, 2.5, 4.0, 3.0, 8.5 | `result_yokozuna3.txt` l.6–11 (now printed to 1 decimal) | `out_ijk.txt` l.35–41 | same | = |
+| V13 | permutation p (three groups) 0.65, 0.46, 0.20, 0.21, 0.29, 0.36; per tournament 0.27, 0.62; log-rank 0.17, 0.51 | `extra3_groups.txt` (b printed) | — | .6474, .4608, .1977, .2116, .2895, .3605; .2626, .6261; .174946, .513415 | X-only (MC; log-rank =) |
+| V14 | championships per tournament 0.27/0.19/0.15; 0.20/0.20/0.26 | `extra3_groups.txt` | — | 0.271314, 0.194282, 0.147621; 0.204764, 0.195699, 0.264316 | X-only, = (reviewer) |
+| V15 | one-vs-rest benchmarks 1.9–2.3 wins; 21–26 tournaments; 7–15 championships; no-Y championships 6.93 vs observed difference 7.58 | `extra3_groups.txt` | — | 6.93 vs 7.58 | X-only, = (reviewer) |
+| V16 | no-Y condition: 4 promoted (all early); 13 records (4 early, 9 late), 10 wrestlers, ≥ 8/10 later yokozuna | — | `out_ijk.txt` l.66–67 | 8 of 10 | I-only, = (reviewer) |
+| V17 | six no-Y promotions all early | Table 3 / `extra3_groups.txt` | `out_ijk.txt` l.65 | — | = |
+| V18 | Table 6.5b (bins 1–6, 7–12, 13–18, 19+) | `result_yokozuna4.txt` l.2–4; `extra3_groups.txt` | `out_ijk.txt` l.44–58 | first three bins same as the draft's | = |
+| V18a | YY second interval: pooled 9.76, equal wrestler weight 9.04 | `extra3_groups.txt` interval table | `out_ijk.txt` l.46 (9.758) | 9.7581 / 9.0389 | X-only, = (reviewer) |
+| V19 | ozeki mixed groups 8/63/247, 8/40/119, 11/24/34, 4/5/4 | `result_ozeki2.txt` l.3–6; `extra3_mixed.txt` | `out_ijk.txt` l.19–22 | same | = |
+| V20 | group counts 27, 50, 164, 1,135 | `extra3_mixed.txt` | `out_ijk.txt` l.19–22 | same | = |
+| V21 | 27 of 67 ozeki promotions in pure groups | from V19 | — | same | = (arithmetic) |
+| V22 | exact reference ozeki: 11 vs 14.36 (0.028); 34 vs 65.61 (0.0006); 24 vs 26.05 (0.308); 4 vs 4.53 (0.485) | `extra3_mixed.txt` (exact) | — | 14.359580/2.7919%; 65.612122/0.0555%; 26.045595/30.7732%; 4.533333/48.4698% | X-only, = (reviewer) |
+| V23 | Table 8.4b (28–33 and ≥ 34 pooled: 25/25) | `result_ozeki2.txt` l.12 | `out_ijk.txt` l.24 | same (per cell) | = |
+| V24 | non-san'yaku: 7/20 at ≥ 33, none at ≤ 32 | `result_ozeki2.txt` l.13 | `out_ijk.txt` l.26 (0/180, 7/20) | same (per cell) | = |
+| V25 | Table 8.4c promotions, lowest, median | `result_ozeki2.txt` l.7–10 | `out_ijk.txt` l.27–30 | same | = |
+| V26 | Table 8.4c passed at or above the lowest (93, 24, 3, 10); two exceptions over all periods | `result_ozeki2.txt` l.7–11 | — | same | F-only, = (reviewer) |
+| V27 | Table 9.2a means, later yokozuna, demotions (≤ 2 shown), mean wins, championships | `result_ozeki2.txt` l.16–26 | `out_ijk.txt` l.71–80 | same | = |
+| V28 | Table 9.2a tenure means and medians (18.5, 13.0, 17.0, 7.0, 15.0; 17.0, 15.5, 17.5, 13.0) | `result_ozeki2.txt` l.16–26 (1 decimal) | `out_ijk.txt` l.71–80 | same | = |
+| V29 | one first tenure ongoing (in total) | `result_ozeki2.txt` l.21 | `out_ijk.txt` l.70 | — | = |
+| V30 | p: 0.37, 0.21, 0.038 (log-rank), 0.27, 0.68, 0.46, 0.071; 0.66, 0.68, 0.68, 0.87, 0.13, 0.14, 1.00 | `extra3_groups.txt` | — | .3746, .2167, .038095, .2700, .6899, .4748, .07085; .6715, .6762, .684362, .8613, .1340, .1338, 1.0000 | X-only (MC; log-rank =) |
+| V31 | one-vs-rest benchmarks ozeki 1.2–2.0 wins; 0.35–0.52; 8–20 tournaments | `extra3_groups.txt` | — | 0.3477–0.5247 | X-only, = (reviewer) |
+| V32 | Table 9.2b (bins pooled from 19) | `result_ozeki2.txt` l.29–31; `extra3_groups.txt` | `out_ijk.txt` l.82–96 | first three bins same | = |
+| V33 | passed 30–32 san'yaku ≥ 10 in q: 40 records, 33 wrestlers, 24 later ozeki, 17 promoted; ≥ 33: 15, 13, ≥ 11/13 | `result_ozeki2.txt` l.34–35 | `out_ijk.txt` l.103–104 | same (13/13) | = |
+| V34 | yokozuna age mean 26.1; early 25.9, late 26.4; YY 25.9, one 26.8, none 25.5 | `result_age.txt` l.2–7 | `out_ijk.txt` l.107–108 | 26.1 (mean) | R (different age formulas, same at 1 decimal) |
+| V35 | yokozuna age bands 11/9/9 | `result_age.txt` l.16; `extra3_age.txt` part 2 | — | 11/9/9 | X-only, = (reviewer) |
+| V36 | ozeki age mean 25.2; periods 24.9, 24.7, 25.3, 26.1; totals 25.4, 25.9, 24.7 | `result_age.txt` l.19–26 | `out_ijk.txt` l.181–183 | 25.2 | R |
+| V37 | ozeki age bands 19/14/14/20 | `extra3_age.txt` part 2 | `out_ijk.txt` l.237–240 | same | = |
+| V38 | Table 10.2a means 26.6/25.8, 25.9/26.1, (late not shown), 25.7/25.6 | `result_age.txt` l.8–10, 27 | `out_ijk.txt` l.110–112, 184 | 26.6/25.8; 25.9/26.1; 25.7/25.6 | R |
+| V39 | candidate-level p 0.42, 0.84, 0.12, 0.85 (F 0.416, 0.835, 0.120, 0.846; I 0.419, 0.839, 0.118, 0.845) | `result_age.txt` | `out_ijk.txt` | .41838, .83861, .11884, .84596 | MC |
+| V40 | wrestler level 31 (14), 16 (10), 15 (4), 57 (33); p 0.53, 0.92, 0.25, 0.76 (b printed); benchmarks 2.9, 3.7, 3.8, 2.2 | `extra3_age.txt` part 3 | — | .54257, .92240, .24764, .75276 | X-only (MC) |
+| V41 | age bands at the boundaries (4/17, 5/17, 2/7, 3/6; 7/19, 7/18, 7/19, 9/20, 3/10) | `result_age.txt` l.11, 28 | `out_ijk.txt` l.110, 185 | same | = |
+| V42 | age coefficient yokozuna F +0.043 [−0.158, +0.237]; boundary +0.102 | `result_age.txt` l.12, 14 | — | +0.043405 [−0.171, +0.237] | F-only (interval MC), = (reviewer, point) |
+| V43 | I: Firth +0.079 [−0.119, +0.338]; ridge 1 +0.048 [−0.128, +0.205] | — | `out_ijk.txt` l.122, 129 | — | I-only (DEF) |
+| V44 | ozeki age F +0.014 [−0.145, +0.202] (reduced model); I Firth −0.001 [−0.204, +0.241]; ridge +0.004, +0.008, +0.005 | `result_age.txt` l.29 | `out_ijk.txt` l.197–203 | +0.014419 | = (reviewer, point) |
+| V44a | ozeki age with full §8.3 covariates: +0.016 (+0.015635) | `extra3_rev_field.txt` part c | — | +0.015635 | X-only, = (reviewer) |
+| V45 | interaction F +0.415 [+0.058, +0.942] | `result_age.txt` l.13 | — | +0.414779 | F-only, = (reviewer, point) |
+| V46 | interaction I: Firth +0.32 [−0.003, +0.92]; MLE +0.38 [+0.0002, +0.96] (61 replicates excluded by the magnitude rule); ridge 0.25/1/4/16 +0.35/+0.28/+0.17/+0.07, lower ends +0.05/+0.005/−0.003/−0.03 | — | `out_ijk.txt` l.131–154 | — | I-only |
+| V47 | three of seven interaction intervals cross zero | V45–V46 | — | — | = (count) |
+| V48 | exact rank-sum two-sided 0.11 (17,550 subsets); wrestler level 0.23 and 0.49 | — | `out_ijk.txt` l.165–167 | 0.110883191; 0.225641026; 0.489377289 | I-only, = (reviewer) |
+| V49 | nth (both implementations: earlier candidacies, capped at 5): F +0.461 [+0.199, +0.885], age −0.052; I Firth +0.47, ridge 2 +0.33; joint Firth intervals of nth and san_ten include 0 | `result_age.txt` l.33 | `out_ijk.txt` l.206–233 (joint l.224–228) | +0.461291; −0.051707 | = (reviewer, F point) |
+| V50 | correlations of age with nth, san_ten, mk_ten +0.25, +0.46, +0.73 | — | `out_ijk.txt` l.205 | — | I-only |
+| V51 | Table 10.2b correlations (16 values; −0.52 and +0.07 rounded from full precision) | `extra3_age.txt` part 4 | `out_ijk.txt` l.171–178, 241–248 | all 16 same; −0.524836, +0.074660 | = (rho); p MC |
+| V51a | exceedances: retired tenure b = 1 (p 0.0001); ozeki mean wins b = 1; later yokozuna b = 2 (simulated 0.00015), exact 0.000446318; all-29 tenure b = 12 (0.00065) | `extra3_age.txt` part 4 | — | b = 1, 1, 2, 12; exact 0.000446318245 | X-only, = (reviewer) |
+| V52 | (removed: retired age-band career medians and last ages) | — | — | — | — |
+| V53 | SD of age at the last tournament 2.69 vs at promotion 3.29; slopes 0.30 and −0.70 (printed 0.2967 / −0.7033) | `extra3_age.txt` part 5 | — | 2.69/3.29; 0.2966 / −0.7034 | X-only; slopes differ in the 4th decimal (R) |
+| V54 | ozeki by age band: later yokozuna 11/19, 11/14, 4/14, 3/20 (mean wins by band removed) | `result_age.txt` l.34 | `out_ijk.txt` l.237–240 | same | = |
+| V55 | Firth later yokozuna: age −0.39 [−0.66, −0.20]; total −0.19 [−0.51, +0.03] | — | `out_ijk.txt` l.250–252 | — | I-only |
+| V56 | B&Y: mean ages in Tables 2 and 5; age only in the second-stage regression of estimated fixed effects; Table 7 +0.022 (0.012); Table A4 +0.025; ozeki Table 4 −0.005 to −0.009 | Brunello and Yamamura (2023) | — | supports second-stage description | known |
+| V57 | selected family of 51 (24 + 27); 7 nominal; 4 Holm-surviving: 0.0051, 0.0051, 0.022 (exact), 0.031 | `extra3_multi.txt` | — | 51-family: same four; Holm 0.00499975, 0.00719964 (laterY simulated), 0.02142 (exact, 50-family), 0.03054847 (50-family) | X-only (adjusted values differ by family size: 51 vs 50) |
+| V58 | interaction bootstrap sign proportion 0.052, not in the family | `extra3_multi.txt` | `out_ijk.txt` l.134 (P(>0)=0.974) | MC SE ≈ 0.010 | = (derived from I) |
+| V59 | within part B none survives; within part C four; draft family of 50 gives the same 7 / 4 | `extra3_multi.txt` | — | same | X-only |
+| V60 | Table 10 new rows (mean ages 26.1 / 25.2) | §4.5, §8.4, §10.2 | as above | as above | as above |
+| V61 | aggregate field: 264 → 265, 191 → 190, 423 → 422, 409 → 411, 1,135 → 1,132; mixed outcome counts unchanged | `extra3_rev_field.txt` part a | — | same | X-only, = (reviewer) |
+| V62 | 264-record regression has 57 wrestlers | `extra3_rev_field.txt` part a | `out_ijk.txt` l.116 | 57 | = |
+| V63 | disclosure check: 29 / 67 / 47 / 73 records each shown to have another compatible band; none not moved | `extra3_rev_disclosure.txt` | — | draft: 37,700 partitions, 8 forced rows (different, earlier outputs) | X-only |
+| V64 | rikishi_info.json SHA-256 (manifest) | `extra3_age.txt` part 1 | — | — | X-only |
+
+*Discrepancies in version 2.* No point estimate disagrees between F and I beyond rounding. Ages agree at the displayed precision under different age formulas (V34, V36, V38). Permutation p-values differ by random draws (V39, V13, V30, V40). The regression coefficients differ by estimator and penalty scale (V42–V49). Against the reviewer's recomputation, every deterministic value agrees; the Holm-adjusted values of V57 differ because the family now has 51 members (the reviewer's 0.02142 and 0.03054847 are for the 50-member family); the slopes of V53 differ in the fourth decimal (0.2967 against 0.2966), which we attribute to the month-approximation age of the first implementation (the paper prints 0.30 and −0.70).
+
+*Disclosure decisions in version 2 (after ANS-304).* Removed or coarsened in every published version-2 output: age medians and extremes; means of groups with fewer than five units (the late boundary promotions, 4); the period-by-age and total-by-age cross-tabulations; the retired-only age-band career medians and last ages; the age-band demotion counts, tenure medians and mean wins of new ozeki; three-decimal ages (now one decimal); counts of 0–2 and their complements (shown as "≤ 2" / "≥ n−2"); active-by-group flags and zero/≥ 10 championship counts; the retired-only tenure summaries beside all-member summaries; the final interval cells (pooled from tournament 19); the per-cell high-total ozeki counts (pooled at 34+, and 33+ / ≤ 32 outside the san'yaku ranks) and the period breakdown of the 33+ exceptions; the "of which san'yaku" counts of Table 8.4c; the time-stamp anomaly (now only "affects no candidate record"). Before the mean wins by ozeki age band were removed, the reconstruction check moved none of the 67 ozeki promotion records when the two-decimal band means were included (with one-decimal person means, a smaller search still left 28 of the 67 unmoved), so they were removed rather than coarsened.
 
 ## Differences between implementations (summary)
 
