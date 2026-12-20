@@ -1,0 +1,2 @@
+1960-1989: Makushita entries 24632, daily win+loss total differs from aggregate 19012 (77.2%)
+1990-2026: Makushita entries 26483, daily win+loss total differs from aggregate 0 (0.0%)

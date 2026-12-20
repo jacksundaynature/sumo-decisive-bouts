@@ -1,0 +1,6 @@
+== Tournament-days with no result for any Makuuchi/Juryo wrestler (1960/01 on) ==
+  196503 day 7: entries {'': 70, 'absent': 6}
+  196505 day 6: entries {'': 73, 'absent': 2}
+  197811 day 5: entries {'': 61, 'absent': 1}
+Day 15, 7-7 vs not 7-7, all tournaments: n=2983 observed=0.686 expected=0.496 diff=+19.0pt 95%[+17.2,+20.7]  rows in affected tournaments=0
+Day 15, 7-7 vs not 7-7, without the tournaments above: n=2983 observed=0.686 expected=0.496 diff=+19.0pt 95%[+17.2,+20.7]  rows in affected tournaments=0

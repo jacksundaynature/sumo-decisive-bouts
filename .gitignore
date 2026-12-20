@@ -1,0 +1,6 @@
+data
+data/
+*.pkl
+__pycache__/
+raw/
+scripts/verify/*.txt

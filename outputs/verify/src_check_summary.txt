@@ -1,0 +1,15 @@
+Cross-check of the data against a second source (run on 2026-12-20).
+
+The top-division records of twelve tournaments (199001, 199507, 199911, 200305, 200709, 201011,
+201207, 201503, 201809, 202107, 202311, 202507) were compared with the day-by-day result strips
+on the banzuke pages of Sumo Reference (sumodb.sumogames.de), one request per tournament.
+
+  wrestlers compared                                  494    mismatches 0
+  wrestler-days with a result                       7,057    mismatches 0
+  last-day results                                    460    mismatches 0
+  wrestlers at 7-7 before the last day                 76    mismatches 0 (identity, result, opponent's record)
+
+Not checked: the pairing of each last-day bout on the second source (its daily result pages are
+excluded by robots.txt and were not fetched); for bouts between two top-division wrestlers the two
+result strips were consistent with the pairing in our data. Lower divisions were not compared.
+The per-wrestler listing is not published.

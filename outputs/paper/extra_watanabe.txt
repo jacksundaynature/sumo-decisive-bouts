@@ -1,0 +1,24 @@
+
+######## opponent in Makuuchi only
+1989/01-2000/01: strict 7-7 vs 8-6: 7-7 side won 109/130 = 0.838 | 6-8 beat 9-5: 16 | combined (6-8 wins counted as 7-7 losses): 109/146 = 0.747 | of which involving a Juryo rikishi: 7-7 vs 8-6 0, 6-8 beat 9-5 0
+2000/01-2010/11: strict 7-7 vs 8-6: 7-7 side won 50/70 = 0.714 | 6-8 beat 9-5: 8 | combined (6-8 wins counted as 7-7 losses): 50/78 = 0.641 | of which involving a Juryo rikishi: 7-7 vs 8-6 0, 6-8 beat 9-5 0
+2011/01-2025/07: strict 7-7 vs 8-6: 7-7 side won 59/94 = 0.628 | 6-8 beat 9-5: 22 | combined (6-8 wins counted as 7-7 losses): 59/116 = 0.509 | of which involving a Juryo rikishi: 7-7 vs 8-6 0, 6-8 beat 9-5 0
+1989/01-1999/11 (Watanabe Table 2 row): strict 7-7 vs 8-6: 7-7 side won 108/129 = 0.837 | 6-8 beat 9-5: 16 | combined (6-8 wins counted as 7-7 losses): 108/145 = 0.745 | of which involving a Juryo rikishi: 7-7 vs 8-6 0, 6-8 beat 9-5 0
+
+######## opponent in Makuuchi or Juryo
+1989/01-2000/01: strict 7-7 vs 8-6: 7-7 side won 113/138 = 0.819 | 6-8 beat 9-5: 18 | combined (6-8 wins counted as 7-7 losses): 113/156 = 0.724 | of which involving a Juryo rikishi: 7-7 vs 8-6 8, 6-8 beat 9-5 2
+2000/01-2010/11: strict 7-7 vs 8-6: 7-7 side won 51/74 = 0.689 | 6-8 beat 9-5: 13 | combined (6-8 wins counted as 7-7 losses): 51/87 = 0.586 | of which involving a Juryo rikishi: 7-7 vs 8-6 4, 6-8 beat 9-5 5
+2011/01-2025/07: strict 7-7 vs 8-6: 7-7 side won 61/96 = 0.635 | 6-8 beat 9-5: 22 | combined (6-8 wins counted as 7-7 losses): 61/118 = 0.517 | of which involving a Juryo rikishi: 7-7 vs 8-6 2, 6-8 beat 9-5 0
+1989/01-1999/11 (Watanabe Table 2 row): strict 7-7 vs 8-6: 7-7 side won 112/137 = 0.818 | 6-8 beat 9-5: 18 | combined (6-8 wins counted as 7-7 losses): 112/155 = 0.723 | of which involving a Juryo rikishi: 7-7 vs 8-6 8, 6-8 beat 9-5 2
+
+######## Raw win rate, Makuuchi 7-7 rikishi vs any opponent not at 7-7 (opponent in either division)
+1989/01-2000/01: 250/336 = 0.744
+2000/01-2010/11: 188/295 = 0.637
+2011/01-2025/07: 170/288 = 0.590
+1989/01-1999/11 (Watanabe Table 2 row): 246/330 = 0.745
+
+######## Same, opponent in Makuuchi only
+1989/01-2000/01: 242/322 = 0.752
+2000/01-2010/11: 184/285 = 0.646
+2011/01-2025/07: 165/283 = 0.583
+1989/01-1999/11 (Watanabe Table 2 row): 238/316 = 0.753

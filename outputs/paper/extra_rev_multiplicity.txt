@@ -1,0 +1,5 @@
+== 2011/05-, opponent with neither 7 wins nor 7 losses; tournament-clustered normal approximation ==
+  day 14, win side: n=570 diff=+5.090pt z=+2.372 p=0.01769 Bonferroni(x4) p=0.07078
+  day 14, loss side: n=532 diff=+1.459pt z=+0.646 p=0.51814 Bonferroni(x4) p=1.00000
+  day 13, win side: n=623 diff=+2.887pt z=+1.504 p=0.13258 Bonferroni(x4) p=0.53030
+  day 13, loss side: n=609 diff=-0.016pt z=-0.008 p=0.99396 Bonferroni(x4) p=1.00000

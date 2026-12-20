@@ -1,0 +1,12 @@
+== (9) Kadoban (operational): ozeki now, ozeki in the previous tournament, fewer than 8 wins there (walkover wins count); 1969/07 on ==
+  kadoban wrestler-tournaments, all entries: 186
+  with a 15-entry daily record: 185
+  15 recorded outcomes incl. both walkover types (win, loss, walkover win, walkover loss): 149 tournaments, exactly 8 wins 45, 8 or more 135, 7 wins 1
+  15 entries restricted to win, loss, walkover win: 148 tournaments, exactly 8 wins 44, 8 or more 134, 7 wins 1
+  15 actual bouts (win, loss only): 139 tournaments, exactly 8 wins 43, 8 or more 126, 7 wins 1
+
+== (10) Promotion runs: sekiwake/komusubi now, previous tournament >= 10 wins, previous two >= 20 wins; 1960/01 on ==
+  as written (previous two tournaments present in the Makuuchi/Juryo data): 253 wrestler-tournaments; T=32 bouts 86, diff +15.75pt
+  as coded (also: both previous tournaments in Makuuchi, previous rank not ozeki): 248 wrestler-tournaments; T=32 bouts 83, diff +15.65pt
+     all bouts in qualifying runs 3601; bouts other than T=32 3518, diff +3.08pt
+     runs added by the written rule: 5; reasons: {' a previous tournament in Juryo': 5}

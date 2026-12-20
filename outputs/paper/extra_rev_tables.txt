@@ -1,0 +1,19 @@
+== (4) Monotonicity of the smoothed tables in final wins ==
+   adjacent pairs (position, w) -> (position, w+1) with at least one observation in both raw cells;
+   'reversed' = probability moves against the expected direction by more than 0.001;
+   weighted share = share of observations (wrestler-tournaments at w or w+1) attached to reversed pairs.
+  all years (table of the main section-9 fit), event a: pairs 445, reversed 79 (17.8%), weighted 19.2%, reversed by more than 0.05: 20
+  all years (table of the main section-9 fit), event b: pairs 421, reversed 74 (17.6%), weighted 4.8%, reversed by more than 0.05: 18
+  all years (table of the main section-9 fit), event c: pairs 425, reversed 23 (5.4%), weighted 2.3%, reversed by more than 0.05: 0
+  to 2011/01 (M2era, period 1), event a: pairs 427, reversed 96 (22.5%), weighted 20.7%, reversed by more than 0.05: 20
+  to 2011/01 (M2era, period 1), event b: pairs 386, reversed 70 (18.1%), weighted 5.1%, reversed by more than 0.05: 21
+  to 2011/01 (M2era, period 1), event c: pairs 408, reversed 23 (5.6%), weighted 4.5%, reversed by more than 0.05: 3
+  2011/05- (M2era, period 2), event a: pairs 307, reversed 72 (23.5%), weighted 9.5%, reversed by more than 0.05: 10
+  2011/05- (M2era, period 2), event b: pairs 352, reversed 51 (14.5%), weighted 5.2%, reversed by more than 0.05: 5
+  2011/05- (M2era, period 2), event c: pairs 309, reversed 61 (19.7%), weighted 6.9%, reversed by more than 0.05: 3
+
+== (14) Two-sample proportion tests, Watanabe (2026) fractions 51/87 (2000-2010) vs 61/118 (2011-2025) ==
+  51/87 vs 61/118: pooled z=0.9845 p=0.3249; unpooled z=0.9890 p=0.3227
+  113/156 vs 51/87: pooled z=2.2042 p=0.0275; unpooled z=2.1660 p=0.0303
+  51/74 vs 61/96: pooled z=0.7332 p=0.4634; unpooled z=0.7381 p=0.4605
+  181/227 = 79.74%

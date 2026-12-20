@@ -1,0 +1,52 @@
+== (3) Log loss of the two-division Elo (1600/1500 initial ratings), bouts from 1960/01, one row per bout ==
+  K=8: log loss 0.664961 over 189449 bouts
+     day-15 7-7 vs not 7-7 at K=8: diff +18.916pt
+  K=12: log loss 0.664333 over 189449 bouts
+  K=16: log loss 0.664994 over 189449 bouts
+     day-15 7-7 vs not 7-7 at K=16: diff +19.091pt
+
+== Main selection (check) ==
+  day 15, 7-7 vs not 7-7: n=2983 won=2046 observed=0.6859 expected=0.4958 diff=+19.012pt [+17.2,+20.7]
+  opponent (8, 6): diff +25.747pt (n=904)
+  opponent (6, 8): diff +16.849pt (n=550)
+  opponent (5, 9): diff +22.030pt (n=367)
+  opponent (9, 5): diff +19.097pt (n=426)
+
+== (8) Day 14: win side (7 wins, <7 losses) and loss side (7 losses, <7 wins); opponent has neither 7 wins nor 7 losses ==
+  all years: win side +12.210 (n=2643), loss side +7.866 (n=2426), difference +4.344pt, joint tournament bootstrap 95% [+1.78,+7.13] (B=2000)
+  2000/01-2011/01: win side +8.766 (n=417), loss side +5.886 (n=404), difference +2.880pt, joint tournament bootstrap 95% [-4.12,+9.80] (B=2000)
+  2011/05-: win side +5.090 (n=570), loss side +1.459 (n=532), difference +3.631pt, joint tournament bootstrap 95% [-2.10,+9.59] (B=2000)
+  rows with fewer than 13 recorded pre-bout outcomes: win side 33, loss side 46
+  restricted to 13 recorded outcomes (7-6 / 6-7): win side +12.418 (n=2610), loss side +8.226 (n=2380), difference +4.192 [+1.45,+6.95]
+  13 outcomes, 2011/05-: win side +5.255 (n=566), loss side +1.359 (n=524)
+
+== (12) Trigger-rematch links ==
+  trigger: day-15 bout, focal at 7-7, opponent with >= 8 wins before the bout.
+  rematch: first later bout of the same pair in which none of the four pre-bout counts (wins or losses of either) equals 7.
+  7-7 side won, trigger to 2011/01: triggers 954, links 820, distinct rematch bouts 813, diff -11.791pt, links whose rematch is from 2011/05 on: 3
+  7-7 side won, trigger from 2011/05: triggers 188, links 157, distinct rematch bouts 155, diff +0.684pt, links whose rematch is from 2011/05 on: 0
+  7-7 side lost, trigger to 2011/01: triggers 421, links 342, distinct rematch bouts 340, diff +1.770pt, links whose rematch is from 2011/05 on: 0
+  7-7 side lost, trigger from 2011/05: triggers 142, links 110, distinct rematch bouts 109, diff +0.570pt, links whose rematch is from 2011/05 on: 0
+  all cohorts: links 1429, distinct rematch bouts 1410
+
+== (13) Tournaments with a missing day: pre-day-15 records restored from the aggregate wins/losses ==
+  196503: recovered rows 7, wins 3
+  196505: recovered rows 11, wins 9
+  197811: recovered rows 8, wins 5
+  total recovered 26 rows, 17 wins; 7-7 vs 7-7 bouts (not selected): 5
+  main selection plus recovered rows: 2063/3009 = 68.561% , expected 49.583%, diff +18.978pt (Elo predictions of the incomplete history kept as they are)
+
+== (15) Suzuki (1979) Table 3 comparison, Makuuchi, 1976/01-1978/11 ==
+  7-7 before day 15 with a day-15 result (bout or walkover): 66/78; tournaments agreeing with Table 3: 14 of 18; differing: 197609: ours 4/2 vs table 3/2; 197707: ours 6/6 vs table 7/6; 197709: ours 7/4 vs table 6/4; 197811: ours 0/0 vs table 6/3
+  everyone at 7-7 before day 15: 66/79; tournaments agreeing with Table 3: 15 of 18; differing: 197609: ours 4/2 vs table 3/2; 197709: ours 7/4 vs table 6/4; 197811: ours 0/0 vs table 6/3
+  everyone at 7-7 before day 15, 1978/11 restored from aggregates: 69/85; tournaments agreeing with Table 3: 16 of 18; differing: 197609: ours 4/2 vs table 3/2; 197709: ours 7/4 vs table 6/4
+  Table 3 totals: 69/83
+
+== (16) Category counts and units ==
+  opponents with >=8 wins 1705, with >=8 losses 1258, neither 20
+     the 'neither' opponents' records: [((7, 5), 6), ((6, 6), 2), ((4, 7), 2), ((3, 6), 1), ((6, 4), 1), ((5, 5), 1), ((4, 3), 1), ((6, 7), 1), ((2, 4), 1), ((6, 5), 1), ((4, 2), 1), ((7, 4), 1), ((2, 7), 1)]
+  focal rank Yokozuna: 3
+  focal rank Maegashira or Juryo: 2693
+  control (8, 6) vs opponent with >=8 wins or >=8 losses: focal rows 3993, distinct bouts 3355, diff -1.69
+  control (6, 8) vs opponent with >=8 wins or >=8 losses: focal rows 2889, distinct bouts 2584, diff +0.65
+  day-15 focal rows with 7 wins and not 7 losses (kk = 1 without 7-7): 67
