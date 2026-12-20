@@ -1,0 +1,78 @@
+== A. Yokozuna boundary set: early (n <= 1988/01) against late
+   records early 20 (wrestlers 16), late 27 (wrestlers 15); all 47 records of 31 wrestlers; wrestlers with boundary records in both periods: 0
+   records per wrestler: 1 record(s): 21 wrestlers, 2 record(s): 7 wrestlers, 3 record(s): 1 wrestlers, 4 record(s): 1 wrestlers, 5 record(s): 1 wrestlers
+   [candidate-level reference] promoted 10/20 vs 4/27; difference -0.3519; Fisher p = 0.012297
+   [CR1] late minus early promotion fraction -0.3519, cluster SE 0.1139, t(30) p = 0.0043  (a wrestler in both periods is one cluster contributing to both groups)
+   [CB] 95% interval for the difference: [-0.5611, -0.1282] (2000 retained of 2000; 0 with an empty period)
+   [WL] wrestler-period units: early 10/16 promoted, late 4/15; Fisher p = 0.0732
+   [WL] excluding the 0 wrestlers present in both periods: early 10/16, late 4/15; Fisher p = 0.0732
+   [WL] each wrestler once, in the period of the first boundary record (promoted at any boundary record): early 10/16, late 4/15; Fisher p = 0.0732
+
+== B. Yokozuna boundary set: the 12 items, promoted against passed over, CR1 (wrestler-clustered), with Holm over 36
+   [all  ] two-tournament total                                 diff  +0.812  SE  0.305  p 0.0123  Holm 0.4296  (G=31)
+   [all  ] wins in q                                            diff  +0.431  SE  0.246  p 0.0905  Holm 1.0000  (G=31)
+   [all  ] wins in p                                            diff  +0.381  SE  0.261  p 0.1548  Holm 1.0000  (G=31)
+   [all  ] wins in the tournament before p                      diff  +0.496  SE  0.768  p 0.5237  Holm 1.0000  (G=31)
+   [all  ] championship in q                                    diff  +0.045  SE  0.162  p 0.7811  Holm 1.0000  (G=31)
+   [all  ] championships in p and q                             diff  +0.108  SE  0.164  p 0.5136  Holm 1.0000  (G=31)
+   [all  ] gap to the most wins in q                            diff  -0.320  SE  0.195  p 0.1114  Holm 1.0000  (G=31)
+   [all  ] win rate against yokozuna and ozeki                  diff  -0.054  SE  0.056  p 0.3410  Holm 1.0000  (G=31)
+   [all  ] yokozuna on the ranking                              diff  +0.082  SE  0.318  p 0.7979  Holm 1.0000  (G=31)
+   [all  ] yokozuna with full attendance (>=10 w+l, no absence) diff  +0.227  SE  0.294  p 0.4460  Holm 1.0000  (G=31)
+   [all  ] tournaments as ozeki up to q                         diff  -1.595  SE  2.506  p 0.5293  Holm 1.0000  (G=31)
+   [all  ] earlier championships                                diff  -0.242  SE  0.393  p 0.5415  Holm 1.0000  (G=31)
+   [early] two-tournament total                                 diff  +1.000  SE  0.444  p 0.0398  Holm 1.0000  (G=16)
+   [early] wins in q                                            diff  +0.700  SE  0.275  p 0.0223  Holm 0.7568  (G=16)
+   [early] wins in p                                            diff  +0.300  SE  0.446  p 0.5113  Holm 1.0000  (G=16)
+   [early] wins in the tournament before p                      diff  +1.800  SE  0.757  p 0.0312  Holm 1.0000  (G=16)
+   [early] championship in q                                    diff  +0.000  SE  0.240  p 1.0000  Holm 1.0000  (G=16)
+   [early] championships in p and q                             diff  +0.000  SE  0.249  p 1.0000  Holm 1.0000  (G=16)
+   [early] gap to the most wins in q                            diff  -0.400  SE  0.306  p 0.2109  Holm 1.0000  (G=16)
+   [early] win rate against yokozuna and ozeki                  diff  -0.050  SE  0.062  p 0.4321  Holm 1.0000  (G=16)
+   [early] yokozuna on the ranking                              diff  +0.100  SE  0.242  p 0.6858  Holm 1.0000  (G=16)
+   [early] yokozuna with full attendance (>=10 w+l, no absence) diff  +0.500  SE  0.355  p 0.1791  Holm 1.0000  (G=16)
+   [early] tournaments as ozeki up to q                         diff  -3.400  SE  2.872  p 0.2549  Holm 1.0000  (G=16)
+   [early] earlier championships                                diff  +0.200  SE  0.242  p 0.4214  Holm 1.0000  (G=16)
+   [late ] two-tournament total                                 diff  +0.641  SE  0.584  p 0.2910  Holm 1.0000  (G=15)
+   [late ] wins in q                                            diff  +0.196  SE  0.526  p 0.7155  Holm 1.0000  (G=15)
+   [late ] wins in p                                            diff  +0.446  SE  0.514  p 0.4002  Holm 1.0000  (G=15)
+   [late ] wins in the tournament before p                      diff  -1.163  SE  1.198  p 0.3479  Holm 1.0000  (G=15)
+   [late ] championship in q                                    diff  +0.272  SE  0.241  p 0.2786  Holm 1.0000  (G=15)
+   [late ] championships in p and q                             diff  +0.391  SE  0.112  p 0.0037  Holm 0.1317  (G=15)
+   [late ] gap to the most wins in q                            diff  -0.315  SE  0.229  p 0.1901  Holm 1.0000  (G=15)
+   [late ] win rate against yokozuna and ozeki                  diff  -0.033  SE  0.129  p 0.8039  Holm 1.0000  (G=15)
+   [late ] yokozuna on the ranking                              diff  -0.250  SE  0.546  p 0.6539  Holm 1.0000  (G=15)
+   [late ] yokozuna with full attendance (>=10 w+l, no absence) diff  -0.304  SE  0.464  p 0.5229  Holm 1.0000  (G=15)
+   [late ] tournaments as ozeki up to q                         diff  +4.087  SE  4.392  p 0.3678  Holm 1.0000  (G=15)
+   [late ] earlier championships                                diff  -0.435  SE  0.774  p 0.5831  Holm 1.0000  (G=15)
+   nominal p < 0.05: 5; surviving Holm: 0
+   [CB] two-tournament total, promoted minus passed over, all years: [+0.207, +1.430] (2000 retained)
+   item 'yokozuna with full attendance': mean 1.3404 (>=10 w+l) vs 1.3404 (15 w+l); records where the two definitions differ: 0
+
+== C. Yokozuna boundary set: composition early against late (12 items), CR1
+   two-tournament total                                 late-early  -0.196  SE  0.235  p 0.4097
+   wins in q                                            late-early  -0.017  SE  0.222  p 0.9406
+   wins in p                                            late-early  -0.180  SE  0.246  p 0.4701
+   wins in the tournament before p                      late-early  +0.041  SE  0.638  p 0.9495
+   championship in q                                    late-early  +0.119  SE  0.137  p 0.3953
+   championships in p and q                             late-early  +0.067  SE  0.137  p 0.6306
+   gap to the most wins in q                            late-early  +0.019  SE  0.236  p 0.9381
+   win rate against yokozuna and ozeki                  late-early  +0.042  SE  0.052  p 0.4255
+   yokozuna on the ranking                              late-early  -0.287  SE  0.348  p 0.4165
+   yokozuna with full attendance (>=10 w+l, no absence) late-early  -0.191  SE  0.313  p 0.5474
+   tournaments as ozeki up to q                         late-early  +3.119  SE  3.342  p 0.3582
+   earlier championships                                late-early  +0.470  SE  0.456  p 0.3102
+
+== D. Six tournaments after the decision: promoted against passed over (boundary sets)
+   yokozuna boundary set: promoted 14 records / 14 wrestlers; passed over 33 records / 23 wrestlers; in both groups 6; clusters 31
+      difference +0.1089; [CR1] SE 0.8052, p 0.8933; [CB] 95% [-1.456, +1.679] (2000 retained of 2000)
+   ozeki boundary (totals 31-33, >= 10 wins in q): promoted 30 records / 30 wrestlers; passed over 46 records / 36 wrestlers; in both groups 12; clusters 54
+      difference +0.3246; [CR1] SE 0.4193, p 0.4422; [CB] 95% [-0.482, +1.116] (2000 retained of 2000)
+
+== E. Units of the comparisons of §6.2 (records / distinct wrestlers)
+   promoted yokozuna: 29 records / 29 wrestlers (YY 12, other 17; early 16, late 13)
+   yokozuna boundary promoted: 14 records / 14 wrestlers
+   yokozuna boundary passed over: 33 records / 23 wrestlers
+   ozeki boundary promoted: 30 records / 30 wrestlers
+   ozeki boundary passed over: 46 records / 36 wrestlers
+   cluster-robust benchmark 2.80 x SE(CR1) for the boundary comparisons: yokozuna 2.25, ozeki 1.17 wins per tournament

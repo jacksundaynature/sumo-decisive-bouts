@@ -1,0 +1,28 @@
+
+== boundary: early = n <= 1986/01
+   candidates early 464, late 771; promotions early 13, late 16; non-YY promotions early 10, late 7
+   band 1 (yusho in q, not YY, total >= 25)     early 4/8  late 3/14  Fisher two-sided p=0.3426
+   band 2 (q tied or runner-up, total >= 25)    early 3/8  late 4/17  Fisher two-sided p=0.6396
+   bands 1+2 (boundary set)                     early 7/16  late 7/31  Fisher two-sided p=0.1823
+   YY                                           early 3/3  late 9/9  Fisher two-sided p=1.0000
+   ridge logistic (penalty 0.5, n=264, events=29): late coefficient -1.00; total +1.04, yusho count +1.98, yusho in q +0.31, D/J count +1.09
+
+== boundary: early = n <= 1988/01
+   candidates early 517, late 718; promotions early 16, late 13; non-YY promotions early 13, late 4
+   band 1 (yusho in q, not YY, total >= 25)     early 4/8  late 3/14  Fisher two-sided p=0.3426
+   band 2 (q tied or runner-up, total >= 25)    early 6/12  late 1/13  Fisher two-sided p=0.0302
+   bands 1+2 (boundary set)                     early 10/20  late 4/27  Fisher two-sided p=0.0123
+   YY                                           early 3/3  late 9/9  Fisher two-sided p=1.0000
+   ridge logistic (penalty 0.5, n=264, events=29): late coefficient -1.50; total +1.08, yusho count +1.97, yusho in q +0.43, D/J count +1.04
+
+== boundary: early = n <= 1990/01
+   candidates early 560, late 675; promotions early 16, late 13; non-YY promotions early 13, late 4
+   band 1 (yusho in q, not YY, total >= 25)     early 4/9  late 3/13  Fisher two-sided p=0.3762
+   band 2 (q tied or runner-up, total >= 25)    early 6/15  late 1/10  Fisher two-sided p=0.1794
+   bands 1+2 (boundary set)                     early 10/24  late 4/23  Fisher two-sided p=0.1107
+   YY                                           early 3/3  late 9/9  Fisher two-sided p=1.0000
+   ridge logistic (penalty 0.5, n=264, events=29): late coefficient -1.15; total +1.02, yusho count +2.07, yusho in q +0.43, D/J count +1.07
+
+== boundary-set candidates with n in 1986/03-1990/01 (affected by moving the boundary)
+   8 candidates: promoted 3, not promoted 5; with n <= 1988/01: 4 (promoted 3), with n > 1988/01: 4 (promoted 0)
+   YY candidates with n in 1986/03-1990/01: 0

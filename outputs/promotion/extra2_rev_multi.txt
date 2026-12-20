@@ -1,0 +1,19 @@
+
+== A. boundary items, promoted vs passed over (candidate-level): 36 tests; nominal p < 0.05: 3; surviving Holm: 0; minimum Holm-adjusted 0.241188
+   [all] two-tournament total                                       p=0.006700  Holm 0.241188
+   [early] two-tournament total                                     p=0.032148  Holm 1.000000
+   [early] wins in q                                                p=0.065647  Holm 1.000000
+   [early] wins before p                                            p=0.022349  Holm 0.782211
+
+== B. composition, early vs late (candidate-level): 12 tests; nominal p < 0.05: 0; surviving Holm: 0; minimum Holm-adjusted 1.000000
+
+== C. careers, all 29: 18 tests; nominal p < 0.05: 1; surviving Holm: 0; minimum Holm-adjusted 0.695665
+   absence rate: early vs late                                      p=0.038648  Holm 0.695665
+
+== D. careers, 27 retired: 18 tests; nominal p < 0.05: 1; surviving Holm: 0; minimum Holm-adjusted 0.547173
+   absence rate: early vs late                                      p=0.030398  Holm 0.547173
+
+== E. band tests (Fisher exact, full precision)
+   band 1: 4/8 vs 3/14, Fisher p = 0.342621
+   band 2: 6/12 vs 1/13, Fisher p = 0.030206
+   Holm-adjusted: band 1 0.342621, band 2 0.060412

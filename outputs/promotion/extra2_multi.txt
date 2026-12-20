@@ -1,0 +1,19 @@
+
+== Yokozuna boundary: 12 items x 3 periods (promoted vs passed over): 36 tests; nominal p < 0.05: 3; Bonferroni threshold 0.00139; surviving Bonferroni: 0; surviving Holm: 0
+   boundary [all] 2 場所計                                                   p=0.007  Bonferroni 0.252  Holm 0.252
+   boundary [early] 2 場所計                                                 p=0.033  Bonferroni 1.000  Holm 1.000
+   boundary [early] 直前場所の勝ち数                                              p=0.067  Bonferroni 1.000  Holm 1.000
+   boundary [early] 3 場所前の勝ち数                                             p=0.024  Bonferroni 0.864  Holm 0.840
+
+== Yokozuna boundary: composition early vs late (12 items): 12 tests; nominal p < 0.05: 0; Bonferroni threshold 0.00417; surviving Bonferroni: 0; surviving Holm: 0
+
+== Yokozuna careers (all 29): 6 measures x 3 comparisons: 18 tests; nominal p < 0.05: 1; Bonferroni threshold 0.00278; surviving Bonferroni: 0; surviving Holm: 0
+   career 休場率(日数): early vs late                                          p=0.035  Bonferroni 0.630  Holm 0.630
+
+== Yokozuna careers (retired 27): 6 measures x 3 comparisons: 18 tests; nominal p < 0.05: 1; Bonferroni threshold 0.00278; surviving Bonferroni: 0; surviving Holm: 0
+   career 休場率(日数): early vs late                                          p=0.032  Bonferroni 0.576  Holm 0.576
+
+== Yokozuna: early vs late promotion rate in two bands: 2 tests; nominal p < 0.05: 1; Bonferroni threshold 0.02500; surviving Bonferroni: 0; surviving Holm: 0
+   era band 直前が同点/次点・計25以上                                                p=0.031  Bonferroni 0.062  Holm 0.062
+
+== Post-promotion comparisons (yokozuna 2, ozeki 4): 6 tests; nominal p < 0.05: 0; Bonferroni threshold 0.00833; surviving Bonferroni: 0; surviving Holm: 0

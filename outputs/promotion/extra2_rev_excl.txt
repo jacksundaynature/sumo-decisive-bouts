@@ -1,0 +1,30 @@
+== 1. Eligibility: yokozuna
+   ozeki in p and q (q >= 1960/01, winners known) but not on the next roster: 17 records (17 wrestlers); of these in the boundary-set definition: 0; largest two-tournament total among them: 13; records with q = last tournament (no n yet): 3
+
+== 2. Eligibility: ozeki
+   sekiwake/komusubi otherwise eligible but not on the next Makuuchi roster: 0; with totals >= 31: 0
+
+== 3. Follow-up: six complete tournaments
+   not promoted, totals 22-24: 188; with six subsequent tournaments in the data: 187
+   promoted: 29 records, incomplete six-tournament windows: 0
+   boundary set: 47 records, incomplete six-tournament windows: 0
+   ozeki: promoted 67, incomplete windows 0; boundary 76, incomplete 0
+   yokozuna boundary passed over with at least one tournament off the roster in the window: 1
+
+== 4. Rank changes inside the six-tournament window (n..n+5) of the passed-over boundary records
+   yokozuna: 12 of 33 passed-over records include yokozuna rank within n..n+5
+   ozeki: 31 of 46 passed-over records include ozeki or yokozuna rank within n..n+5
+
+== 5. Classification
+   tournaments with a known winner: 401; with two or more wrestlers on the maximum recorded win total: 84 (the winner is among them in 84); winner without the maximum: 0
+   candidate results classified D: in p 23, in q 27; D means tied for the maximum recorded wins and not listed as champion; playoff results are not read
+
+== 6. Missing record entries in the yokozuna careers (29 promoted, tournaments ranked yokozuna from n)
+   empty records 3, entries omitted from short records 5, blank result entries 10
+   mean absence rate early / late (missing counted as 0 absence days): 0.209691 / 0.312750
+   mean absence rate early / late (empty = 15 days, omitted entries = absences, blanks unchanged): 0.225663 / 0.313375
+   mean absence rate early / late (empty, omitted and blank entries all absences): 0.227128 / 0.313375
+
+== 7. Win-field sensitivity (aggregate 'wins' field instead of the day-by-day count) for the boundary counts
+   day-by-day: candidates 1235, promotions 29, boundary early 10/20, late 4/27; types: YY 12/12 JJ 1/25 XX 0/859
+   aggregate : candidates 1235, promotions 29, boundary early 10/20, late 4/27; types: YY 12/12 JJ 1/24 XX 0/860

@@ -1,0 +1,125 @@
+=== A ===
+candidates 1235 promoted 29
+raw Ozeki->Yokozuna transitions: n>=196001: 29  q(prev)>=196001: 29  all: 30
+type  prom/count
+YY   12/12
+YD   1/2
+YJ   2/6
+YX   1/52
+DY   1/3
+DD   1/2
+DJ   0/4
+DX   0/14
+JY   6/15
+JD   2/7
+JJ   1/24
+JX   0/79
+XY   0/55
+XD   2/16
+XJ   0/84
+XX   0/860
+
+Total-wins table (prom/count), columns tot=24..30
+type     24     25     26     27     28     29     30   <24
+YY        -    1/1    4/4    1/1    4/4      -    2/2   0/0
+YD        -      -    1/1    0/1      -      -      -   0/0
+YJ        -    1/3    1/1    0/2      -      -      -   0/0
+YX      0/7    0/6    0/4    1/1      -      -      -   0/34
+DY      0/1    0/1      -      -    1/1      -      -   0/0
+DD      0/1      -      -    1/1      -      -      -   0/0
+DJ        -    0/2    0/1    0/1      -      -      -   0/0
+DX      0/1    0/3      -      -      -      -      -   0/10
+JY      0/1    1/6    2/2    2/3    1/1      -      -   0/2
+JD        -    0/1    1/4    1/1      -      -      -   0/1
+JJ     0/10    1/4    0/2      -      -      -      -   0/8
+JX      0/3      -    0/1      -      -      -      -   0/75
+XY     0/14    0/6    0/2      -      -      -      -   0/33
+XD      0/2      -      -      -      -      -      -   2/14
+XJ      0/3      -      -      -      -      -      -   0/81
+XX      0/5      -      -      -      -      -      -   0/855
+
+promoted list (anon):
+  R001 q=196109 n=196111 type=YY tot=25
+  R002 q=196109 n=196111 type=XD tot=23
+  R003 q=196401 n=196403 type=YX tot=27
+  R004 q=196501 n=196503 type=JY tot=26
+  R005 q=197001 n=197003 type=YY tot=26
+  R006 q=197001 n=197003 type=XD tot=23
+  R007 q=197301 n=197303 type=YY tot=28
+  R008 q=197305 n=197307 type=JY tot=28
+  R009 q=197407 n=197409 type=YD tot=26
+  R010 q=197805 n=197807 type=DD tot=27
+  R011 q=197907 n=197909 type=JD tot=27
+  R012 q=198107 n=198109 type=JY tot=27
+  R013 q=198307 n=198309 type=JY tot=27
+  R014 q=198607 n=198609 type=JD tot=26
+  R015 q=198705 n=198707 type=YJ tot=25
+  R016 q=198709 n=198711 type=JJ tot=25
+  R017 q=199007 n=199009 type=YY tot=28
+  R018 q=199301 n=199303 type=YY tot=27
+  R019 q=199411 n=199501 type=YY tot=30
+  R020 q=199805 n=199807 type=YY tot=26
+  R021 q=199905 n=199907 type=YY tot=26
+  R022 q=200301 n=200303 type=YY tot=28
+  R023 q=200705 n=200707 type=YY tot=28
+  R024 q=201209 n=201211 type=YY tot=30
+  R025 q=201403 n=201405 type=DY tot=28
+  R026 q=201701 n=201703 type=JY tot=26
+  R027 q=202107 n=202109 type=YJ tot=26
+  R028 q=202501 n=202503 type=JY tot=25
+  R029 q=202505 n=202507 type=YY tot=26
+non-YY promotions / high-scoring non-promotions (tot>=25, cq in YDJ, not YY):
+  R002 q=196103 type=YJ tot=25 prom=0
+  R003 q=196311 type=XY tot=25 prom=0
+  R004 q=196411 type=JJ tot=26 prom=0
+  R004 q=196501 type=JY tot=26 prom=1
+  R006 q=196805 type=JY tot=25 prom=0
+  R005 q=196911 type=JY tot=25 prom=0
+  R008 q=197305 type=JY tot=28 prom=1
+  R009 q=197407 type=YD tot=26 prom=1
+  R030 q=197703 type=JJ tot=25 prom=0
+  R010 q=197803 type=JD tot=26 prom=0
+  R010 q=197805 type=DD tot=27 prom=1
+  R011 q=197907 type=JD tot=27 prom=1
+  R012 q=198107 type=JY tot=27 prom=1
+  R013 q=198305 type=JJ tot=25 prom=0
+  R013 q=198307 type=JY tot=27 prom=1
+  R031 q=198403 type=XY tot=25 prom=0
+  R014 q=198607 type=JD tot=26 prom=1
+  R015 q=198705 type=YJ tot=25 prom=1
+  R016 q=198707 type=YJ tot=27 prom=0
+  R016 q=198709 type=JJ tot=25 prom=1
+  R017 q=198801 type=XY tot=25 prom=0
+  R017 q=198901 type=JD tot=26 prom=0
+  R017 q=198903 type=DJ tot=27 prom=0
+  R017 q=198905 type=JD tot=26 prom=0
+  R032 q=199107 type=DJ tot=26 prom=0
+  R032 q=199203 type=XY tot=25 prom=0
+  R019 q=199305 type=JY tot=25 prom=0
+  R019 q=199307 type=YD tot=27 prom=0
+  R019 q=199309 type=DJ tot=25 prom=0
+  R019 q=199405 type=XY tot=25 prom=0
+  R021 q=199407 type=JY tot=27 prom=0
+  R019 q=199409 type=XY tot=26 prom=0
+  R021 q=199501 type=JD tot=25 prom=0
+  R020 q=199701 type=DY tot=25 prom=0
+  R033 q=199711 type=XY tot=26 prom=0
+  R034 q=200207 type=JY tot=25 prom=0
+  R035 q=200411 type=YJ tot=25 prom=0
+  R023 q=200607 type=YJ tot=27 prom=0
+  R036 q=201201 type=XY tot=25 prom=0
+  R025 q=201403 type=DY tot=28 prom=1
+  R026 q=201605 type=JJ tot=26 prom=0
+  R026 q=201607 type=JJ tot=25 prom=0
+  R026 q=201701 type=JY tot=26 prom=1
+  R027 q=201705 type=DJ tot=25 prom=0
+  R037 q=202011 type=JY tot=25 prom=0
+  R027 q=202107 type=YJ tot=26 prom=1
+  R028 q=202501 type=JY tot=25 prom=1
+
+=== B ===
+early cands 517 prom 16 non-YY prom 13
+late  cands 718 prom 13 non-YY prom 4
+(1) cq=Y, not YY, tot>=25: early 4/8  late 3/14  Fisher two-sided p=0.3426  one-sided(early>late) p=0.1816
+(2) cq in D/J, tot>=25: early 6/12  late 1/13  Fisher two-sided p=0.03021  one-sided(early>late) p=0.02664
+(1)+(2): early 10/20  late 4/27  Fisher two-sided p=0.0123  one-sided(early>late) p=0.01106

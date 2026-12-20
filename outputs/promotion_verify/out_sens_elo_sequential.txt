@@ -1,0 +1,9 @@
+=== E ===
+total bouts 196964  bouts in >=1960: 189449
+ozeki, prev ozeki, prev Y              n=  1015 basho=  72 actual=0.6966 expected=0.7034 diff=-0.68pp  95%CI=[-4.21,+2.59]
+all ozeki                              n= 18108 basho= 399 actual=0.6338 expected=0.6371 diff=-0.33pp  95%CI=[-0.97,+0.37]
+ozeki, prev ozeki, prev D/J            n=  2095 basho= 138 actual=0.7045 expected=0.6945 diff=+1.01pp  95%CI=[-1.09,+3.03]
+yokozuna, prev Y                       n=  3444 basho= 250 actual=0.8185 expected=0.8268 diff=-0.83pp  95%CI=[-2.28,+0.59]
+ozeki prev Y, >=3 losses before        n=   249 basho=  51 actual=0.5100 expected=0.5942 diff=-8.42pp  95%CI=[-15.31,-1.68]
+yokozuna prev Y, >=3 losses before     n=   287 basho=  84 actual=0.5749 expected=0.6842 diff=-10.92pp  95%CI=[-16.94,-5.53]
+ozeki, prev Y (any rank)               n=  1283 basho=  91 actual=0.6929 expected=0.6913 diff=+0.16pp  95%CI=[-3.02,+3.19]

@@ -1,0 +1,14 @@
+NSIM=1000, NPERM=400, alpha=0.05 two-sided; normal data with the observed group SDs (ddof=1)
+comparison                                                              nA  nB   meanA   meanB obs diff    sdA    sdB | delta80(sim) | delta80(normal approx) | delta80 / pooled SD
+yokozuna 6-tournament wins: YY vs other promoted                        12  17  10.861  10.225   +0.636  1.932  2.092 |    2.208     |    2.111               |  1.09
+yokozuna 6-tournament wins: boundary promoted vs passed over            14  33  10.119  10.010   +0.109  2.155  2.651 |    2.276     |    2.066               |  0.90
+yokozuna 6-tournament wins: promoted early vs late                      16  13  10.979   9.885   +1.095  1.481  2.457 |    2.191     |    2.172               |  1.11
+yokozuna career tenure (tournaments): YY vs other                       12  17  33.667  27.059   +6.608 23.492 17.925 |   22.415     |   22.555               |  1.10
+yokozuna career tenure (tournaments): early vs late                     16  13  29.312  30.385   -1.072 19.369 22.142 |   22.221     |   21.897               |  1.08
+yokozuna career yusho per tournament as yokozuna: YY vs other           12  17   0.271   0.178   +0.094  0.174  0.142 |    0.171     |    0.171               |  1.09
+yokozuna career yusho per tournament as yokozuna: early vs late         16  13   0.213   0.221   -0.009  0.156  0.172 |    0.179     |    0.172               |  1.10
+yokozuna career absence rate (empty record = 0 days): YY vs other       12  17   0.230   0.274   -0.044  0.082  0.163 |    0.144     |    0.129               |  1.06
+yokozuna career absence rate (empty record = 0 days): early vs late     16  13   0.210   0.313   -0.103  0.110  0.146 |    0.138     |    0.137               |  1.09
+ozeki 6-tournament wins: total >= 34 vs <= 32                           31  19   9.188   8.982   +0.206  1.710  1.483 |    1.357     |    1.283               |  0.83
+ozeki 6-tournament wins: total >= 33 vs <= 32                           48  19   9.337   8.982   +0.354  1.756  1.483 |    1.285     |    1.188               |  0.76
+ozeki 6-tournament wins: boundary promoted vs passed over               30  46   9.267   8.942   +0.325  1.775  1.798 |    1.198     |    1.172               |  0.67

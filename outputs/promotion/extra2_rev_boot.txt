@@ -1,0 +1,37 @@
+== §4.2: all candidates with total >= 22 (columns: intercept, total-26, championships, championship in q, D/J count, late)
+   all candidates, n=264                    F ridge 0.5              full-sample late -1.502 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-2.280, -0.729]  (b) converged finite, no magnitude rule (1000): [-2.280, -0.729]
+   all candidates, n=264                    I ridge raw 0.1          full-sample late -1.814 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-3.288, -0.950]  (b) converged finite, no magnitude rule (1000): [-3.288, -0.950]
+   all candidates, n=264                    I ridge raw 1            full-sample late -1.275 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-1.832, -0.597]  (b) converged finite, no magnitude rule (1000): [-1.832, -0.597]
+   all candidates, n=264                    I ridge raw 10           full-sample late -0.382 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-0.560, -0.133]  (b) converged finite, no magnitude rule (1000): [-0.560, -0.133]
+   all candidates, n=264                    I Firth (indep.py)       full-sample late -1.756 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-3.463, -0.953]  (b) converged finite, no magnitude rule (1000): [-3.463, -0.953]
+
+== §4.3: boundary set, 47 candidates (late first, then covariates added)
+   M1 late                                  F ridge 0.5              full-sample late -1.414 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-2.378, -0.408]  (b) converged finite, no magnitude rule (1000): [-2.378, -0.408]
+   M1 late                                  I Firth (indep_fgh.py)   full-sample late -1.653 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-3.133, -0.426]  (b) converged finite, no magnitude rule (1000): [-3.133, -0.426]
+   M1 late                                  I ridge std 1            full-sample late -1.565 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-2.962, -0.496]  (b) converged finite, no magnitude rule (1000): [-2.962, -0.496]
+   M2 + total, championship in q            F ridge 0.5              full-sample late -1.467 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-2.571, -0.380]  (b) converged finite, no magnitude rule (1000): [-2.571, -0.380]
+   M2 + total, championship in q            I Firth (indep_fgh.py)   full-sample late -1.730 (ok) | retained 942, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 58 [large: column 0 58]
+                                                                     interval (a) retained: [-3.569, -0.542]  (b) converged finite, no magnitude rule (1000): [-3.823, -0.539]
+   M2 + total, championship in q            I ridge std 1            full-sample late -1.648 (ok) | retained 981, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 19 [large: column 0 19]
+                                                                     interval (a) retained: [-3.100, -0.326]  (b) converged finite, no magnitude rule (1000): [-3.112, -0.289]
+   M3 + gap, rate vs yokozuna/ozeki         F ridge 0.5              full-sample late -1.403 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-2.523, -0.262]  (b) converged finite, no magnitude rule (1000): [-2.523, -0.262]
+   M3 + gap, rate vs yokozuna/ozeki         I Firth (indep_fgh.py)   full-sample late -1.547 (ok) | retained 885, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 115 [large: column 0 115]
+                                                                     interval (a) retained: [-3.526, -0.253]  (b) converged finite, no magnitude rule (1000): [-4.617, -0.184]
+   M3 + gap, rate vs yokozuna/ozeki         I ridge std 1            full-sample late -1.551 (ok) | retained 974, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 26 [large: column 0 26]
+                                                                     interval (a) retained: [-3.094, -0.291]  (b) converged finite, no magnitude rule (1000): [-3.119, -0.304]
+   M4 + number of yokozuna                  F ridge 0.5              full-sample late -1.401 (ok) | retained 1000, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 0
+                                                                     interval (a) retained: [-2.517, -0.271]  (b) converged finite, no magnitude rule (1000): [-2.517, -0.271]
+   M4 + number of yokozuna                  I Firth (indep_fgh.py)   full-sample late -1.504 (ok) | retained 857, one-class 0, singular 0, nonfinite 0, nonconverged 2, large 141 [large: column 0 141]
+                                                                     interval (a) retained: [-3.432, +0.101]  (b) converged finite, no magnitude rule (998): [-5.694, +0.345]
+   M4 + number of yokozuna                  I ridge std 1            full-sample late -1.563 (ok) | retained 976, one-class 0, singular 0, nonfinite 0, nonconverged 0, large 24 [large: column 0 24]
+                                                                     interval (a) retained: [-3.104, -0.292]  (b) converged finite, no magnitude rule (1000): [-3.082, -0.270]

@@ -1,0 +1,259 @@
+=== A ===
+candidates 1235 promoted 29
+raw Ozeki->Yokozuna transitions: n>=196001: 29  q(prev)>=196001: 29  all: 30
+type  prom/count
+YY   12/12
+YD   1/2
+YJ   2/6
+YX   1/52
+DY   1/3
+DD   1/2
+DJ   0/4
+DX   0/14
+JY   6/15
+JD   2/7
+JJ   1/25
+JX   0/79
+XY   0/55
+XD   2/16
+XJ   0/84
+XX   0/859
+
+Total-wins table (prom/count), columns tot=24..30
+type     24     25     26     27     28     29     30   <24
+YY        -    1/1    4/4    1/1    4/4      -    2/2   0/0
+YD        -      -    1/1    0/1      -      -      -   0/0
+YJ        -    1/3    1/1    0/2      -      -      -   0/0
+YX      0/7    0/6    0/4    1/1      -      -      -   0/34
+DY      0/1    0/1      -      -    1/1      -      -   0/0
+DD      0/1      -      -    1/1      -      -      -   0/0
+DJ        -    0/2    0/1    0/1      -      -      -   0/0
+DX      0/1    0/3      -      -      -      -      -   0/10
+JY      0/1    1/6    2/2    2/3    1/1      -      -   0/2
+JD        -    0/1    1/4    1/1      -      -      -   0/1
+JJ     0/10    1/4    0/2      -      -      -      -   0/9
+JX      0/3      -    0/1      -      -      -      -   0/75
+XY     0/14    0/6    0/2      -      -      -      -   0/33
+XD      0/2      -      -      -      -      -      -   2/14
+XJ      0/3      -      -      -      -      -      -   0/81
+XX      0/5      -      -      -      -      -      -   0/854
+
+promoted list (anon):
+  R001 q=196109 n=196111 type=YY tot=25
+  R002 q=196109 n=196111 type=XD tot=23
+  R003 q=196401 n=196403 type=YX tot=27
+  R004 q=196501 n=196503 type=JY tot=26
+  R005 q=197001 n=197003 type=YY tot=26
+  R006 q=197001 n=197003 type=XD tot=23
+  R007 q=197301 n=197303 type=YY tot=28
+  R008 q=197305 n=197307 type=JY tot=28
+  R009 q=197407 n=197409 type=YD tot=26
+  R010 q=197805 n=197807 type=DD tot=27
+  R011 q=197907 n=197909 type=JD tot=27
+  R012 q=198107 n=198109 type=JY tot=27
+  R013 q=198307 n=198309 type=JY tot=27
+  R014 q=198607 n=198609 type=JD tot=26
+  R015 q=198705 n=198707 type=YJ tot=25
+  R016 q=198709 n=198711 type=JJ tot=25
+  R017 q=199007 n=199009 type=YY tot=28
+  R018 q=199301 n=199303 type=YY tot=27
+  R019 q=199411 n=199501 type=YY tot=30
+  R020 q=199805 n=199807 type=YY tot=26
+  R021 q=199905 n=199907 type=YY tot=26
+  R022 q=200301 n=200303 type=YY tot=28
+  R023 q=200705 n=200707 type=YY tot=28
+  R024 q=201209 n=201211 type=YY tot=30
+  R025 q=201403 n=201405 type=DY tot=28
+  R026 q=201701 n=201703 type=JY tot=26
+  R027 q=202107 n=202109 type=YJ tot=26
+  R028 q=202501 n=202503 type=JY tot=25
+  R029 q=202505 n=202507 type=YY tot=26
+non-YY promotions / high-scoring non-promotions (tot>=25, cq in YDJ, not YY):
+  R002 q=196103 type=YJ tot=25 prom=0
+  R003 q=196311 type=XY tot=25 prom=0
+  R004 q=196411 type=JJ tot=26 prom=0
+  R004 q=196501 type=JY tot=26 prom=1
+  R006 q=196805 type=JY tot=25 prom=0
+  R005 q=196911 type=JY tot=25 prom=0
+  R008 q=197305 type=JY tot=28 prom=1
+  R009 q=197407 type=YD tot=26 prom=1
+  R030 q=197703 type=JJ tot=25 prom=0
+  R010 q=197803 type=JD tot=26 prom=0
+  R010 q=197805 type=DD tot=27 prom=1
+  R011 q=197907 type=JD tot=27 prom=1
+  R012 q=198107 type=JY tot=27 prom=1
+  R013 q=198305 type=JJ tot=25 prom=0
+  R013 q=198307 type=JY tot=27 prom=1
+  R031 q=198403 type=XY tot=25 prom=0
+  R014 q=198607 type=JD tot=26 prom=1
+  R015 q=198705 type=YJ tot=25 prom=1
+  R016 q=198707 type=YJ tot=27 prom=0
+  R016 q=198709 type=JJ tot=25 prom=1
+  R017 q=198801 type=XY tot=25 prom=0
+  R017 q=198901 type=JD tot=26 prom=0
+  R017 q=198903 type=DJ tot=27 prom=0
+  R017 q=198905 type=JD tot=26 prom=0
+  R032 q=199107 type=DJ tot=26 prom=0
+  R032 q=199203 type=XY tot=25 prom=0
+  R019 q=199305 type=JY tot=25 prom=0
+  R019 q=199307 type=YD tot=27 prom=0
+  R019 q=199309 type=DJ tot=25 prom=0
+  R019 q=199405 type=XY tot=25 prom=0
+  R021 q=199407 type=JY tot=27 prom=0
+  R019 q=199409 type=XY tot=26 prom=0
+  R021 q=199501 type=JD tot=25 prom=0
+  R020 q=199701 type=DY tot=25 prom=0
+  R033 q=199711 type=XY tot=26 prom=0
+  R034 q=200207 type=JY tot=25 prom=0
+  R035 q=200411 type=YJ tot=25 prom=0
+  R023 q=200607 type=YJ tot=27 prom=0
+  R036 q=201201 type=XY tot=25 prom=0
+  R025 q=201403 type=DY tot=28 prom=1
+  R026 q=201605 type=JJ tot=26 prom=0
+  R026 q=201607 type=JJ tot=25 prom=0
+  R026 q=201701 type=JY tot=26 prom=1
+  R027 q=201705 type=DJ tot=25 prom=0
+  R037 q=202011 type=JY tot=25 prom=0
+  R027 q=202107 type=YJ tot=26 prom=1
+  R028 q=202501 type=JY tot=25 prom=1
+
+=== B ===
+early cands 517 prom 16 non-YY prom 13
+late  cands 718 prom 13 non-YY prom 4
+(1) cq=Y, not YY, tot>=25: early 4/8  late 3/14  Fisher two-sided p=0.3426  one-sided(early>late) p=0.1816
+(2) cq in D/J, tot>=25: early 6/12  late 1/13  Fisher two-sided p=0.03021  one-sided(early>late) p=0.02664
+(1)+(2): early 10/20  late 4/27  Fisher two-sided p=0.0123  one-sided(early>late) p=0.01106
+
+=== C ===
+n = 264 events = 29
+ridge lam=0.1  const=-3.673 tot-26=+1.023 nY=+2.875 qY=+0.290 nDJ=+1.603 late=-1.814
+               late: boot(rikishi) SE=0.573 95%CI=[-3.320,-1.060] P(late<0)=0.999 (B=1000, dropped=0)
+ridge lam=1    const=-2.062 tot-26=+1.098 nY=+1.507 qY=+0.455 nDJ=+0.740 late=-1.275
+               late: boot(rikishi) SE=0.325 95%CI=[-1.903,-0.640] P(late<0)=1.000 (B=1000, dropped=0)
+ridge lam=10   const=-1.161 tot-26=+0.929 nY=+0.467 qY=+0.239 nDJ=+0.110 late=-0.382
+               late: boot(rikishi) SE=0.104 95%CI=[-0.559,-0.158] P(late<0)=1.000 (B=1000, dropped=0)
+Firth          const=-3.833 tot-26=+0.894 nY=+3.029 qY=+0.150 nDJ=+1.701 late=-1.756
+               late: boot(rikishi) SE=0.653 95%CI=[-3.363,-0.895] P(late<0)=1.000 (B=500, dropped=0)
+
+=== D ===
+promoted: YY vs others
+  YY: n=12  non-YY: n=17  (windows<6 basho: 0)
+    wins/basho         10.861 vs 10.225  diff=+0.636  perm p=0.4257
+    absent days/basho   1.181 vs  1.569  diff=-0.388  perm p=0.6087
+    yusho in 6          2.083 vs  1.471  diff=+0.613  perm p=0.2362
+band (tot>=25, cq in YDJ, not YY): promoted vs passed over  [candidate-level]
+  promoted: n=14  passed: n=33  (windows<6 basho: 0)
+    wins/basho         10.119 vs 10.010  diff=+0.109  perm p=0.8990
+    absent days/basho   1.750 vs  1.207  diff=+0.543  perm p=0.3756
+    yusho in 6          1.571 vs  1.152  diff=+0.420  perm p=0.3417
+  same, rikishi-level (mean within rikishi per group)
+  promoted: n=14  passed: n=23  (windows<6 basho: 0)
+    wins/basho         10.119 vs  9.494  diff=+0.625  perm p=0.4947
+    absent days/basho   1.750 vs  1.609  diff=+0.141  perm p=0.8452
+    yusho in 6          1.571 vs  0.933  diff=+0.639  perm p=0.1071
+  rikishi in both groups: 6
+  passed-over excluding rikishi later promoted from this band:
+  promoted: n=14  passed(excl): n=26  (windows<6 basho: 0)
+    wins/basho         10.119 vs 10.071  diff=+0.049  perm p=0.9475
+    absent days/basho   1.750 vs  1.115  diff=+0.635  perm p=0.3106
+    yusho in 6          1.571 vs  1.038  diff=+0.533  perm p=0.2831
+  passed-over rikishi ever promoted (any route): 15 of 23
+
+=== E ===
+total bouts 196964  bouts in >=1960: 189449
+ozeki, prev ozeki, prev Y              n=  1015 basho=  72 actual=0.6966 expected=0.7034 diff=-0.68pp  95%CI=[-4.20,+2.82]
+all ozeki                              n= 18108 basho= 399 actual=0.6338 expected=0.6371 diff=-0.33pp  95%CI=[-1.01,+0.33]
+ozeki, prev ozeki, prev D/J            n=  2095 basho= 138 actual=0.7045 expected=0.6945 diff=+1.01pp  95%CI=[-1.01,+3.07]
+yokozuna, prev Y                       n=  3444 basho= 250 actual=0.8185 expected=0.8268 diff=-0.83pp  95%CI=[-2.30,+0.54]
+ozeki prev Y, >=3 losses before        n=   249 basho=  51 actual=0.5100 expected=0.5942 diff=-8.42pp  95%CI=[-15.38,-1.41]
+yokozuna prev Y, >=3 losses before     n=   287 basho=  84 actual=0.5749 expected=0.6842 diff=-10.92pp  95%CI=[-16.77,-5.48]
+ozeki, prev Y (any rank)               n=  1283 basho=  91 actual=0.6929 expected=0.6913 diff=+0.16pp  95%CI=[-2.79,+3.05]
+
+=== LOG ===
+record missing: 195807 Juryo Juryo 4 West id-hidden (wins field=0)
+record missing: 195905 Juryo Juryo 3 West id-hidden (wins field=0)
+record missing: 195911 Juryo Juryo 18 West id-hidden (wins field=0)
+record missing: 196007 Juryo Juryo 4 East id-hidden (wins field=0)
+record missing: 196007 Juryo Juryo 5 West id-hidden (wins field=0)
+record missing: 196009 Juryo Juryo 18 East id-hidden (wins field=0)
+record missing: 196011 Juryo Juryo 10 East id-hidden (wins field=0)
+record missing: 196101 Juryo Juryo 17 East id-hidden (wins field=0)
+record missing: 196103 Juryo Juryo 6 West id-hidden (wins field=0)
+record missing: 196107 Juryo Juryo 10 East id-hidden (wins field=0)
+record missing: 196111 Juryo Juryo 18 West id-hidden (wins field=0)
+record missing: 196203 Juryo Juryo 4 East id-hidden (wins field=0)
+record missing: 196203 Juryo Juryo 2 West id-hidden (wins field=0)
+record missing: 196205 Juryo Juryo 2 West id-hidden (wins field=0)
+record missing: 196303 Juryo Juryo 11 West id-hidden (wins field=0)
+record missing: 196311 Juryo Juryo 4 West id-hidden (wins field=0)
+record missing: 196401 Juryo Juryo 5 East id-hidden (wins field=0)
+record missing: 196403 Juryo Juryo 12 East id-hidden (wins field=0)
+record missing: 196501 Juryo Juryo 1 West id-hidden (wins field=0)
+record missing: 196505 Juryo Juryo 1 West id-hidden (wins field=0)
+record missing: 196507 Juryo Juryo 3 West id-hidden (wins field=0)
+record missing: 196601 Juryo Juryo 6 East id-hidden (wins field=0)
+record missing: 196607 Juryo Juryo 13 West id-hidden (wins field=0)
+record missing: 196609 Juryo Juryo 1 East id-hidden (wins field=0)
+record missing: 196705 Juryo Juryo 2 West id-hidden (wins field=0)
+record missing: 196709 Juryo Juryo 4 East id-hidden (wins field=0)
+record missing: 196805 Juryo Juryo 8 West id-hidden (wins field=0)
+record missing: 196807 Juryo Juryo 5 West id-hidden (wins field=0)
+record missing: 197011 Juryo Juryo 1 West id-hidden (wins field=0)
+record missing: 197211 Juryo Juryo 6 East id-hidden (wins field=0)
+record length 6: 197401 Makuuchi Ozeki 2 West
+record missing: 197407 Makuuchi Yokozuna 1 West id-hidden (wins field=0)
+record missing: 197607 Juryo Juryo 5 West id-hidden (wins field=0)
+record missing: 197609 Makuuchi Maegashira 11 East id-hidden (wins field=0)
+record missing: 197609 Juryo Juryo 5 West id-hidden (wins field=0)
+record missing: 197709 Juryo Juryo 6 East id-hidden (wins field=0)
+record missing: 198103 Juryo Juryo 5 West id-hidden (wins field=0)
+record missing: 198111 Juryo Juryo 9 East id-hidden (wins field=0)
+record missing: 198111 Juryo Juryo 4 West id-hidden (wins field=0)
+record missing: 198111 Juryo Juryo 8 West id-hidden (wins field=0)
+record missing: 198207 Juryo Juryo 3 West id-hidden (wins field=0)
+record missing: 198401 Juryo Juryo 6 West id-hidden (wins field=0)
+record missing: 198403 Juryo Juryo 5 West id-hidden (wins field=0)
+record missing: 198409 Juryo Juryo 2 West id-hidden (wins field=0)
+record missing: 198411 Juryo Juryo 1 West id-hidden (wins field=0)
+record missing: 198607 Juryo Juryo 2 West id-hidden (wins field=0)
+record missing: 198701 Juryo Juryo 4 West id-hidden (wins field=0)
+record missing: 198707 Juryo Juryo 13 West id-hidden (wins field=0)
+record missing: 198801 Makuuchi Yokozuna 2 East id-hidden (wins field=0)
+record missing: 198811 Makuuchi Maegashira 9 East id-hidden (wins field=0)
+record missing: 199205 Makuuchi Yokozuna 1 East id-hidden (wins field=0)
+record length 5: 199609 Juryo Juryo 11 West
+record missing: 199611 Makuuchi Maegashira 14 West id-hidden (wins field=0)
+record missing: 200505 Juryo Juryo 8 East id-hidden (wins field=0)
+record missing: 200705 Makuuchi Ozeki 2 West id-hidden (wins field=0)
+record missing: 200707 Juryo Juryo 14 East id-hidden (wins field=0)
+record missing: 200809 Makuuchi Maegashira 3 West id-hidden (wins field=0)
+record missing: 200809 Juryo Juryo 6 East id-hidden (wins field=0)
+record missing: 201007 Makuuchi Ozeki 2 West id-hidden (wins field=0)
+record missing: 201105 Makuuchi Maegashira 7 East id-hidden (wins field=0)
+record missing: 201105 Makuuchi Maegashira 10 East id-hidden (wins field=0)
+record missing: 201105 Makuuchi Maegashira 11 East id-hidden (wins field=0)
+record missing: 201105 Makuuchi Maegashira 12 East id-hidden (wins field=0)
+record missing: 201105 Makuuchi Maegashira 13 East id-hidden (wins field=0)
+record missing: 201105 Makuuchi Maegashira 1 West id-hidden (wins field=0)
+record missing: 201105 Juryo Juryo 6 East id-hidden (wins field=0)
+record missing: 201105 Juryo Juryo 7 East id-hidden (wins field=0)
+record missing: 201105 Juryo Juryo 10 East id-hidden (wins field=0)
+record missing: 201105 Juryo Juryo 14 East id-hidden (wins field=0)
+record missing: 201105 Juryo Juryo 2 West id-hidden (wins field=0)
+record missing: 201105 Juryo Juryo 3 West id-hidden (wins field=0)
+record missing: 201105 Juryo Juryo 4 West id-hidden (wins field=0)
+record missing: 201105 Juryo Juryo 5 West id-hidden (wins field=0)
+record missing: 201105 Juryo Juryo 11 West id-hidden (wins field=0)
+record missing: 201309 Juryo Juryo 3 East id-hidden (wins field=0)
+record missing: 201311 Makuuchi Maegashira 16 East id-hidden (wins field=0)
+record missing: 201501 Juryo Juryo 6 West id-hidden (wins field=0)
+record missing: 201901 Makuuchi Maegashira 9 East id-hidden (wins field=0)
+record length 5: 201909 Juryo Juryo 7 West
+record missing: 202007 Juryo Juryo 2 West id-hidden (wins field=0)
+record missing: 202009 Juryo Juryo 12 East id-hidden (wins field=0)
+record length 10: 202103 Makuuchi Yokozuna 1 West
+record missing: 202305 Makuuchi Maegashira 13 West id-hidden (wins field=0)
+record missing: 202403 Juryo Juryo 3 East id-hidden (wins field=0)
+empty makuuchi rosters: ['195801', '201103', '202005']
+makuuchi wins-field != record-derived wins: 61 entries, basho ['195805', '195809', '195811', '196309', '196503', '196505', '197409', '197811']
+one-sided/non-mutual win-loss entries skipped (counted per side): 4958

@@ -1,4 +1,8 @@
-# When a bout decides something
+# Sumo: decisive bouts and promotion criteria
+
+Two AI-produced statistical reports on professional sumo, 1960–2026, with their scripts, outputs and AI reviews.
+
+## 1. When a bout decides something (AMR-2026-015)
 
 Win rates in professional sumo bouts with something at stake (the 7–7 mark on the last day, days 13–14,
 an ozeki under demotion threat, the loss of Juryo status, a promotion run to ozeki), compared with the win
@@ -12,7 +16,45 @@ literature search described in the paper. The paper is a statistical description
 not claim that any wrestler, bout or organisation was involved in any irregularity, the data cannot separate the
 possible sources of an excess win rate, no wrestler is named, and nothing is recommended.
 
-## Contents
+## 2. Promotion to yokozuna and ozeki (AMR-2026-016)
+
+The records that preceded promotion to the two highest ranks, how the observed promotion fractions changed over
+time, and results after promotion. Same status as above: written by an AI system, recomputed by a separate Claude
+instance, reviewed once by OpenAI Codex (which recomputed the main tables from the definitions), revised, and not
+reviewed again. **Not peer reviewed. No human has checked any computation.** The report does not evaluate any
+promotion or non-promotion decision or any body that makes them, recommends nothing, and names no wrestler; it is
+not anonymous, because rare cells of its tables can be matched to public records.
+
+| Path | Contents |
+|---|---|
+| `papers/promotion-criteria/paper.md`, `check_numbers.md` | the paper and the source of each number |
+| `reviews/REQ-303.md`, `reviews/ANS-303.md`, `reviews/response_to_ANS-303.md` | request, report (on the draft), responses |
+| `scripts/promotion/`, `outputs/promotion/` | first implementation (`yokozuna.py`, `yokozuna2.py`, `ozeki.py`), additional checks (`extra2_*.py`) and outputs |
+| `scripts/promotion_verify/`, `outputs/promotion_verify/` | independent implementation and its outputs |
+
+```
+python3 scripts/analysis/fetch.py            # data/      (rankings and records)
+python3 scripts/promotion/fetch_basho.py     # data_basho/ (tournament winners)
+cd scripts/promotion
+python3 -W ignore yokozuna.py  > ../../outputs/promotion/result_yokozuna.txt   # uses scripts/analysis/analyze4.py for the Elo part
+python3 -W ignore yokozuna2.py > ../../outputs/promotion/result_yokozuna2.txt
+python3 -W ignore ozeki.py     > ../../outputs/promotion/result_ozeki.txt
+for f in extra2_prior extra2_power extra2_era extra2_drop extra2_multi extra2_rev_sep extra2_rev_cluster \
+         extra2_rev_boot extra2_rev_censor extra2_rev_excl extra2_rev_lit extra2_rev_multi extra2_rev_manifest; do
+  python3 -W ignore $f.py > ../../outputs/promotion/$f.txt
+done
+cd ../promotion_verify
+python3 indep.py > ../../outputs/promotion_verify/out.txt
+python3 indep_fgh.py record > ../../outputs/promotion_verify/out_fgh_record.txt
+python3 indep_fgh.py field  > ../../outputs/promotion_verify/out_fgh_field.txt
+```
+
+`-W ignore` hides floating-point warnings printed by the linear-algebra library on some machines; the coefficients
+are unchanged. Re-run in this layout with identical output: `yokozuna.py`, `yokozuna2.py`, `ozeki.py`, `indep.py`,
+`indep_fgh.py record` and ten of the `extra2_*` programs (listed in `reviews/response_to_ANS-303.md`, item 14).
+The others were not re-run after the paths were changed.
+
+## Contents (report 1)
 
 | Path | Contents |
 |---|---|

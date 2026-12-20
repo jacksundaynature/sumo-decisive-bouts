@@ -1,0 +1,21 @@
+== (10) ozeki candidates with totals >= 33
+   promoted: 48; a or p not san'yaku 7; a tournament below 10 wins 15; both 2; at least one 20; neither 28
+   not promoted: 15; a or p not san'yaku 13; a tournament below 10 wins 6; both 4; at least one 15; neither 0
+   with three san'yaku tournaments: promoted 41/43; all totals >= 33: 48/63
+   with three san'yaku tournaments and at least 10 wins in each: promoted 28/28
+
+== (11) run tournaments
+   run tournaments: 72; distinct wrestlers: 43; run tournaments with a 15-entry record: 72
+   Makuuchi entries with more than 15 day entries (two results on one day): 0
+
+== (12) Brunello and Yamamura sub-periods
+   sekiwake 1972/01-2023/05 (published Table 2: 626 records, 454 / 172): records 633 of 118 wrestlers
+      split by tournament date (draft): 481 / 152 records; wrestlers 90 / 35
+      split by the wrestler's latest year (footnote 15): 460 / 173 records; wrestlers 83 / 35
+      cohort before 2010: >= 33: 30/37; < 33: 7/423; raw difference +0.794
+      cohort from 2010: >= 33: 9/12; < 33: 4/161; raw difference +0.725
+   ozeki 1990/01-2023/05 (published Table 5: 671 records, 313 / 358; 30 wrestlers, 15 / 15): records 675 of 32 wrestlers
+      split by tournament date (draft): 415 / 260 records; wrestlers 20 / 16
+      split by the wrestler's latest year (footnote 15): 315 / 360 records; wrestlers 16 / 16
+      cohort before 2010: >= 36: 6/35; < 36: 1/280; raw difference +0.168
+      cohort from 2010: >= 36: 4/9; < 36: 0/351; raw difference +0.444

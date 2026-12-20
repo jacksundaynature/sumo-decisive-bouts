@@ -1,0 +1,58 @@
+candidates 1235, promoted 29
+
+== (a) runs that begin with a yusho won as ozeki
+definition: start = tournament q >= 1960/01 in which an ozeki won the yusho and was still ozeki (not yokozuna) in the next tournament q+1;
+            success = yokozuna in tournament q+2 (i.e. promoted after q+1). 'second yusho' = also won the yusho in q+1.
+   starts 1960/01-2020/09                       runs  63, promoted 14, of which with a yusho in q+1 11; q+1 category among the promoted {'Y': 11, 'X': 1, 'D': 1, 'J': 1}
+   starts 1960/01-1988/11                       runs  25, promoted  6, of which with a yusho in q+1  3; q+1 category among the promoted {'Y': 3, 'X': 1, 'D': 1, 'J': 1}
+   starts 1989/01-2020/09                       runs  38, promoted  8, of which with a yusho in q+1  8; q+1 category among the promoted {'Y': 8}
+   starts 1960/01-2026/09 (all)                 runs  71, promoted 16, of which with a yusho in q+1 12; q+1 category among the promoted {'Y': 12, 'X': 1, 'D': 1, 'J': 2}
+   starts 1989/01-2026/09                       runs  46, promoted 10, of which with a yusho in q+1  9; q+1 category among the promoted {'Y': 9, 'J': 1}
+   promotions (1960 on) whose previous-but-one tournament p was a yusho as ozeki (c1 = Y): 16 of 29 ; with first yokozuna tournament n <= 2020/11: 14 of 26
+   promotions with n <= 1988/11: 16; YY 3; no yusho in q (c2 != Y) 9 (c2 = D 6, J 2, X 1)
+   promotions with n in 1989/01-2020/11: 10; types {'YY': 8, 'DY': 1, 'JY': 1}; yusho in q 10; yusho in both p and q 8; at least one yusho in p or q 10
+   promotions with n in 1989/01-2026/11: 13; types {'YY': 9, 'DY': 1, 'JY': 2, 'YJ': 1}; yusho in q 12; yusho in both p and q 9; at least one yusho in p or q 13
+   ozeki->yokozuna transitions in the whole data (from 1958/03): 30; of which with n < 1960/01: 1
+
+== (b) yusho / runner-up combinations over the two tournaments (candidates of §2, two-tournament total >= 23)
+definition: R = runner-up = our D (tied, lost the yusho) or J; order = (p, q) = (earlier, later).
+   q <= 2024/01: 183 candidates with total >= 23
+      YY: 11/11 = 100%
+      YR: 3/8 = 38%
+      RY: 6/16 = 38%
+      RR: 4/30 = 13%
+      YX: 1/27 = 4%
+      XY: 0/33 = 0%
+   all (q <= 2026/09): 186 candidates with total >= 23
+      YY: 12/12 = 100%
+      YR: 3/8 = 38%
+      RY: 7/17 = 41%
+      RR: 4/31 = 13%
+      YX: 1/27 = 4%
+      XY: 0/33 = 0%
+
+== (c) wins before and after promotion (yokozuna); tournaments missing from the Makuuchi roster count 0 wins
+   all 29 promotions (n 1961/11-2025/07): n=29; before: last 3 37.1, last 2 26.6, last 1 13.55; after: first 3 33.7, first 2 22.7, first 1 10.48; difference 3 vs 3 -3.3
+   25 promotions with n 1965/03-2025/03: n=25; before: last 3 37.3, last 2 26.8, last 1 13.68; after: first 3 33.5, first 2 22.5, first 1 10.32; difference 3 vs 3 -3.8
+   24 promotions with n 1970/03-2025/03: n=24; before: last 3 37.2, last 2 26.8, last 1 13.71; after: first 3 33.4, first 2 22.5, first 1 10.29; difference 3 vs 3 -3.8
+
+== (d) simple threshold comparisons in the samples of Brunello & Yamamura (2023), our definitions
+   sekiwake records with a previous tournament outside the Makuuchi roster (counted as 0 wins): 2
+   sekiwake 1972/01-2023/05: records 633, wrestlers 118, promoted 50 (0.079); >= 33: 49 (0.077), promoted 39/49 = 0.796; < 33: promoted 11/584 = 0.019; difference +0.777; mean yusho in 3 0.082
+   sekiwake 1972/01-2009/11: records 481, wrestlers 90, promoted 37 (0.077); >= 33: 37 (0.077), promoted 30/37 = 0.811; < 33: promoted 7/444 = 0.016; difference +0.795; mean yusho in 3 0.069
+   sekiwake 2010/01-2023/05: records 152, wrestlers 35, promoted 13 (0.086); >= 33: 12 (0.079), promoted 9/12 = 0.750; < 33: promoted 4/140 = 0.029; difference +0.721; mean yusho in 3 0.125
+   ozeki 1990/01-2023/05: records 675, wrestlers 32, promoted 11 (0.016); >= 36: 44 (0.065), promoted 10/44 = 0.227; < 36: promoted 1/631 = 0.002; difference +0.226; mean yusho in 3 0.206
+   ozeki 1990/01-2009/11: records 415, wrestlers 20, promoted 7 (0.017); >= 36: 37 (0.089), promoted 6/37 = 0.162; < 36: promoted 1/378 = 0.003; difference +0.160; mean yusho in 3 0.255
+   ozeki 2010/01-2023/05: records 260, wrestlers 16, promoted 4 (0.015); >= 36: 7 (0.027), promoted 4/7 = 0.571; < 36: promoted 0/253 = 0.000; difference +0.571; mean yusho in 3 0.127
+   ozeki 1990/01-2023/05 with >= 36: promoted / not, by yusho count in the 3 tournaments: 0 yusho 0/9, 1 yusho 2/24, 2 yusho 8/11, 3 yusho 0/0
+
+== (e) ozeki: counts corresponding to tachiai.org (2019, 2020, 2022), Ozeki Analytics (2024-01-10) and nippon.com (2022)
+definition: candidates of ozeki.py (sekiwake/komusubi in q, Makuuchi in a, p, q and on the roster of n, never ozeki before); first-time promotions only
+   first-time promotions 67: total < 33 19, = 33 17, > 33 31; mean 33.30, median 33
+   promotions with n <= 1989/01: 33; total <= 31: 10; min total 28
+   promotions with n >= 1989/03: 34; total <= 31: 0; min total 32
+   latest promotion with total <= 31: n in 1985 (year only); promotions with total < 33 after n=1985/11: 5 of 19
+   candidates with n 1990/01-2020/01, total 31: promoted 0/16
+   candidates with n 1990/01-2020/01, total 32: promoted 3/12
+   candidates with n 1990/01-2020/01, total 33-34: promoted 13/19
+   candidates with n 1990/01-2020/01, total >=35: promoted 10/11

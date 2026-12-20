@@ -1,0 +1,14 @@
+== design of §4.2: n=264, promotions=29, columns=6
+   unpenalised MLE converged=True in 10 iterations; max |score| = 3.33e-15; condition number of information = 149.1
+   intercept            -4.257433
+   total-26             +0.988364
+   championships        +3.357922
+   championship in q    +0.183386
+   D/J count            +1.901063
+   late                 -1.947084
+   LP separation check: maximal total slack = -0.000e+00 (0 means no separating direction, so the MLE is finite)
+
+== the same design with a separate YY indicator (YY: 12 candidates, all promoted)
+   LP separation check: maximal total slack = 1.200e+01; direction (rounded): -0.00 -0.00 -0.00 -0.00 -0.00 -0.00 +1.00
+   observations strictly separated by that direction: 12 of 264 (quasi-complete separation if 0 < count < n)
+   Newton without penalty after 60 iterations: YY coefficient +61.31, converged=False (diverges if separation)

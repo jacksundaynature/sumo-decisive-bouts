@@ -4,3 +4,5 @@ data/
 __pycache__/
 raw/
 scripts/verify/*.txt
+data_basho
+data_basho/

@@ -1,0 +1,318 @@
+============================== F ==============================
+all candidates 1235 promoted 29
+
+boundary set (tot>=25, cq in YDJ, not YY)
+  all  : n=47  promoted=14  rikishi=31
+  early: n=20  promoted=10  rikishi=16
+  late : n=27  promoted=4  rikishi=15
+  yo_rate undefined (no Y/O bouts): 0  wpp missing: 0
+
+  [all] promoted n=14 vs passed n=33
+    tot           26.357 vs  25.545  diff=+0.812  perm p=0.0067
+    wq            13.643 vs  13.212  diff=+0.431  perm p=0.1306
+    wp            12.714 vs  12.333  diff=+0.381  perm p=0.2660
+    wpp           11.071 vs  10.576  diff=+0.496  perm p=0.5102
+    qY             0.500 vs   0.455  diff=+0.045  perm p=1.0000
+    nY             0.714 vs   0.606  diff=+0.108  perm p=0.5358
+    gap            0.286 vs   0.606  diff=-0.320  perm p=0.2483
+    yo_rate        0.712 vs   0.766  diff=-0.054  perm p=0.3494
+    nyoko          2.143 vs   2.061  diff=+0.082  perm p=0.8508
+    prior_yusho    1.000 vs   1.242  diff=-0.242  perm p=0.5878
+    oz_tenure     11.071 vs  12.667  diff=-1.595  perm p=0.5637
+
+  [early] promoted n=10 vs passed n=10
+    tot           26.400 vs  25.400  diff=+1.000  perm p=0.0326
+    wq            13.700 vs  13.000  diff=+0.700  perm p=0.0656
+    wp            12.700 vs  12.400  diff=+0.300  perm p=0.6351
+    wpp           11.600 vs   9.800  diff=+1.800  perm p=0.0251
+    qY             0.400 vs   0.400  diff=+0.000  perm p=1.0000
+    nY             0.600 vs   0.600  diff=+0.000  perm p=1.0000
+    gap            0.300 vs   0.700  diff=-0.400  perm p=0.3873
+    yo_rate        0.700 vs   0.750  diff=-0.050  perm p=0.4497
+    nyoko          2.300 vs   2.200  diff=+0.100  perm p=1.0000
+    prior_yusho    1.000 vs   0.800  diff=+0.200  perm p=0.7240
+    oz_tenure      8.700 vs  12.100  diff=-3.400  perm p=0.2811
+
+  [late] promoted n=4 vs passed n=23
+    tot           26.250 vs  25.609  diff=+0.641  perm p=0.1993
+    wq            13.500 vs  13.304  diff=+0.196  perm p=0.7750
+    wp            12.750 vs  12.304  diff=+0.446  perm p=0.4728
+    wpp            9.750 vs  10.913  diff=-1.163  perm p=0.4450
+    qY             0.750 vs   0.478  diff=+0.272  perm p=0.6008
+    nY             1.000 vs   0.609  diff=+0.391  perm p=0.2668
+    gap            0.250 vs   0.565  diff=-0.315  perm p=0.5755
+    yo_rate        0.740 vs   0.772  diff=-0.033  perm p=0.7777
+    nyoko          1.750 vs   2.000  diff=-0.250  perm p=0.8141
+    prior_yusho    1.000 vs   1.435  diff=-0.435  perm p=0.7169
+    oz_tenure     17.000 vs  12.913  diff=+4.087  perm p=0.4575
+
+  promoted/count by number of yokozuna on q banzuke
+    all   0: 0/0  1: 3/14  2: 6/17  3+: 5/16
+    early 0: 0/0  1: 1/2  2: 5/11  3+: 4/7
+    late  0: 0/0  1: 2/12  2: 1/6  3+: 1/9
+
+  composition early vs late (boundary candidates)
+    tot          early  25.900  late  25.704  perm p=0.5230
+    wq           early  13.350  late  13.333  perm p=1.0000
+    wp           early  12.550  late  12.370  perm p=0.5605
+    wpp          early  10.700  late  10.741  perm p=1.0000
+    qY           early   0.400  late   0.519  perm p=0.5562
+    nY           early   0.600  late   0.667  perm p=0.7652
+    gap          early   0.500  late   0.519  perm p=1.0000
+    yo_rate      early   0.725  late   0.767  perm p=0.4365
+    nyoko        early   2.250  late   1.963  perm p=0.3230
+    prior_yusho  early   0.900  late   1.370  perm p=0.2050
+    oz_tenure    early  10.400  late  13.519  perm p=0.2207
+
+  stepwise logistic on boundary set (y = promoted)
+   method: Firth
+    M1 late            n=47 late=-1.653 (OR 0.191) boot95%=[-3.153,-0.461] B=1000 drop=0  | 
+    M2 +tot,qY         n=47 late=-1.730 (OR 0.177) boot95%=[-3.474,-0.540] B=929 drop=71  | tot=+0.975 qY=+0.496
+    M3 +gap,yo_rate    n=47 late=-1.547 (OR 0.213) boot95%=[-3.524,-0.180] B=862 drop=138  | tot=+1.181 qY=+0.109 gap=-0.447 yo_rate=-3.946
+    M4 +nyoko          n=47 late=-1.504 (OR 0.222) boot95%=[-3.400,+0.048] B=836 drop=164  | tot=+1.152 qY=+0.115 gap=-0.424 yo_rate=-3.829 nyoko=-0.035
+   method: ridge(std, lam=1)
+    M1 late            n=47 late=-1.565 (OR 0.209) boot95%=[-2.953,-0.462] B=1000 drop=0  | 
+    M2 +tot,qY         n=47 late=-1.648 (OR 0.192) boot95%=[-3.065,-0.501] B=984 drop=16  | tot=+0.948 qY=+0.446
+    M3 +gap,yo_rate    n=47 late=-1.551 (OR 0.212) boot95%=[-3.012,-0.406] B=983 drop=17  | tot=+1.120 qY=+0.111 gap=-0.472 yo_rate=-3.459
+    M4 +nyoko          n=47 late=-1.563 (OR 0.210) boot95%=[-2.907,-0.259] B=973 drop=27  | tot=+1.121 qY=+0.106 gap=-0.464 yo_rate=-3.461 nyoko=-0.041
+
+============================== G ==============================
+promoted candidates 29 unique rikishi 29
+tenure total 864  empty-record basho 3  short-record missing days 5  blank results 10  active 2
+
+per-promotee table (anonymised, sorted by n)
+  n       type tot ten yu  yu/ten  wr     ab15   ab0    full  active
+  196111 YY   25  58  29  0.500  0.870  0.177  0.177  0.741  0
+  196111 oth  23  47   4  0.085  0.745  0.224  0.224  0.702  0
+  196403 oth  27  17   1  0.059  0.610  0.349  0.349  0.412  0
+  196503 oth  26  19   3  0.158  0.753  0.126  0.126  0.684  0
+  197003 YY   26  27   7  0.259  0.758  0.195  0.195  0.704  0
+  197003 oth  23  10   4  0.400  0.867  0.000  0.000  1.000  0
+  197303 YY   28   9   1  0.111  0.673  0.274  0.163  0.667  0
+  197307 oth  28  47  12  0.255  0.776  0.149  0.149  0.787  0
+  197409 oth  26  63  22  0.349  0.819  0.134  0.134  0.794  0
+  197807 oth  27  28   3  0.107  0.757  0.183  0.183  0.750  0
+  197909 oth  27   8   2  0.250  0.733  0.375  0.375  0.500  0
+  198109 oth  27  59  29  0.492  0.856  0.175  0.175  0.780  0
+  198309 oth  27  15   2  0.133  0.720  0.413  0.413  0.533  0
+  198609 oth  26   9   0  0.000  0.705  0.222  0.111  0.667  0
+  198707 oth  25  30   6  0.200  0.774  0.282  0.249  0.667  0
+  198711 oth  25  23   1  0.043  0.671  0.330  0.330  0.609  0
+  199009 YY   28   9   1  0.111  0.724  0.274  0.274  0.667  0
+  199303 YY   27  48   8  0.167  0.785  0.236  0.236  0.729  0
+  199501 YY   30  49  15  0.306  0.823  0.291  0.291  0.653  0
+  199807 YY   26  11   0  0.000  0.635  0.418  0.418  0.455  0
+  199907 YY   26  27   7  0.259  0.777  0.314  0.314  0.630  0
+  200303 YY   28  42  23  0.548  0.842  0.127  0.127  0.833  0
+  200707 YY   28  84  42  0.500  0.882  0.191  0.191  0.774  0
+  201211 YY   30  31   5  0.161  0.735  0.166  0.166  0.806  0
+  201405 oth  28  41   5  0.122  0.715  0.395  0.387  0.537  0
+  201703 oth  26  12   1  0.083  0.545  0.633  0.633  0.167  0
+  202109 oth  26  21   6  0.286  0.770  0.530  0.530  0.381  0
+  202503 oth  25  11   0  0.000  0.684  0.291  0.291  0.545  1
+  202507 YY   26   9   3  0.333  0.738  0.207  0.207  0.667  1
+
+ [all] n=29  YY=12  early=16
+   overall means: ten=29.793 yu=8.345 yrate=0.217 wr=0.750 wr_nofusen=0.749 ab15=0.265 ab0=0.256 full=0.650 full_relax=0.661
+   YY vs other: n=12 vs 17
+     ten          33.667 vs  27.059  perm p=0.4088
+     yu           11.750 vs   5.941  perm p=0.1536
+     yrate         0.271 vs   0.178  perm p=0.1332
+     wr            0.770 vs   0.735  perm p=0.2460
+     wr_nofusen    0.769 vs   0.735  perm p=0.2543
+     ab15          0.239 vs   0.283  perm p=0.3833
+     ab0           0.230 vs   0.274  perm p=0.4047
+     full          0.694 vs   0.618  perm p=0.2309
+     full_relax    0.695 vs   0.637  perm p=0.3579
+   early vs late: n=16 vs 13
+     ten          29.312 vs  30.385  perm p=0.8887
+     yu            7.875 vs   8.923  perm p=0.8021
+     yrate         0.213 vs   0.221  perm p=0.8841
+     wr            0.755 vs   0.743  perm p=0.6799
+     wr_nofusen    0.755 vs   0.742  perm p=0.6707
+     ab15          0.226 vs   0.313  perm p=0.0708
+     ab0           0.210 vs   0.313  perm p=0.0365
+     full          0.687 vs   0.603  perm p=0.1754
+     full_relax    0.708 vs   0.603  perm p=0.0839
+   Spearman with tot:
+     ten         rho=+0.178  perm p=0.3518
+     yu          rho=+0.218  perm p=0.2629
+     yrate       rho=+0.150  perm p=0.4356
+     wr          rho=+0.043  perm p=0.8195
+     wr_nofusen  rho=+0.038  perm p=0.8457
+     ab15        rho=-0.029  perm p=0.8877
+     ab0         rho=-0.028  perm p=0.8878
+     full        rho=+0.121  perm p=0.5263
+     full_relax  rho=+0.096  perm p=0.6167
+   YY   : n=12  tenure<12: 4  yusho0: 1
+   other: n=17  tenure<12: 4  yusho0: 2
+
+ [retired only] n=27  YY=11  early=16
+   overall means: ten=31.259 yu=8.852 yrate=0.220 wr=0.753 wr_nofusen=0.752 ab15=0.266 ab0=0.256 full=0.653 full_relax=0.665
+   YY vs other: n=11 vs 16
+     ten          35.909 vs  28.062  perm p=0.3249
+     yu           12.545 vs   6.312  perm p=0.1480
+     yrate         0.266 vs   0.189  perm p=0.2195
+     wr            0.773 vs   0.739  perm p=0.2836
+     wr_nofusen    0.772 vs   0.738  perm p=0.2904
+     ab15          0.242 vs   0.283  perm p=0.4551
+     ab0           0.232 vs   0.273  perm p=0.4582
+     full          0.696 vs   0.623  perm p=0.2813
+     full_relax    0.698 vs   0.643  perm p=0.4109
+   early vs late: n=16 vs 11
+     ten          29.312 vs  34.091  perm p=0.5635
+     yu            7.875 vs  10.273  perm p=0.5968
+     yrate         0.213 vs   0.231  perm p=0.7818
+     wr            0.755 vs   0.749  perm p=0.8346
+     wr_nofusen    0.755 vs   0.748  perm p=0.8348
+     ab15          0.226 vs   0.325  perm p=0.0648
+     ab0           0.210 vs   0.324  perm p=0.0317
+     full          0.687 vs   0.603  perm p=0.2055
+     full_relax    0.708 vs   0.603  perm p=0.1157
+   Spearman with tot:
+     ten         rho=+0.141  perm p=0.4814
+     yu          rho=+0.164  perm p=0.4186
+     yrate       rho=+0.120  perm p=0.5583
+     wr          rho=+0.005  perm p=0.9753
+     wr_nofusen  rho=-0.001  perm p=0.9961
+     ab15        rho=-0.023  perm p=0.9077
+     ab0         rho=-0.013  perm p=0.9473
+     full        rho=+0.111  perm p=0.5779
+     full_relax  rho=+0.080  perm p=0.6949
+   YY   : n=11  tenure<12: 3  yusho0: 1
+   other: n=16  tenure<12: 3  yusho0: 1
+
+============================== H ==============================
+candidates 1666 promoted 67 unique promoted rikishi 67
+raw non-O/Y -> Ozeki transitions with new basho >=196001: 78; of which previously O/Y (re-promotion): 11; prev rank dist: Counter({'Sekiwake': 78})
+  (with prev basho >=196001: 78, re-promotion 11)
+  first-time promotions (prev>=196001) not captured as candidates: 0  []
+promoted q rank: {'Sekiwake': 67}  a&p both sanyaku: 60
+
+ promoted/count by 3-basho total
+  tot   all         ~1979   1980-99   2000-11     2012~
+   28    2/121      2/40      0/37      0/18      0/26
+   29     0/95      0/27      0/30      0/15      0/23
+   30     4/65      4/20      0/25       0/9      0/11
+   31     4/38       1/9      3/13       0/8       0/8
+   32     9/29       4/7      1/10       0/2      4/10
+   33    17/26       5/7       5/8       2/3       5/8
+   34    14/18       3/4       3/4       3/4       5/6
+   35    10/11       0/0       5/5       5/6       0/0
+   36      3/4       1/1       1/2       1/1       0/0
+   37      4/4       1/1       2/2       0/0       1/1
+  <28   0/1255     0/419     0/392     0/199     0/245
+  >=38     0/0       0/0       0/0       0/0       0/0
+  >=33   48/63     10/13     16/21     11/14     11/15
+  <=32 19/1603    11/522     4/507     0/251     4/323
+
+ promoted with tot<=32: 19
+   n=196009 q=Sekiwake wins a/p/q=9/10/11 tot=30 a&p sanyaku=True yusho in 3=0 ozeki on q=2
+   n=196107 q=Sekiwake wins a/p/q=8/9/11 tot=28 a&p sanyaku=True yusho in 3=0 ozeki on q=4
+   n=196205 q=Sekiwake wins a/p/q=8/9/13 tot=30 a&p sanyaku=True yusho in 3=1 ozeki on q=2
+   n=196207 q=Sekiwake wins a/p/q=9/9/14 tot=32 a&p sanyaku=True yusho in 3=1 ozeki on q=3
+   n=196609 q=Sekiwake wins a/p/q=8/10/10 tot=28 a&p sanyaku=True yusho in 3=0 ozeki on q=1
+   n=196611 q=Sekiwake wins a/p/q=10/9/11 tot=30 a&p sanyaku=True yusho in 3=0 ozeki on q=2
+   n=196711 q=Sekiwake wins a/p/q=10/11/11 tot=32 a&p sanyaku=True yusho in 3=0 ozeki on q=3
+   n=196907 q=Sekiwake wins a/p/q=10/9/12 tot=31 a&p sanyaku=True yusho in 3=0 ozeki on q=3
+   n=197403 q=Sekiwake wins a/p/q=8/10/14 tot=32 a&p sanyaku=True yusho in 3=1 ozeki on q=4
+   n=197503 q=Sekiwake wins a/p/q=7/12/11 tot=30 a&p sanyaku=True yusho in 3=1 ozeki on q=1
+   n=197601 q=Sekiwake wins a/p/q=8/11/13 tot=32 a&p sanyaku=True yusho in 3=1 ozeki on q=2
+   n=198003 q=Sekiwake wins a/p/q=8/11/12 tot=31 a&p sanyaku=True yusho in 3=0 ozeki on q=1
+   n=198111 q=Sekiwake wins a/p/q=9/10/12 tot=31 a&p sanyaku=True yusho in 3=1 ozeki on q=0
+   n=198509 q=Sekiwake wins a/p/q=9/10/12 tot=31 a&p sanyaku=True yusho in 3=0 ozeki on q=3
+   n=199903 q=Sekiwake wins a/p/q=9/10/13 tot=32 a&p sanyaku=True yusho in 3=1 ozeki on q=2
+   n=201201 q=Sekiwake wins a/p/q=10/12/10 tot=32 a&p sanyaku=True yusho in 3=0 ozeki on q=4
+   n=201409 q=Sekiwake wins a/p/q=12/8/12 tot=32 a&p sanyaku=True yusho in 3=0 ozeki on q=2
+   n=202007 q=Sekiwake wins a/p/q=11/10/11 tot=32 a&p sanyaku=True yusho in 3=0 ozeki on q=1
+   n=202011 q=Sekiwake wins a/p/q=8/11/13 tot=32 a&p sanyaku=True yusho in 3=1 ozeki on q=2
+
+ tot>=33 passed over: 15; a or p not sanyaku: 13; q wins<=9: 1; any of 3 <=9: 6; none of these 3 conditions: 0
+
+ promoted tot by era (mean / min / n)
+   ~1979    mean=32.14 min=28 n=21
+   1980-99  mean=33.85 min=31 n=20
+   2000-11  mean=34.45 min=33 n=11
+   2012~    mean=33.33 min=32 n=15
+   all      mean=33.30 min=28 n=67
+
+ logistic on candidates with tot>=28
+  n=411 events=67 rikishi=117
+  [Firth] boot B=999 drop=1
+    const    +0.656
+    tot-33   +1.382  boot95%=[+0.977,+2.542]  P(>0)=1.000
+    wq-11    +0.750  boot95%=[+0.388,+1.568]  P(>0)=0.999
+    ap_san   +4.684  boot95%=[+3.516,+9.342]  P(>0)=1.000
+    minw     -0.046  boot95%=[-0.972,+1.058]  P(>0)=0.455
+    nyu      -0.242  boot95%=[-1.982,+0.882]  P(>0)=0.301
+    nozeki   -0.562  boot95%=[-1.567,-0.040]  P(>0)=0.021
+    era80    -2.058  boot95%=[-4.326,-1.004]  P(>0)=0.003
+    era00    -3.143  boot95%=[-6.283,-1.949]  P(>0)=0.001
+    era12    -1.598  boot95%=[-4.048,-0.121]  P(>0)=0.023
+    correct (in-sample, p>=.5): 394/411   leave-one-rikishi-out: 391/411   rule tot>=33: 377/411
+    Brier in-sample 0.0300  LORO 0.0376
+  [ridge lam=0.5] boot B=1000 drop=0
+    const    -1.193
+    tot-33   +1.239  boot95%=[+0.859,+1.708]  P(>0)=1.000
+    wq-11    +0.757  boot95%=[+0.503,+1.201]  P(>0)=1.000
+    ap_san   +4.384  boot95%=[+3.339,+6.345]  P(>0)=1.000
+    minw     +0.134  boot95%=[-0.412,+0.915]  P(>0)=0.713
+    nyu      -0.107  boot95%=[-1.189,+1.016]  P(>0)=0.413
+    nozeki   -0.563  boot95%=[-1.204,-0.110]  P(>0)=0.013
+    era80    -1.820  boot95%=[-3.084,-0.807]  P(>0)=0.002
+    era00    -2.722  boot95%=[-4.271,-1.638]  P(>0)=0.000
+    era12    -1.438  boot95%=[-2.983,-0.111]  P(>0)=0.015
+    correct (in-sample, p>=.5): 393/411   leave-one-rikishi-out: 390/411   rule tot>=33: 377/411
+    Brier in-sample 0.0300  LORO 0.0367
+  [ridge lam=2] boot B=1000 drop=0
+    const    -2.709
+    tot-33   +0.910  boot95%=[+0.684,+1.150]  P(>0)=1.000
+    wq-11    +0.629  boot95%=[+0.466,+0.843]  P(>0)=1.000
+    ap_san   +3.260  boot95%=[+2.468,+4.163]  P(>0)=1.000
+    minw     +0.274  boot95%=[-0.046,+0.730]  P(>0)=0.952
+    nyu      +0.145  boot95%=[-0.558,+0.988]  P(>0)=0.664
+    nozeki   -0.457  boot95%=[-0.842,-0.117]  P(>0)=0.008
+    era80    -1.268  boot95%=[-1.995,-0.448]  P(>0)=0.000
+    era00    -1.780  boot95%=[-2.589,-0.972]  P(>0)=0.000
+    era12    -1.004  boot95%=[-1.958,-0.046]  P(>0)=0.017
+    correct (in-sample, p>=.5): 392/411   leave-one-rikishi-out: 391/411   rule tot>=33: 377/411
+    Brier in-sample 0.0319  LORO 0.0371
+  [ridge lam=8] boot B=1000 drop=0
+    const    -3.690
+    tot-33   +0.597  boot95%=[+0.485,+0.729]  P(>0)=1.000
+    wq-11    +0.465  boot95%=[+0.366,+0.552]  P(>0)=1.000
+    ap_san   +2.048  boot95%=[+1.620,+2.440]  P(>0)=1.000
+    minw     +0.351  boot95%=[+0.175,+0.565]  P(>0)=1.000
+    nyu      +0.399  boot95%=[-0.057,+1.023]  P(>0)=0.951
+    nozeki   -0.317  boot95%=[-0.547,-0.116]  P(>0)=0.001
+    era80    -0.700  boot95%=[-1.101,-0.224]  P(>0)=0.000
+    era00    -0.847  boot95%=[-1.260,-0.380]  P(>0)=0.000
+    era12    -0.545  boot95%=[-1.071,+0.004]  P(>0)=0.026
+    correct (in-sample, p>=.5): 392/411   leave-one-rikishi-out: 387/411   rule tot>=33: 377/411
+    Brier in-sample 0.0380  LORO 0.0416
+  rule tot>=33: TP=48 FP=15 FN=19
+
+ after promotion (6 basho from n; out of makuuchi = 0 wins)
+  promoted with <6 basho window: 0
+   >=34  n=31 mean6=9.188
+   33    n=17 mean6=9.608
+   <=32  n=19 mean6=8.982
+   perm >=34 vs 33: p=0.4324
+   perm >=34 vs <=32: p=0.6610
+   perm 33 vs <=32: p=0.2721
+  by era (mean6 among promotees; >=34/33/<=32 split)
+   ~1979    n=21 mean6=9.365  >=34: 9.167 (n=5)  33: 9.700 (n=5)  <=32: 9.303 (n=11)
+   1980-99  n=20 mean6=9.967  >=34: 10.045 (n=11)  33: 10.900 (n=5)  <=32: 8.583 (n=4)
+   2000-11  n=11 mean6=9.045  >=34: 8.981 (n=9)  33: 9.333 (n=2)  <=32: nan (n=0)
+   2012~    n=15 mean6=8.222  >=34: 7.944 (n=6)  33: 8.333 (n=5)  <=32: 8.500 (n=4)
+  within 12 basho (n..n+11): fell to non-O/Y makuuchi rank: 12;  incl. leaving makuuchi roster (retire etc): 13;  later yokozuna: 29
+  (alt window n+1..n+12, fell to non-O/Y makuuchi rank: 13)
+  boundary (31-33, q>=10): promoted n=30 mean6=9.267  passed n=46 mean6=8.942  perm p=0.4469
+   rikishi-level: promoted n=30 mean=9.267  passed n=36 mean=9.019  perm p=0.5512  overlap rikishi=12
+   passed excluding rikishi promoted in boundary: n=31 mean6=8.624
+   boundary by tot: 31: 4/28  32: 9/23  33: 17/25
+  Spearman(promotee tot, mean6): rho=+0.071 perm p=0.5629  n=67
+
+=== LOG ===
+mode=field; basho 195803..202611, n=411; skipped empty: ['195801', '201103', '202005']
+basho with unknown makuuchi yusho: ['195803', '195805', '195807', '195809', '195811', '195901', '195903', '195905', '195907', '195909']

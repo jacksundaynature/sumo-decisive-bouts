@@ -1,0 +1,16 @@
+== yokozuna candidates: before = mean wins in p and q
+   promoted (all)                                             n= 29  before  13.28  after  10.49  change  -2.79  (sd of change 2.09)
+   promoted YY                                                n= 12  before  13.67  after  10.86  change  -2.81  (sd of change 1.84)
+   boundary promoted (not YY)                                 n= 14  before  13.18  after  10.12  change  -3.06  (sd of change 2.13)
+   boundary passed over                                       n= 33  before  12.77  after  10.01  change  -2.76  (sd of change 2.59)
+   all other candidates with total 22-24 (not promoted)       n=187  before  11.42  after   9.48  change  -1.94  (sd of change 2.00)
+   boundary passed over: 33 candidate-tournaments, 23 wrestlers; wrestlers promoted later: 15; candidate-tournaments whose wrestler was promoted at a later tournament: 24
+
+== ozeki candidates: before = mean wins in the three tournaments a, p, q
+   promoted (all)                                             n= 67  before  11.10  after   9.24  change  -1.86  (sd of change 1.78)
+   promoted, total >= 34                                      n= 31  before  11.63  after   9.19  change  -2.45  (sd of change 1.70)
+   promoted, total <= 32                                      n= 19  before  10.32  after   8.98  change  -1.33  (sd of change 1.61)
+   boundary (31-33, q >= 10) promoted                         n= 30  before  10.81  after   9.27  change  -1.54  (sd of change 1.75)
+   boundary (31-33, q >= 10) passed over                      n= 46  before  10.55  after   8.94  change  -1.61  (sd of change 1.89)
+   boundary passed over: 46 candidate-tournaments, 36 wrestlers; candidate-tournaments whose wrestler was ozeki or yokozuna in some later tournament: 40; wrestlers ever ozeki after their first passed-over boundary tournament: 32
+   ozeki candidates: 1666 candidate-tournaments, 236 wrestlers; yokozuna candidates: 1235 candidate-tournaments, 69 wrestlers
