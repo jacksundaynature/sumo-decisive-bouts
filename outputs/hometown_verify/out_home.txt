@@ -1,0 +1,128 @@
+# Independent hometown analysis (indep_home.py)
+seed=20261220 NBOOT=2000 NPERM=20000 K=12.0 init M=1600 J=1500
+bashos with files: 414 (195801..202611); empty rosters: [195801, 201103, 202005]
+rows with record!=15 dropped: 84; duplicate rikishi rows in a basho dropped: 0
+matched bouts (all years): 196964; one-sided decided entries without consistent partner: 4958
+bout-sides from 196001: 378898 (bouts 189449); mean residual check 0.0000 pp
+distinct rikishi 1960+: 862, with Japanese prefecture: 780
+
+# 3. Pooled mean residual (pp = percentage points of win prob)
+
+## 3a prefecture  [definition=pref; home rikishi vs non-home opponent; 'sides' = selected bout-sides]
+group              sides rikishi mean_res_pp      basho-boot 95%    rikishi-boot 95% raw win%
+all                16075     133       -0.10       [-0.91,+0.67]       [-1.07,+0.75]     49.8
+regional            6153      79       +0.01       [-1.37,+1.31]       [-1.40,+1.38]     49.5
+Tokyo               9922      54       -0.17       [-1.13,+0.78]       [-1.51,+1.08]     49.9
+venue=Osaka         1977      27       +0.09       [-2.12,+2.53]       [-2.46,+2.35]     48.5
+venue=Aichi         1992      25       -1.47       [-3.67,+0.83]       [-3.25,+0.19]     48.0
+venue=Fukuoka       2184      27       +1.29       [-0.80,+3.41]       [-1.72,+3.49]     51.7
+venue=Tokyo         9922      54       -0.17       [-1.09,+0.80]       [-1.49,+0.98]     49.9
+era 1960-79         4014      46       -0.51       [-2.14,+1.06]       [-1.96,+0.81]     48.7
+era 1980-99         4612      44       +0.58       [-0.94,+2.00]       [-1.58,+2.75]     51.9
+era 2000-11         2886      36       +0.78       [-1.13,+2.61]       [-0.76,+2.38]     52.5
+era 2012-26         4563      37       -0.98       [-2.31,+0.37]       [-2.97,+0.87]     46.8
+div Makuuchi        8668      78       +0.21       [-0.90,+1.28]       [-1.04,+1.43]     50.4
+div Juryo           7407     123       -0.46       [-1.68,+0.66]       [-1.71,+0.65]     49.0
+days 1-5            5452     133       -0.48       [-1.74,+0.77]       [-1.83,+0.81]     49.2
+days 6-10           5351     133       -0.09       [-1.34,+1.17]       [-1.46,+1.23]     49.8
+days 11-15          5272     wh.       +0.28       [-1.08,+1.64]       [-1.24,+1.83]     50.3
+reg x 1960-79       1792      29       +0.11       [-2.07,+2.49]       [-2.07,+1.83]     49.9
+reg x 1980-99       2256      30       -0.53       [-2.53,+1.59]       [-2.72,+1.35]     47.9
+reg x 2000-11       1136      21       +1.29       [-1.98,+4.79]       [-2.27,+4.53]     52.7
+reg x 2012-26        969      18       -0.44       [-4.23,+3.24]       [-4.65,+3.51]     48.6
+
+## 3b region  [definition=region; home rikishi vs non-home opponent; 'sides' = selected bout-sides]
+group              sides rikishi mean_res_pp      basho-boot 95%    rikishi-boot 95% raw win%
+all                45472     405       -0.64       [-1.11,-0.19]       [-1.11,-0.16]     48.5
+regional           18133     250       -0.60       [-1.33,+0.15]       [-1.40,+0.11]     48.2
+Tokyo              27339     155       -0.66       [-1.23,-0.12]       [-1.29,-0.04]     48.8
+venue=Osaka         5349      74       -0.30       [-1.46,+1.02]       [-1.57,+1.07]     47.7
+venue=Aichi         3903      48       -0.77       [-2.43,+0.84]       [-2.40,+0.83]     48.9
+venue=Fukuoka       8881     128       -0.70       [-1.81,+0.42]       [-1.80,+0.36]     48.2
+venue=Tokyo        27339     155       -0.66       [-1.25,-0.09]       [-1.28,-0.04]     48.8
+era 1960-79        11741     142       -0.56       [-1.43,+0.31]       [-1.51,+0.41]     48.3
+era 1980-99        15298     147       -0.51       [-1.27,+0.24]       [-1.46,+0.44]     48.3
+era 2000-11         7553     104       -0.64       [-1.76,+0.59]       [-1.74,+0.58]     49.5
+era 2012-26        10880     105       -0.90       [-1.85,+0.06]       [-2.02,+0.14]     48.5
+div Makuuchi       25784     251       -0.84       [-1.43,-0.24]       [-1.43,-0.21]     47.9
+div Juryo          19688     379       -0.38       [-1.13,+0.34]       [-1.08,+0.35]     49.4
+days 1-5           15459     405       -0.37       [-1.18,+0.43]       [-1.11,+0.42]     48.4
+days 6-10          15147     405       -0.92       [-1.69,-0.16]       [-1.71,-0.13]     48.2
+days 11-15         14866     wh.       -0.63       [-1.42,+0.12]       [-1.43,+0.24]     49.1
+reg x 1960-79       5607      99       -0.82       [-1.88,+0.25]       [-1.98,+0.48]     48.4
+reg x 1980-99       6108      91       +0.02       [-1.05,+1.11]       [-1.14,+1.15]     48.2
+reg x 2000-11       3097      63       +0.14       [-1.98,+2.21]       [-1.83,+2.06]     49.6
+reg x 2012-26       3321      56       -2.05       [-4.19,+0.20]       [-3.92,-0.03]     46.6
+wh. = rikishi count withheld (complementary suppression: with the other day groups it would reveal a group of <3 rikishi)
+
+# 6. Fake mapping (Osaka-born->Aichi venue, Aichi-born->Fukuoka, Fukuoka-born->Osaka)
+
+## 6 fake  [definition=fake; home rikishi vs non-home opponent; 'sides' = selected bout-sides]
+group              sides rikishi mean_res_pp      basho-boot 95%    rikishi-boot 95% raw win%
+all                 6214      80       -0.38       [-1.68,+0.98]       [-1.91,+0.92]     49.2
+venue=Osaka         2167      25       +0.01       [-2.31,+2.16]       [-2.72,+2.01]     50.5
+venue=Aichi         1979     wh.       -0.52       [-2.94,+1.73]       [-2.94,+1.59]     48.2
+venue=Fukuoka       2068     wh.       -0.66       [-2.72,+1.50]       [-3.28,+1.80]     48.8
+wh. = rikishi count withheld (complementary suppression of the count comparison with the real cohorts)
+
+## 6 real counterpart (same 3 prefectures, pref def)  [definition=pref; home rikishi vs non-home opponent; 'sides' = selected bout-sides]
+group              sides rikishi mean_res_pp      basho-boot 95%    rikishi-boot 95% raw win%
+all                 6153      79       +0.01       [-1.33,+1.28]       [-1.39,+1.28]     49.5
+
+# 4. Within-rikishi: home regional basho minus comparator (pp); opponents non-home; >=30 bout-sides on each side; s_home/s_comp = selected bout-sides
+definition                  comparator       n_rik     mean     SE      pos  p_sign  p_perm   w_mean   w_SE p_wperm  s_home  s_comp
+pref                        other_regional      54    +0.54   1.07    29/54   0.683   0.613    +0.26   1.06   0.807    5706   11318
+pref                        tokyo               54    +0.39   0.84    25/54   0.683   0.650    +0.31   0.82   0.715    5706   17177
+region                      other_regional     176    +0.07   0.54   94/176   0.407   0.892    -0.05   0.53   0.926   16918   33939
+region                      tokyo              176    +0.26   0.51   86/176   0.821   0.597    -0.24   0.48   0.611   16918   47882
+-- sensitivity
+pref (frozen Elo)           other_regional      54    +0.53   1.15    29/54   0.683   0.650    +0.24   1.15   0.837    5706   11318
+region (frozen Elo)         other_regional     176    +0.01   0.58   94/176   0.407   0.983    -0.08   0.56   0.885   16918   33939
+pref (min 20)               other_regional      62    +1.81   1.18      wh.     wh.   0.136    +0.62   1.04   0.566    5919   11776
+pref (min 50)               other_regional      48    +0.44   1.17      wh.     wh.   0.708    +0.19   1.10   0.869    5454   10819
+wh. = positive count and binomial sign p withheld for the min-20/min-50 rows (with the min-30 row they would reveal groups of <3 rikishi)
+
+# 8. Minimum detectable effect (two-sided alpha=0.05, power 0.80 => (1.96+0.84)*SE)
+Assumes the estimator is approx. normal with the observed SE and that the true effect is constant across rikishi.
+pref, home-regional vs other regional        unweighted SE=1.07 -> MDE=2.98 pp ; weighted SE=1.06 -> MDE=2.97 pp ; 95% CI unweighted [-1.55,+2.63]
+pref, home-regional vs Tokyo                 unweighted SE=0.84 -> MDE=2.36 pp ; weighted SE=0.82 -> MDE=2.30 pp ; 95% CI unweighted [-1.26,+2.04]
+region, home-regional vs other regional      unweighted SE=0.54 -> MDE=1.52 pp ; weighted SE=0.53 -> MDE=1.47 pp ; 95% CI unweighted [-0.99,+1.14]
+region, home-regional vs Tokyo               unweighted SE=0.51 -> MDE=1.42 pp ; weighted SE=0.48 -> MDE=1.34 pp ; 95% CI unweighted [-0.73,+1.26]
+
+# 5. No-Elo check: wins in full-attendance bashos (15 days each 'win'/'loss'/'fusen win'; wins incl. fusen win)
+Unit: rikishi x year. home = home-regional basho of that year; others = other regional bashos same year.
+Rank adjustment: OLS of (wins_home - mean wins_others) on (banzuke position diff), intercept reported;
+position = ordinal over Makuuchi+Juryo by rankValue (East before West), larger = lower rank.
+pref     pairs=382 rikishi=73  raw diff=+0.069 wins (cluster SE 0.164, 95% [-0.270,+0.357]);  mean pos diff=+0.32; rank-adjusted=+0.037 wins (SE 0.140, 95% [-0.242,+0.291]), slope=+0.1019 wins/position; in pp of 15 bouts: raw +0.46, adj +0.25 (SE 0.93)
+region   pairs=1244 rikishi=232  raw diff=-0.073 wins (cluster SE 0.081, 95% [-0.237,+0.086]);  mean pos diff=-0.22; rank-adjusted=-0.050 wins (SE 0.069, 95% [-0.190,+0.082]), slope=+0.1047 wins/position; in pp of 15 bouts: raw -0.48, adj -0.33 (SE 0.46)
+
+# 7. Non-decided days (no win/loss bout that day: absent, fusen win/loss, blank) / 15
+pref     pooled: home-regional 3.72% (448 basho-rows), other regional 3.05% (894 basho-rows); within-rikishi diff mean +1.74 pp (SE 1.52, n=78)
+region   pooled: home-regional 3.65% (1455 basho-rows), other regional 3.45% (2904 basho-rows); within-rikishi diff mean +0.79 pp (SE 0.71, n=245)
+
+# 9. Pitfall checks
+(i) Expectations from ratings frozen at basho start (no within-basho absorption):
+
+## 9i pooled, frozen Elo, pref  [definition=pref; home rikishi vs non-home opponent; 'sides' = selected bout-sides]
+group              sides rikishi mean_res_pp      basho-boot 95%    rikishi-boot 95% raw win%
+all                16075     133       -0.09       [-0.97,+0.70]       [-1.13,+0.92]     49.8
+regional            6153      79       +0.00       [-1.38,+1.30]       [-1.57,+1.38]     49.5
+Tokyo               9922      54       -0.15       [-1.14,+0.83]       [-1.53,+1.07]     49.9
+
+## 9i pooled, frozen Elo, region  [definition=region; home rikishi vs non-home opponent; 'sides' = selected bout-sides]
+group              sides rikishi mean_res_pp      basho-boot 95%    rikishi-boot 95% raw win%
+all                45472     405       -0.67       [-1.18,-0.19]       [-1.16,-0.16]     48.5
+regional           18133     250       -0.62       [-1.50,+0.14]       [-1.43,+0.13]     48.2
+Tokyo              27339     155       -0.70       [-1.34,-0.09]       [-1.38,-0.05]     48.8
+(ii) pref: home-vs-home bout-sides=786 (393 bouts) ; share of all home bout-sides=4.7%; mean residual incl. them: -0.10 pp vs excl. -0.10 pp
+(ii) region: home-vs-home bout-sides=9424 (4712 bouts) ; share of all home bout-sides=17.2%; mean residual incl. them: -0.53 pp vs excl. -0.64 pp
+(iii) pref: mean expected win prob for home rikishi (vs non-home opp) 49.86% vs all other bout-sides of Japanese-born rikishi 49.69%
+(iii) region: mean expected win prob for home rikishi (vs non-home opp) 49.17% vs all other bout-sides of Japanese-born rikishi 49.78%
+(iv) mean residual of non-home rikishi at venue Tokyo: +0.009 pp (n=181580)
+(iv) mean residual of non-home rikishi at venue Osaka: -0.003 pp (n=59847)
+(iv) mean residual of non-home rikishi at venue Aichi: +0.049 pp (n=60182)
+(iv) mean residual of non-home rikishi at venue Fukuoka: -0.047 pp (n=60428)
+(v) pref: rikishi who ever fight at home: residual at home -0.10 pp (n=16075); same rikishi away from home -0.13 pp (n=40181); difference +0.03 pp
+(v) region: rikishi who ever fight at home: residual at home -0.64 pp (n=45472); same rikishi away from home -0.27 pp (n=117025); difference -0.36 pp
+(vi) unmatched decided entries by reason: {'opponent not in Makuuchi/Juryo tables (e.g. Makushita) or missing id': 4958}
+(v') mean residual, Japanese-prefecture rikishi: -0.157 pp (n=337336); foreign/unknown: +1.275 pp (n=41562)

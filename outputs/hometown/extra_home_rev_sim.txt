@@ -1,0 +1,15 @@
+== Revision: simulation with known home effects on the actual schedule ==
+-- definition pref: wrestlers 54 (other regional), 54 (Tokyo)
+   delta +0 pp, minus other, 200 replications: mean estimate -0.131 pp; SD over replications 0.925; mean reported SE 0.900; coverage of nominal 95% intervals 93.0%
+   delta +0 pp, minus tokyo, 200 replications: mean estimate -0.156 pp; SD over replications 0.848; mean reported SE 0.852; coverage of nominal 95% intervals 93.5%
+   delta +1 pp, minus other, 100 replications: mean estimate +0.809 pp; SD over replications 0.975; mean reported SE 0.911; coverage of nominal 95% intervals 92.0%; recovery 0.81
+   delta +1 pp, minus tokyo, 100 replications: mean estimate +0.796 pp; SD over replications 0.874; mean reported SE 0.861; coverage of nominal 95% intervals 93.0%; recovery 0.80
+   delta +2 pp, minus other, 100 replications: mean estimate +1.873 pp; SD over replications 0.831; mean reported SE 0.914; coverage of nominal 95% intervals 97.0%; recovery 0.94
+   delta +2 pp, minus tokyo, 100 replications: mean estimate +1.950 pp; SD over replications 0.892; mean reported SE 0.861; coverage of nominal 95% intervals 96.0%; recovery 0.97
+-- definition region: wrestlers 176 (other regional), 176 (Tokyo)
+   delta +0 pp, minus other, 200 replications: mean estimate -0.010 pp; SD over replications 0.497; mean reported SE 0.530; coverage of nominal 95% intervals 97.0%
+   delta +0 pp, minus tokyo, 200 replications: mean estimate -0.152 pp; SD over replications 0.445; mean reported SE 0.504; coverage of nominal 95% intervals 98.5%
+   delta +1 pp, minus other, 100 replications: mean estimate +0.905 pp; SD over replications 0.464; mean reported SE 0.526; coverage of nominal 95% intervals 96.0%; recovery 0.91
+   delta +1 pp, minus tokyo, 100 replications: mean estimate +0.884 pp; SD over replications 0.512; mean reported SE 0.501; coverage of nominal 95% intervals 97.0%; recovery 0.88
+   delta +2 pp, minus other, 100 replications: mean estimate +1.859 pp; SD over replications 0.509; mean reported SE 0.531; coverage of nominal 95% intervals 96.0%; recovery 0.93
+   delta +2 pp, minus tokyo, 100 replications: mean estimate +1.870 pp; SD over replications 0.535; mean reported SE 0.504; coverage of nominal 95% intervals 91.0%; recovery 0.93

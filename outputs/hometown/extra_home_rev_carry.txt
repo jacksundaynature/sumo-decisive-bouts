@@ -1,0 +1,7 @@
+== Revision: Elo without updates from regional home bouts ==
+-- pref: bouts without update 6501 of 196964 (from 1958/01)
+   home regional minus other: wrestlers   54  mean +0.40 pp  SE 1.07  95% [-1.71, +2.50]  positive 28/54  sign-flip p 0.708 (b=14162, B=20000)
+   home regional minus tokyo: wrestlers   54  mean +0.31 pp  SE 0.85  95% [-1.36, +1.98]  positive 26/54  sign-flip p 0.714 (b=14282, B=20000)
+-- region: bouts without update 20296 of 196964 (from 1958/01)
+   home regional minus other: wrestlers  176  mean -0.04 pp  SE 0.55  95% [-1.12, +1.05]  positive 91/176  sign-flip p 0.950 (b=18990, B=20000)
+   home regional minus tokyo: wrestlers  176  mean +0.14 pp  SE 0.52  95% [-0.87, +1.15]  positive 85/176  sign-flip p 0.786 (b=15712, B=20000)

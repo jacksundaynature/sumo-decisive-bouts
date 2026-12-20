@@ -1,0 +1,9 @@
+== Extra 3: tournaments with an unusual venue or crowd (nominal home = home at the usual venue) ==
+-- definition pref
+   no cell shown: each tournament has fewer than 3 wrestlers; the combined cell is also withheld
+-- definition region
+   2020/03 Osaka, no spectators               bout-sides   84, wrestlers  6, mean residual -9.07 pp (wrestler-cluster SE 6.50)
+   2020/07 held in Tokyo (usually Nagoya)     bout-sides   43, wrestlers  3, mean residual -4.35 pp (wrestler-cluster SE 5.59)
+   2020/11 held in Tokyo (usually Fukuoka)    bout-sides   97, wrestlers  9, mean residual -4.02 pp (wrestler-cluster SE 3.94)
+   2021/03 held in Tokyo (usually Osaka)      bout-sides   84, wrestlers  6, mean residual +1.52 pp (wrestler-cluster SE 3.65)
+   the three relocated tournaments together   bout-sides  224, wrestlers 18, mean residual -2.01 pp (wrestler-cluster SE 2.36)

@@ -1,0 +1,3 @@
+== Revision: who enters and leaves with the bout minimum (home regional minus other regional) ==
+-- pref: minimum 30: 54 wrestlers, mean contrast +0.54 pp; added at minimum 20 (20-29 on the smaller side): 8 wrestlers, mean contrast +10.37 pp; removed at minimum 50 (30-49): 6 wrestlers, mean contrast +1.32 pp; minimum 50: 48 wrestlers, mean contrast +0.44 pp
+-- region: minimum 30: 176 wrestlers, mean contrast +0.07 pp; added at minimum 20 (20-29 on the smaller side): 27 wrestlers, mean contrast +1.36 pp; removed at minimum 50 (30-49): 29 wrestlers, mean contrast +0.56 pp; minimum 50: 147 wrestlers, mean contrast -0.02 pp

@@ -1,0 +1,8 @@
+== Extra 4: semi-home definition ==
+   home regional minus other, minimum 30: wrestlers  157  mean +0.03 pp  SE 0.57  95% [-1.10, +1.15]  positive 83/157  sign-flip p 0.965 (b=19296, B=20000)
+   home regional minus other, minimum 20: wrestlers  182  mean +0.32 pp  SE 0.61  95% [-0.88, +1.52]  positive 97/182  sign-flip p 0.606 (b=12123, B=20000)
+   home regional minus other, minimum 50: wrestlers  132  mean -0.02 pp  SE 0.61  95% [-1.21, +1.17]  positive 69/132  sign-flip p 0.972 (b=19448, B=20000)
+   home regional minus tokyo, minimum 30: wrestlers  157  mean +0.29 pp  SE 0.54  95% [-0.76, +1.34]  positive 75/157  sign-flip p 0.586 (b=11721, B=20000)
+   home regional minus tokyo, minimum 20: wrestlers  182  mean +0.58 pp  SE 0.58  95% [-0.55, +1.71]  positive 88/182  sign-flip p 0.319 (b=6373, B=20000)
+   home regional minus tokyo, minimum 50: wrestlers  132  mean +0.07 pp  SE 0.55  95% [-1.01, +1.14]  positive 61/132  sign-flip p 0.905 (b=18106, B=20000)
+   pooled, regional tournaments (secondary): bout-sides 16486, wrestlers 224, mean residual -0.34 pp (wrestler-cluster SE 0.40)

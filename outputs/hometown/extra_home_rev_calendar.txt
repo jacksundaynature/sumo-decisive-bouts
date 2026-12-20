@@ -1,0 +1,17 @@
+== Revision: calendar imbalance and a calendar-matched contrast ==
+(a) mean home-minus-comparison calendar difference over the selected wrestlers (months)
+   pref   minus other: wrestlers 54; absolute months -2.559; month of year -0.223
+   pref   minus tokyo: wrestlers 54; absolute months -2.239; month of year +1.824
+   region minus other: wrestlers 176; absolute months -0.878; month of year +1.287
+   region minus tokyo: wrestlers 176; absolute months -0.770; month of year +2.804
+(b) home regional tournament minus the mean of the nearest earlier and later other regional tournaments
+   pref  : wrestlers   52  mean +1.50 pp  SE 1.11  95% [-0.68, +3.68]  positive 31/52  sign-flip p 0.186 (b=3727, B=20000)
+   region: wrestlers  163  mean +0.96 pp  SE 0.57  95% [-0.16, +2.09]  positive 85/163  sign-flip p 0.094 (b=1870, B=20000)
+(c) tournament-weighted but not calendar-matched: mean over all home regional tournaments minus mean over all other
+    regional tournaments (tournament means, equal weights; at least 30 bout-sides on each side)
+   pref  : wrestlers   54  mean +0.40 pp  SE 1.11  95% [-1.78, +2.58]  positive 29/54  sign-flip p 0.719 (b=14386, B=20000)
+   region: wrestlers  176  mean +0.19 pp  SE 0.57  95% [-0.92, +1.30]  positive 93/176  sign-flip p 0.737 (b=14744, B=20000)
+(d) spacing in (b): matched home tournaments; those whose two neighbours are not equally far away (in months);
+    mean over the retained wrestlers of (home month minus the mean of the two neighbour months), the coefficient left on a linear trend
+   pref  : matched home tournaments 364; unequally spaced 34; remaining linear-time coefficient +0.17915 months
+   region: matched home tournaments 1178; unequally spaced 95; remaining linear-time coefficient +0.00926 months

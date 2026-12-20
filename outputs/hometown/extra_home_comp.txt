@@ -1,0 +1,18 @@
+== Extra 7: composition of pooled residuals ==
+   all bout-sides: +0.00 pp (n=378898)
+   wrestlers born in a Japanese prefecture: -0.16 pp (n=337336); others: +1.28 pp (n=41562)
+   by tournaments since the first tournament in Makuuchi or Juryo:
+         1-6: +2.38 pp (n=47968)
+        7-12: +2.69 pp (n=43608)
+       13-24: +1.09 pp (n=87166)
+       25-48: -0.78 pp (n=125180)
+       49-96: -3.03 pp (n=73151)
+         97+: -3.92 pp (n=1825)
+-- pref: home bout-sides -0.10 pp (n=16075); the same wrestlers away from home -0.13 pp (n=40181)
+   mean tournaments since first: home bout-sides 26.5, all bout-sides of Japanese-born wrestlers 30.0
+   share of home bout-sides in the first 12 tournaments: 27.6% vs 23.8%
+   mean residual of bout-sides of wrestlers not at home, by venue: Tokyo +0.009, Osaka -0.003, Aichi +0.049, Fukuoka -0.047 (constrained: all residuals at a venue sum to zero, so this is minus the home sum over a large denominator)
+-- region: home bout-sides -0.64 pp (n=45472); the same wrestlers away from home -0.27 pp (n=117025)
+   mean tournaments since first: home bout-sides 28.6, all bout-sides of Japanese-born wrestlers 30.0
+   share of home bout-sides in the first 12 tournaments: 24.9% vs 23.8%
+   mean residual of bout-sides of wrestlers not at home, by venue: Tokyo +0.115, Osaka +0.029, Aichi +0.052, Fukuoka +0.119 (constrained: all residuals at a venue sum to zero, so this is minus the home sum over a large denominator)

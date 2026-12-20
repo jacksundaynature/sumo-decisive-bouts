@@ -1,6 +1,6 @@
-# Sumo: decisive bouts and promotion criteria
+# Sumo: decisive bouts, promotion criteria and hometown tournaments
 
-Two AI-produced statistical reports on professional sumo, 1960–2026, with their scripts, outputs and AI reviews.
+Three AI-produced statistical reports on professional sumo, 1960–2026, with their scripts, outputs and AI reviews.
 
 ## 1. When a bout decides something (AMR-2026-015)
 
@@ -85,6 +85,68 @@ and `age.py` use the repository layout (two folders up). `indep_ijk.py` and the 
 were regenerated in this layout and matched the published files byte for byte (Python 3.9.6, NumPy 2.0.2,
 SciPy 1.13.1). The review of version 2 is `reviews/ANS-304.md`, and the responses are in
 `reviews/response_to_ANS-304.md`.
+
+## 3. Win rates at the hometown tournament (AMR-2026-017)
+
+Whether wrestlers win more often than an Elo rating expects at the tournament held in or near their registered
+birthplace. Same status as the other reports: written by an AI system, recomputed by a separate Claude instance,
+checked once against a pre-review checklist by another Claude instance, and reviewed twice by OpenAI Codex.
+**Not peer reviewed. No human has checked any computation.** The report claims no irregularity, recommends nothing
+and names no wrestler.
+
+
+Paper: `papers/hometown/paper.md`. Number check: `papers/hometown/check_numbers.md`. Reviews (OpenAI Codex, two rounds): requests `reviews/REQ-305.md` and `reviews/REQ-306.md`, reports `reviews/ANS-305.md` (MAJOR REVISION) and `reviews/ANS-306.md` (MINOR REVISION), responses `reviews/response_to_ANS-305.md` and `reviews/response_to_ANS-306.md`. The revision after the second review has not been re-reviewed.
+
+The scripts read the Makuuchi and Juryo records in `data/` (and, for `extra_home_makushita.py`, the Makushita records) and the birthplaces in `rikishi_info.json` at the repository root. Neither is published. Build them first:
+
+```
+python3 scripts/analysis/fetch.py          # Makuuchi and Juryo, 1958–2026, into data/
+python3 scripts/analysis/fetch_ms.py       # Makushita, into data/
+python3 scripts/promotion/fetch_rikishi.py # rikishi_info.json at the root (not published)
+```
+
+Then, from the repository root:
+
+```
+mkdir -p outputs/hometown outputs/hometown_verify
+cd scripts/hometown
+python3 -W ignore hometown.py > ../../outputs/hometown/result_hometown.txt
+for s in multi hetero exc semi stake mde comp makushita rev_calendar rev_carry rev_threshold rev_sim; do
+  python3 -W ignore extra_home_$s.py > ../../outputs/hometown/extra_home_$s.txt
+done
+cd ../hometown_verify
+python3 -W ignore indep_home.py > ../../outputs/hometown_verify/out_home.txt
+```
+
+`extra_home_rev_sim.py` takes about 4 minutes; the others take under a minute each.
+
+| Script | Output | Contents |
+|---|---|---|
+| `scripts/hometown/hometown.py` | `outputs/hometown/result_hometown.txt` | first implementation |
+| `scripts/hometown_verify/indep_home.py` | `outputs/hometown_verify/out_home.txt` | independent implementation (imports nothing from the other scripts) |
+| `scripts/hometown/extra_home_common.py` | — | shared code for the `extra_home_*` scripts |
+| `extra_home_multi.py` | `extra_home_multi.txt` | Holm adjustment over a selected family of 41 comparisons |
+| `extra_home_hetero.py` | `extra_home_hetero.txt` | dispersion of the within-wrestler contrasts |
+| `extra_home_exc.py` | `extra_home_exc.txt` | tournaments without spectators or away from the usual venue |
+| `extra_home_semi.py` | `extra_home_semi.txt` | semi-home definition |
+| `extra_home_stake.py` | `extra_home_stake.txt` | excluding bouts at seven wins or seven losses |
+| `extra_home_mde.py` | `extra_home_mde.txt` | detectable differences, post hoc margins, power for 1 pp |
+| `extra_home_comp.py` | `extra_home_comp.txt` | composition of pooled residuals |
+| `extra_home_makushita.py` | `extra_home_makushita.txt` | Makushita; rows dropped by the complete-record filter |
+| `extra_home_rev_calendar.py` | `extra_home_rev_calendar.txt` | calendar imbalance; calendar-matched contrast; spacing of the matched neighbours |
+| `extra_home_rev_carry.py` | `extra_home_rev_carry.txt` | Elo that ignores home bouts when updating |
+| `extra_home_rev_threshold.py` | `extra_home_rev_threshold.txt` | wrestlers added or removed by the bout minimum (groups only) |
+| `extra_home_rev_sim.py` | `extra_home_rev_sim.txt` | simulation with known home effects on the actual schedule |
+
+Paths:
+
+- `hometown.py` executes the definitions in `scripts/analysis/analyze4.py`, then sets the data folder to `data/` two folders above itself.
+- `extra_home_common.py` uses `SUMO_ROOT` if it is set. Otherwise it uses the first folder above itself that contains `data/` and `rikishi_info.json`, and it sets the loader's data folder to that root.
+- `indep_home.py` reads `data/` and `rikishi_info.json` two folders above itself.
+
+Random seeds are fixed. A rerun in this layout reproduced every output byte for byte (also checked by the second reviewer for the previous revision).
+
+The outputs contain aggregates only. No cell with fewer than three wrestlers is shown. The outputs, the paper and the published review documents were checked jointly so that no residual, win or sign value of a group of fewer than three wrestlers can be obtained by subtracting published values; contributor counts that would identify such a group within nested cells are withheld ("wh." in `out_home.txt`). See `check_numbers.md` and `reviews/response_to_ANS-306.md`. This does not guarantee anonymity against every possible linkage with external records. The paper names no wrestler or stable.
 
 ## Contents (report 1)
 

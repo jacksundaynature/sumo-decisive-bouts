@@ -1,0 +1,6 @@
+== Extra 6: detectable differences (pp) ==
+   pref   minus other: wrestlers 54, bout-sides 5706 / 11318; mean +0.54; SE 1.07; 95% [-1.55, +2.63]; detectable (80%, 5%) 2.98; symmetric margin containing the 90% interval 2.2917; power for 1 pp 15.5%
+   pref   minus tokyo: wrestlers 54, bout-sides 5706 / 17177; mean +0.39; SE 0.84; 95% [-1.26, +2.04]; detectable (80%, 5%) 2.36; symmetric margin containing the 90% interval 1.7714; power for 1 pp 22.1%
+   region minus other: wrestlers 176, bout-sides 16918 / 33939; mean +0.07; SE 0.54; 95% [-0.99, +1.14]; detectable (80%, 5%) 1.52; symmetric margin containing the 90% interval 0.9687; power for 1 pp 45.1%
+   region minus tokyo: wrestlers 176, bout-sides 16918 / 47882; mean +0.26; SE 0.51; 95% [-0.73, +1.26]; detectable (80%, 5%) 1.42; symmetric margin containing the 90% interval 1.0987; power for 1 pp 50.4%
+   reference: a Bernoulli bout with winning probability 0.5 has SD 50 pp; with independent bouts, a wrestler with 100 bout-sides on each side has a sampling SD of about 7 pp for d_i

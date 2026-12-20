@@ -1,0 +1,9 @@
+== Extra 2: heterogeneity of the within-wrestler differences (minimum 30 bout-sides on each side) ==
+-- definition pref
+   home regional minus other: wrestlers 54; SD of d_i 7.83 pp vs root mean sampling variance 6.70 pp; variance ratio 1.37; Q 86.9 on 53 df, chi-square p 0.002; I^2 39%; tau 4.68 pp; permutation p 0.005 (b=10, B=2000)
+   home regional minus tokyo: wrestlers 54; SD of d_i 6.18 pp vs root mean sampling variance 6.29 pp; variance ratio 0.97; Q 60.5 on 53 df, chi-square p 0.223; I^2 12%; tau 2.07 pp; permutation p 0.252 (b=504, B=2000)
+   placebo: one non-home regional tournament minus the other: wrestlers 53; SD of d_i 8.91 pp vs root mean sampling variance 7.61 pp; variance ratio 1.37; Q 62.1 on 52 df, chi-square p 0.159; I^2 16%; tau 2.96 pp; permutation p 0.165 (b=330, B=2000)
+-- definition region
+   home regional minus other: wrestlers 176; SD of d_i 7.22 pp vs root mean sampling variance 7.01 pp; variance ratio 1.06; Q 214.8 on 175 df, chi-square p 0.022; I^2 19%; tau 2.92 pp; permutation p 0.032 (b=63, B=2000)
+   home regional minus tokyo: wrestlers 176; SD of d_i 6.74 pp vs root mean sampling variance 6.64 pp; variance ratio 1.03; Q 203.1 on 175 df, chi-square p 0.072; I^2 14%; tau 2.33 pp; permutation p 0.097 (b=194, B=2000)
+   placebo: one non-home regional tournament minus the other: wrestlers 171; SD of d_i 8.41 pp vs root mean sampling variance 7.91 pp; variance ratio 1.13; Q 196.1 on 170 df, chi-square p 0.083; I^2 13%; tau 2.73 pp; permutation p 0.115 (b=229, B=2000)

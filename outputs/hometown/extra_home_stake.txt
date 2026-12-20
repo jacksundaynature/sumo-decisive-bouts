@@ -1,0 +1,6 @@
+== Extra 5: excluding bouts in which either wrestler had exactly 7 wins or 7 losses ==
+   bout-sides kept: 306920 of 378898
+   pref   home regional minus other: wrestlers   53  mean +0.18 pp  SE 1.19  95% [-2.16, +2.51]  positive 28/53  sign-flip p 0.881 (b=17620, B=20000)
+   pref   home regional minus tokyo: wrestlers   54  mean +0.31 pp  SE 0.91  95% [-1.47, +2.09]  positive 27/54  sign-flip p 0.737 (b=14730, B=20000)
+   region home regional minus other: wrestlers  166  mean -0.16 pp  SE 0.62  95% [-1.37, +1.05]  positive 87/166  sign-flip p 0.797 (b=15935, B=20000)
+   region home regional minus tokyo: wrestlers  167  mean -0.02 pp  SE 0.57  95% [-1.14, +1.09]  positive 80/167  sign-flip p 0.966 (b=19315, B=20000)
